@@ -12,6 +12,7 @@ const paths = {
   settings:'M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10M7 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M13 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0M7 18a2 2 0 1 0 4 0 2 2 0 1 0-4 0',
   db:'M4 6a8 3 0 0 0 16 0 8 3 0 0 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0',
   eye:'M2 12q10-16 20 0-10 16-20 0M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
+  image:'M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M3 17l5-5 4 4 4-5 5 5 M13 8a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0',
   hide:'M3 3l18 18M9 5a11 11 0 0 1 13 7l-3 4M6 6l-4 6q5 10 15 6M10 10a3 3 0 0 0 4 4',
   refresh:'M20 10a8.3 8.3 0 0 0-14-4L3 9m0-5v5h5M4 14a8.3 8.3 0 0 0 14 4l3-3m0 5v-5h-5',
   menu:'M3 4h18v16H3z M9 4v16', right:'m9 6 6 6-6 6', left:'m15 6-6 6 6 6',
@@ -363,12 +364,62 @@ async function openEditor(){
     if(target)target.textContent=e.message;else notice(e.message,'bad');
   }
 }
+// 操作圖只讀取隨程式發行的圖檔，保持下層設定視窗及編輯狀態。
+function showConnectionGuide(){
+  const viewer=$('#connectionGuide');
+  const tabs=[...viewer.querySelectorAll('[role=tab]')];
+  const close=$('#connectionGuideClose');
+  close.innerHTML=icon('close');
+  close.onclick=()=>viewer.close();
+  function select(index){
+    for(const [i,tab] of tabs.entries()){
+      const current=i===index;
+      const panel=document.getElementById(tab.getAttribute('aria-controls'));
+      tab.setAttribute('aria-selected',String(current));
+      tab.tabIndex=current?0:-1;
+      panel.hidden=!current;
+      if(!current)continue;
+      panel.scrollTop=0;
+      const image=panel.querySelector('img');
+      if(!image.hasAttribute('src')||image.hidden){
+        image.hidden=false;
+        const figure=image.parentElement;
+        figure.querySelector('p')?.remove();
+        image.onerror=()=>{
+          image.hidden=true;
+          const hint=document.createElement('p');
+          hint.setAttribute('role','status');
+          hint.textContent='操作圖無法載入，請依文字步驟核對。';
+          figure.append(hint);
+        };
+        image.src=image.dataset.src;
+      }
+    }
+    tabs[index].focus({preventScroll:true});
+    viewer.scrollTop=0;
+  }
+  tabs.forEach((tab,i)=>{
+    tab.onclick=()=>select(i);
+    tab.onkeydown=e=>{
+      const pos={ArrowLeft:(i+tabs.length-1)%tabs.length,ArrowRight:(i+1)%tabs.length,
+                 Home:0,End:tabs.length-1}[e.key];
+      if(!Number.isInteger(pos))return;
+      e.preventDefault();
+      select(pos);
+    };
+  });
+  viewer.showModal();
+  select(0);
+}
 function settingsDialog() {
   if(!data)return;
   document.body.classList.remove('open');
   const dlg=$('#dialog');
   dlg.innerHTML=`<div class="tools"><h2 id="dialog-title">連線與資料設定</h2><button class="icon" aria-label="關閉">${icon('close')}</button></div>
-    <section><button type="button" class="primary" id="editSettings">修改登入與擷取設定</button>
+    <section><div class="settingsActions">
+      <button type="button" class="primary" id="editSettings">修改登入與擷取設定</button>
+      <button type="button" class="light" id="viewConnectionGuide" aria-haspopup="dialog" aria-controls="connectionGuide">${icon('image',17)}查看操作圖</button>
+    </div>
     <p id="editMessage" role="status">在本機 Windows 視窗修改帳號、密碼及 SAP 登入語言。「擷取選項」可調整每表上限、基準日與逾時秒數。儲存後會切換本機快照，確認更新後才會擷取資料。</p>
     <dl><dt>執行版本</dt><dd>Blueprint Query ${esc(data.version||'舊版')}</dd><dt>登入來源</dt><dd>${data.issue?'設定待確認':data.shared?'SAP_AI 專案設定':'ADT.ini'}</dd>
     <dt>SAP 產品</dt><dd>${esc(info?.system?.label||'下次更新時辨識')}</dd>
@@ -387,6 +438,7 @@ function settingsDialog() {
     <h4>移機與本機資料</h4><p>快照、前一版、金鑰及首次檢視紀錄集中在 ${code('local')} 內。移機重抓時請略過該資料夾。每個客戶請使用獨立資料夾。</p>
       <h4>本機查詢</h4><p>${data.limit===0?'更新時分批讀取整張表，核對 SAP 筆數後儲存。':''}首次只擷取核心設定。更新前以 CVERS 自動辨識 ECC 或 S/4HANA，再依 DD03L 選取適用欄位。相同版本各組分別更新，若 SAP 版本改變，請先更新核心再重新擷取其他組。預估依參考環境或該組最近一次完成紀錄計算。設定紀錄代表系統已定義的內容，實際使用情形仍需業務確認。</p></section>`;
   dlg.querySelector('button').onclick=()=>dlg.close();
+  $('#viewConnectionGuide').onclick=showConnectionGuide;
   $('#editSettings').onclick=openEditor;syncEditor(editorPending);dlg.showModal();
 }
 function render(reset=false) {
@@ -730,7 +782,7 @@ on('#privacy','click',async()=>{
   catch(e){notice(e.message,'bad');$('#privacy').disabled=false;}
 });
 on('body','keydown',e=>{
-  if(updateDialog.open||$('#sourceConfirm').open||$('#sourceViewer').open)return;
+  if(updateDialog.open||$('#sourceConfirm').open||$('#sourceViewer').open||$('#connectionGuide')?.open)return;
   if(e.key==='/' && !e.target.matches('input,select') && !$('#dialog').open && !$('#capture').open){
     e.preventDefault();
     if(state.wide && route==='org')setWideMap(false);

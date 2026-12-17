@@ -215,6 +215,11 @@ assert Path.cwd() == ROOT
 sys.argv.pop(0)
 assert sys.argv[1]=='--edit' and sys.argv[2] in UI_LANGUAGES
 lang=sys.argv[2]
+class HiddenGuide(tkinter.Toplevel):
+    def __init__(self,*args,**kwargs):
+        super().__init__(*args,**kwargs)
+        self.withdraw()
+
 class HiddenEditor(tkinter.Tk):
     def __init__(self):
         super().__init__()
@@ -225,6 +230,19 @@ class HiddenEditor(tkinter.Tk):
         interface, logon = [w for w in box.winfo_children() if isinstance(w,ttk.Combobox)]
         assert interface.current() == UI_LANGUAGES.index(lang)
         assert logon.instate(['readonly'])
+        before = (ROOT/'ADT.ini').read_bytes()
+        button = box.children['view_guide']
+        assert button['text']==translate('查看操作圖',lang)
+        button.invoke()
+        viewer = self.children['sap_images']
+        pages, = [w for w in viewer.winfo_children() if isinstance(w,ttk.Notebook)]
+        assert len(pages.tabs())==3
+        for i in range(3):
+            pages.select(i)
+            body=pages.nametowidget(pages.select())
+            assert any(isinstance(w,tkinter.Label) and w['image'] for w in body.winfo_children())
+        viewer.destroy()
+        assert before==(ROOT/'ADT.ini').read_bytes()
         bar, = [w for w in box.winfo_children() if isinstance(w,tkinter.Frame)]
         save, = [w for w in bar.winfo_children() if isinstance(w,tkinter.Button)]
         assert save['text']==translate('儲存並套用',lang)
@@ -233,7 +251,7 @@ class HiddenEditor(tkinter.Tk):
         else:
             logon.current(UI_LANGUAGES.index(lang))
             save.invoke()
-with patch.object(tkinter,'Tk',HiddenEditor), patch.object(socket,'create_connection',side_effect=AssertionError('No SAP connection')):
+with patch.object(tkinter,'Tk',HiddenEditor), patch.object(tkinter,'Toplevel',HiddenGuide), patch.object(socket,'create_connection',side_effect=AssertionError('No SAP connection')):
     runpy.run_path(sys.argv[0],run_name='__main__')
 """
 

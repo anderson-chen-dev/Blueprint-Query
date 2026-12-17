@@ -9,8 +9,8 @@ from urllib.parse import parse_qs, urlsplit
 from sample import Example, fixture, refresh, settings
 from blueprint_query import Application
 from connection import ADT, Failure, TableFailure
-from first_run import (ADT_BRIEF, ADT_NOTE, ADT_PATH, ADT_STEP, GUIDE_IMAGES, GUIDE_LABELS,
-                       GUIDE_VIEW, PORT_BRIEF, PORT_EXAMPLE, PORT_MENU, PORT_SAMPLE, PORT_STEP,
+from first_run import (ADT_BRIEF, ADT_NOTE, ADT_PATH, ADT_STEP, GUIDE_IMAGES, GUIDE_LABELS, GUIDE_MISSING,
+                       GUIDE_TITLE, GUIDE_VIEW, PORT_BRIEF, PORT_EXAMPLE, PORT_MENU, PORT_SAMPLE, PORT_STEP,
                        configure, defaults, prompt, prepare, marker)
 from localization import UI_LANGUAGES, UI_NAMES, SAP_LABELS, SAP_LANGUAGES, preferred_ui, translate, words
 from config_store import protected
@@ -212,12 +212,37 @@ class Editor(unittest.TestCase):
             def mainloop(self):
                 try:
                     box, = self.winfo_children()
-                    if cached or editing:
-                        outer.assertNotIn("sap_guide", box.children)
-                        return
-                    guide = box.children["sap_guide"]
                     ui, logon = [w for w in box.winfo_children() if isinstance(w, ttk.Combobox)]
                     url = box.grid_slaves(row=3, column=1)[0]
+                    if cached or editing:
+                        outer.assertNotIn("sap_guide", box.children)
+                        button = box.children["view_guide"]
+                        outer.assertTrue(button.bind("<Return>"))
+                        url.insert(0, "https://example.invalid:44301")
+                        logon.current(2)
+                        for n, locale in enumerate(UI_LANGUAGES):
+                            ui.current(n)
+                            ui.event_generate("<<ComboboxSelected>>")
+                            self.update()
+                            outer.assertEqual(button["text"], translate(GUIDE_VIEW, locale))
+                            outer.assertNotIn("sap_images", self.children)
+                            button.invoke()
+                            viewer = self.children["sap_images"]
+                            outer.assertEqual(viewer.title(), translate(GUIDE_TITLE, locale))
+                            tabs, = [w for w in viewer.winfo_children() if isinstance(w, ttk.Notebook)]
+                            outer.assertEqual(len(tabs.tabs()), 3)
+                            tabs.select(2)
+                            labels = [w for w in descendants(viewer) if isinstance(w, tk.Label)]
+                            outer.assertEqual(sum(bool(w["image"]) for w in labels), 3 if available else 0)
+                            outer.assertIn(translate(ADT_NOTE, locale), [w["text"] for w in labels])
+                            if not available:
+                                outer.assertIn(translate(GUIDE_MISSING, locale), [w["text"] for w in labels])
+                            viewer.destroy()
+                            outer.assertEqual(url.get(), "https://example.invalid:44301")
+                            outer.assertEqual(logon.current(), 2)
+                        return
+                    guide = box.children["sap_guide"]
+                    outer.assertNotIn("view_guide", box.children)
                     title = next(w for w in box.winfo_children()
                                  if isinstance(w, tk.Label) and w["text"].startswith("Blueprint Query"))
                     for n, locale in enumerate(UI_LANGUAGES):
@@ -269,6 +294,7 @@ class Editor(unittest.TestCase):
             (1920, 1080, False, False, True), (1024, 768, False, False, True),
             (800, 600, False, False, True), (1280, 800, False, False, False),
             (1280, 800, True, False, True), (1280, 800, False, True, True),
+            (1280, 800, True, True, True), (1280, 800, True, True, False),
         ):
             files = GUIDE_IMAGES if available else ("missing-guide.png",)
             with self.subTest(width=width, cached=cached, editing=editing, available=available), \

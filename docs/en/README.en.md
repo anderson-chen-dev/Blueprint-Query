@@ -33,9 +33,9 @@ Open **Compare plants** and select **P100** in the center. The name is **Corpora
 3. Choose the logon language, certificate verification and snapshot masking settings. Save and wait for the first capture. You can then query offline. The interface and SAP logon languages are independent. Both support Traditional Chinese, English, Japanese and Simplified Chinese.
 
 <details>
-<summary>First connection · SMICM and SICF screenshots</summary>
+<summary>SAP connection guide · SMICM and SICF screenshots</summary>
 
-Click an image in the setup window to enlarge it. On small screens, select **View guide**. The screenshots illustrate the steps and do not show your system's current status.
+Click an image during initial setup to enlarge it. On small screens, select **View guide**. To revisit the three screenshots, choose **Connection settings → View guide** in the sidebar or **View guide** in the Windows editor. Press Esc to return without losing your entries. The guide uses local files and does not sign in to SAP or change your settings. Check the actual service status in SAP GUI.
 
 **SMICM** · Select Services and check the HTTPS port.
 

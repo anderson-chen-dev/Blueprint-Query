@@ -80,6 +80,49 @@ const ended=once(server,'close');
     if(folder)await page.screenshot({path:path.join(folder,tag+'.png'),animations:'disabled'});
     if(bounds[0]>bounds[1]+1||bounds[2]>bounds[1]+1)issues.push('overflow '+tag+' '+bounds.join(' '));
   }
+  async function checkGuide(i,tag){
+    const trigger=page.locator('#viewConnectionGuide');
+    const viewer=page.locator('#connectionGuide');
+    const tabs=viewer.getByRole('tab');
+    const active=viewer.getByRole('tabpanel');
+    const title=['SAP 連線操作圖','SAP connection guide','SAP 接続ガイド','SAP 连接操作图'][i];
+    const label=['查看操作圖','View guide','操作図を見る','查看操作图'][i];
+    const mutationsBefore=mutations.length;
+    assert.equal((await trigger.textContent()).trim(),label);
+    await trigger.click();
+    await viewer.waitFor({state:'visible'});
+    assert.equal(await viewer.locator('h2').textContent(),title);
+    assert.equal(await tabs.count(),3);
+    const tabPosition=(await tabs.first().boundingBox()).y;
+    for (const [n,photo] of ['smicm-services','smicm-https','sicf-adt'].entries()){
+      if(n)await page.keyboard.press('ArrowRight');
+      assert.equal(await tabs.nth(n).getAttribute('aria-selected'),'true');
+      assert.equal(await active.count(),1);
+      const image=active.locator('img');
+      assert.equal(await image.getAttribute('src'),'/connection-guide/'+photo+'.png');
+      await image.evaluate(img=>img.decode());
+      assert(Math.abs((await tabs.first().boundingBox()).y-tabPosition)<=1,'guide moved '+tag);
+      assert.deepEqual(await image.evaluate(img=>[img.naturalWidth,img.naturalHeight]),[[169,181],[348,96],[428,165]][n]);
+      assert(await viewer.evaluate(d=>d.scrollWidth<=d.clientWidth+1),'guide overflow '+tag+' '+n);
+      if(i===1)assert(!/[一-龥]/.test(await viewer.innerText()),'untranslated guide');
+      if(n===1)assert((await active.innerText()).includes('44300'));
+      if(n===2)assert((await active.innerText()).includes('/sap/bc/adt'));
+      if(folder)await viewer.screenshot({path:path.join(folder,'connection-guide-'+tag+'-'+n+'.png')});
+    }
+    await page.keyboard.press('Home');
+    assert.equal(await tabs.first().getAttribute('aria-selected'),'true');
+    await tabs.last().click();
+    assert.equal(await tabs.last().getAttribute('aria-selected'),'true');
+    await page.keyboard.press('Escape');
+    await viewer.waitFor({state:'hidden'});
+    assert(await page.locator('#dialog').isVisible());
+    assert(await trigger.evaluate(b=>document.activeElement===b));
+    await trigger.click();
+    assert.equal(await tabs.first().getAttribute('aria-selected'),'true');
+    await page.click('#connectionGuideClose');
+    assert(await page.locator('#dialog').isVisible());
+    assert.equal(mutations.length,mutationsBefore);
+  }
   await go('home');
   assert.equal(await page.locator('.brand .byline').textContent(),'Created by Anderson');
   assert.equal(await page.locator('html').getAttribute('lang'),'zh-Hant');
@@ -101,6 +144,9 @@ const ended=once(server,'close');
     await box.fill('');
     await page.click('#settings');
     assert((await page.locator('#dialog').innerText()).includes('繁體中文 (ZF)'));
+    if(i===0)assert.equal(await page.locator('#connectionGuide img[src]').count(),0);
+    if(folder)await page.locator('#dialog').screenshot({path:path.join(folder,'connection-settings-'+k+'.png')});
+    await checkGuide(i,k+'-desktop');
     await page.keyboard.press('Escape');
   }
   await page.reload();
@@ -109,6 +155,10 @@ const ended=once(server,'close');
   await page.click('#privacy');
   await page.waitForSelector('#privacy[aria-checked=true]');
   await switchTo('ja');
+  assert.equal(await page.locator('#privacy').getAttribute('aria-checked'),'true');
+  await page.click('#settings');
+  await checkGuide(2,'ja-dark-masked');
+  await page.keyboard.press('Escape');
   assert.equal(await page.locator('#privacy').getAttribute('aria-checked'),'true');
   await page.click('#privacy');
   await page.waitForSelector('#privacy[aria-checked=false]');
@@ -192,10 +242,28 @@ const ended=once(server,'close');
     await switchTo(k);await page.click('#menu');await page.click('#settings');
     assert(await page.locator('#dialog').evaluate(x=>x.scrollWidth<=x.clientWidth+1));
     await layout('settings-'+k+'-375');
+    await checkGuide(langs.indexOf(k),k+'-mobile');
+    if(k==='en'){
+      await page.setViewportSize({width:320,height:568});
+      await checkGuide(1,'en-narrow');
+      await page.setViewportSize({width:375,height:820});
+    }
     await page.keyboard.press('Escape');
   }
+  // 模擬解壓不完整，操作圖無法載入時仍可查看文字，重新開啟可再次嘗試載入。
+  await page.route('**/connection-guide/smicm-services.png',route=>route.fulfill({status:404,body:''}),{times:1});
+  await page.reload();
+  await page.waitForSelector('#nav a[href="#org"]',{state:'attached'});
+  await page.click('#capClose');
+  await page.click('#menu');await page.click('#settings');await page.click('#viewConnectionGuide');
+  await page.locator('#guideMenuPanel [role=status]').waitFor({state:'visible'});
+  assert((await page.locator('#guideMenuPanel').innerText()).includes('SMICM'));
+  await page.click('#connectionGuideClose');await page.click('#viewConnectionGuide');
+  await page.locator('#guideMenuPanel img').evaluate(img=>img.decode());
+  assert.equal(await page.locator('#guideMenuPanel [role=status]').count(),0);
+  assert.equal(mutations.length,3);
   assert.deepEqual(issues,[]);
-  console.log('PASS: four languages, default, localized search, mobile, dark mode, raw SAP values, masking, settings cancel and save, no automatic refresh');
+  console.log('PASS: four languages, default, search, mobile, dark mode, raw SAP values, masking, settings, three guide tabs and missing-image retry, no automatic refresh');
  } finally {
    server.stdin.end('\n');await browser.close();
    await ended;

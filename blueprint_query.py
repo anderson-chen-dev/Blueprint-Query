@@ -20,7 +20,7 @@ from catalog import BY_TABLE, SPECS
 from stages import PROFILES, STAGES, STAGE_OF
 from connection import ADT, Failure, LOCAL, ROOT, settings, digest, local_path
 from source_targets import SOURCE_TABLES, targets
-from first_run import configure, marker
+from first_run import GUIDE_IMAGES, configure, marker
 from localization import UI_LANGUAGES, preferred_ui, translate
 from guide import reference
 from query import View
@@ -31,6 +31,8 @@ from storage import DiskRows
 HOST = "127.0.0.1"
 PORT = 8876
 VERSION = "1.8.0"
+# 只提供和桌面設定視窗共用的三張操作圖，不公開 docs 資料夾。
+GUIDE_ROUTES = {"/connection-guide/" + name.rsplit("/", 1)[-1]: ROOT / name for name in GUIDE_IMAGES}
 STATIC = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"),
           "/words.js": ("words.js", "text/javascript"), "/i18n.js": ("i18n.js", "text/javascript"),
           "/i18n.css": ("i18n.css", "text/css"),
@@ -410,7 +412,7 @@ class Handler(BaseHTTPRequestHandler):
         if not isinstance(body, bytes):
             body = encode(body)
         self.send_response(status)
-        self.send_header("Content-Type", mime + "; charset=utf-8")
+        self.send_header("Content-Type", mime if mime == "image/png" else mime + "; charset=utf-8")
         if self.path == "/health" and status == 200:
             self.send_header("X-Blueprint-Install", digest(str(self.server.app.root.resolve())))
             self.send_header("X-Blueprint-Build", BUILD)
@@ -437,6 +439,17 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(403, {})
         if self.path == "/health":
             return self.reply(200, {"app": "Blueprint Query", "version": 1})
+        if self.path in GUIDE_ROUTES:
+            image = GUIDE_ROUTES[self.path]
+            try:
+                if image.resolve(strict=True) != image:
+                    return self.reply(404, {})
+                content = image.read_bytes()
+            except (OSError, RuntimeError):
+                return self.reply(404, {})
+            if not content.startswith(b"\x89PNG\r\n\x1a\n"):
+                return self.reply(404, {})
+            return self.reply(200, content, "image/png")
         if self.path not in STATIC:
             return self.reply(404, {})
         file, mime = STATIC[self.path]

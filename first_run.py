@@ -28,7 +28,9 @@ OPTIONS = (("timeout", "逾時秒數（1–180）"), ("max_rows", "每表上限�
 DEFAULTS = {"language": "ZF", "deidentify": "false"}
 
 # 首次連線時提供 SAP GUI 查找位置。範例不帶入表單，也不探測或啟用 SAP 服務。
-GUIDE_TITLE = "首次連線前，請在 SAP GUI 核對"
+GUIDE_TITLE = "SAP 連線操作圖"
+GUIDE_MISSING = "操作圖無法載入，請依文字步驟核對。"
+PORT_START = "在 SAP GUI 輸入 SMICM，從 Goto 選單開啟 Services。"
 PORT_TITLE = "查詢 HTTPS 連接埠"
 PORT_MENU = "Goto → Services（Shift+F1）"
 PORT_STEP = "在 Active Services 找到 HTTPS，查看該列的 Service Name/Port。"
@@ -43,7 +45,7 @@ ADT_NOTE = "確認 /sap/bc/adt 及上層節點已啟用。若未啟用或無權�
 ADT_BRIEF = "DEFAULT_HOST → F8，確認 /sap/bc/adt 及上層已啟用。若有疑問請洽 SAP Basis。"
 GUIDE_VIEW = "查看操作圖"
 GUIDE_ZOOM = "點圖放大"
-GUIDE_LABELS = (GUIDE_TITLE, PORT_TITLE, PORT_MENU, PORT_STEP, PORT_SAMPLE, PORT_NOTE,
+GUIDE_LABELS = (GUIDE_TITLE, GUIDE_MISSING, PORT_START, PORT_TITLE, PORT_MENU, PORT_STEP, PORT_SAMPLE, PORT_NOTE,
                 PORT_EXAMPLE, PORT_BRIEF, ADT_TITLE, ADT_STEP, ADT_NOTE, ADT_BRIEF, GUIDE_VIEW, GUIDE_ZOOM)
 GUIDE_IMAGES = ("docs/assets/smicm-services.png", "docs/assets/smicm-https.png", "docs/assets/sicf-adt.png")
 
@@ -309,7 +311,15 @@ def confirm_certificate(parent, url, code, fingerprint, source, *, ui=DEFAULT_UI
     return accepted
 
 
+def _load_sap_images(win):
+    """僅從隨程式發行的三個固定檔名載入操作圖。"""
+    import tkinter as tk
 
+    try:
+        return tuple(tk.PhotoImage(master=win, file=str(Path(__file__).resolve().parent / path))
+                     for path in GUIDE_IMAGES)
+    except (tk.TclError, OSError):
+        return ()  # 解壓不完整時仍顯示文字步驟。
 
 
 def _view_sap_images(parent, images, start, tr, font):
@@ -325,20 +335,25 @@ def _view_sap_images(parent, images, start, tr, font):
     tabs = ttk.Notebook(viewer)
     tabs.pack(fill="both", expand=True, padx=12, pady=10)
     steps = (
-        ("1   SMICM   ·   Services", (PORT_MENU,)),
+        ("1   SMICM   ·   Services", (PORT_START, PORT_MENU)),
         ("2   SMICM   ·   HTTPS", (PORT_STEP, PORT_EXAMPLE, PORT_NOTE)),
         ("3   SICF   ·   ADT", (ADT_STEP, ADT_PATH, ADT_NOTE)),
     )
     sw, sh = win.winfo_screenwidth(), win.winfo_screenheight()
     width = min(sw-90, max(525, min(880, sw*2//3)))
-    for photo, (tab, lines) in zip(images, steps):
+    for index, (tab, lines) in enumerate(steps):
         body = tk.Frame(tabs, bg="white", padx=12, pady=10)
         tabs.add(body, text=tab)
-        zoom = 2 if photo.width()*2 < sw-90 and photo.height()*2 < sh-330 else 1
-        pic = tk.Label(body, bg="white")
-        pic.photo = photo.zoom(zoom) if zoom > 1 else photo
-        pic.config(image=pic.photo)
-        pic.pack(expand=True, pady=6)
+        if images:
+            photo = images[index]
+            zoom = 2 if photo.width()*2 < sw-90 and photo.height()*2 < sh-330 else 1
+            pic = tk.Label(body, bg="white")
+            pic.photo = photo.zoom(zoom) if zoom > 1 else photo
+            pic.config(image=pic.photo)
+            pic.pack(expand=True, pady=6)
+        else:
+            tk.Label(body, text=tr(GUIDE_MISSING), fg="#944306", bg="white",
+                     font=font, wraplength=width).pack(pady=6)
         for line in lines:
             tk.Label(body, text=tr(line), fg="#153d4b", bg="white", font=font,
                      wraplength=width, justify="left").pack(anchor="w", pady=2)
@@ -358,11 +373,7 @@ def _sap_guide(box, caption, tr, font, scale, narrow):
     from tkinter import ttk
 
     win = box.winfo_toplevel()
-    try:
-        images = tuple(tk.PhotoImage(master=win, file=str(Path(__file__).resolve().parent / path))
-                       for path in GUIDE_IMAGES)
-    except (tk.TclError, OSError):
-        images = ()  # 解壓不完整時仍顯示文字步驟，不能妨礙使用者登入。
+    images = _load_sap_images(win)
     # 截圖以原始像素呈現，表單則隨 Windows 的文字比例調整。
     wide = (bool(images) and win.winfo_screenwidth() >= max(1220, 1130 * scale)
             and win.winfo_screenheight() >= max(710, 620 * scale))
@@ -532,6 +543,15 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
         label(intro, 2, span=2, wraplength=510, justify="left")
     if first:
         _sap_guide(box, caption, tr, font, scale, narrow)
+    else:
+        # 編輯既有設定時只按需讀取圖檔，Enter 開圖不能觸發下方的儲存動作。
+        def view_guide(event=None):
+            _view_sap_images(box, _load_sap_images(win), 0, tr, font)
+            return "break"
+
+        guide_button = caption(ttk.Button(box, name="view_guide", command=view_guide), GUIDE_VIEW)
+        guide_button.grid(row=1, column=1, sticky="e")
+        guide_button.bind("<Return>", view_guide)
     codes, labels = SAP_LANGUAGES, SAP_LABELS
     code = old["language"].strip().upper()
     if code in {"DE", "FR", "ES", "KO", "IT", "PT"}:
@@ -579,7 +599,7 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
     mask = tk.BooleanVar(value=old["deidentify"] == "true")
     caption(ttk.Checkbutton(box, variable=mask), "去識別化保存快照（預設關閉）").grid(
         row=12, column=0, columnspan=2, sticky="w", pady=2 if short else 6)
-    label(PORT_EXAMPLE if first else "網址範例  https://sap.example.com:443", 13, span=2, color="#456477")
+    label(PORT_EXAMPLE, 13, span=2, color="#456477")
     label("連線設定由 Windows 帳號加密保存。換電腦或帳號時請重新設定。", 14, span=2,
           color="#456477", wraplength=510, justify="left")
     message = label("", 15, span=2, color="#a33328", justify="left", wraplength=460)

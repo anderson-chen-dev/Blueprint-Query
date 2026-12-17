@@ -1,5 +1,42 @@
 [hidden]{display:none!important}
-#editSettings{width:100%;justify-content:center;margin-bottom:10px;white-space:normal;height:auto;min-height:40px}
+.settingsActions{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:10px}
+.settingsActions button{justify-content:center;white-space:normal;height:auto;min-height:40px;padding-block:7px}
+#editSettings{flex:2 1 204px}
+#viewConnectionGuide{flex:1 1 141px;border-color:var(--line)}
+#connectionGuide{width:min(94vw,910px);max-height:92vh;max-height:92dvh;overscroll-behavior:contain}
+#connectionGuide .tools{position:sticky;top:0;background:var(--paper);z-index:1;flex-wrap:nowrap}
+#connectionGuide .guideTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:16px 23px 0}
+#connectionGuide [role=tab]{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px;border:1px solid var(--line);border-radius:9px;text-align:left}
+#connectionGuide [role=tab] span:first-child{display:grid;place-items:center;border-radius:50%;height:25px;width:25px;color:var(--muted);background:var(--wash)}
+#connectionGuide [role=tab] small{display:block;font-size:12px;color:var(--muted);font-weight:500}
+#connectionGuide [role=tab]:hover{border-color:var(--accent)}
+#connectionGuide [aria-selected=true]{border-color:var(--accent);background:var(--tint);color:var(--accent)}
+#connectionGuide [aria-selected=true] small{color:inherit}
+#connectionGuide [aria-selected=true] span:first-child{background:var(--accent);color:var(--paper)}
+#connectionGuide section{overflow-wrap:anywhere;outline-offset:-4px}
+#connectionGuide h3{font-size:16px;margin:0 0 5px}
+#connectionGuide figure{margin:14px 0 0;display:grid;place-items:center;min-height:135px;border:1px solid var(--line);border-radius:9px;background:var(--wash);padding:12px}
+#connectionGuide img{display:block;max-width:100%;height:auto;max-height:45vh;object-fit:contain}
+#connectionGuide .guideExample{margin-top:14px;font-weight:600;color:var(--accent)}
+/* 切換不同高度的操作圖時保留分頁位置，畫面較矮時只需捲動說明區。 */
+@media(min-height:430px){
+  #connectionGuide[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr);height:min(92vh,696px);overflow:hidden}
+  #connectionGuide section{display:flex;flex-direction:column;overflow:auto}
+  #connectionGuide figure{flex:1 0 auto}
+}
+@media(max-width:490px){
+  .settingsActions button{flex-basis:100%}
+  #connectionGuide[open]{height:min(92vh,600px)}
+  #connectionGuide .tools,#connectionGuide section{padding:13px}
+  #connectionGuide .guideTabs{padding:12px 13px 0;gap:5px}
+  #connectionGuide [role=tab]{padding:7px 2px;gap:4px;font-size:12px}
+  #connectionGuide [role=tab] span:first-child{width:18px;height:18px;font-size:11px}
+  #connectionGuide [role=tab] small{font-size:11px}
+  #connectionGuide figure{padding:5px}
+}
+@media(max-width:340px){
+  #connectionGuide [role=tab] span:first-child{display:none}
+}
 #notice .banner.bad{flex-wrap:wrap}
 #notice .banner.bad span{flex:1 1 280px;overflow-wrap:anywhere}
 #notice .banner.bad .light,#capture #capEdit{height:auto;min-height:36px;white-space:normal}

@@ -7,7 +7,7 @@ from dataclasses import replace
 from unittest.mock import patch
 
 from sample import EXAMPLE, Example, fixture
-from blueprint_query import Application, Portal
+from blueprint_query import Application, Portal, GUIDE_ROUTES
 from catalog import BY_TABLE, SPECS
 from connection import ADT, Failure, TableFailure, parse_preview, settings
 from query import View
@@ -201,6 +201,38 @@ class Local(unittest.TestCase):
         self.assertEqual(json.loads((directory(self.cfg,self.local)/"previous.json").read_bytes()),first)
         third=self.acquire(cfg=replace(self.cfg,key_date="2026-12-16"))
         self.assertIsNone(third["data"]["CSKS"]["changes"])
+
+    def test_connection_guide_only_serves_bundled_images(self):
+        app = Application(self.root, self.local)
+        before = (self.root / "ADT.ini").read_bytes()
+        with Portal(0, app) as server:
+            thread = threading.Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+
+            def image(url, headers=None):
+                conn = http.client.HTTPConnection(server.address, timeout=5)
+                try:
+                    conn.request("GET", url, headers=headers or {})
+                    r = conn.getresponse()
+                    return r.status, r.getheader("Content-Type"), r.read()
+                finally:
+                    conn.close()
+
+            try:
+                self.assertEqual(len(GUIDE_ROUTES), 3)
+                for url, path in GUIDE_ROUTES.items():
+                    self.assertEqual(image(url), (200, "image/png", path.read_bytes()))
+                    self.assertEqual(image(url, {"Host":"unknown"})[0], 403)
+                for url in ("/connection-guide/", "/connection-guide/ADT.ini",
+                            "/connection-guide/../ADT.ini", "/connection-guide/%2e%2e/ADT.ini",
+                            "/docs/assets/sicf-adt.png", "/connection-guide/plants-en.gif"):
+                    self.assertEqual(image(url)[0], 404)
+                with patch.dict(GUIDE_ROUTES, {url: self.root / "missing.png" for url in GUIDE_ROUTES}):
+                    self.assertEqual(image(next(iter(GUIDE_ROUTES)))[0], 404)
+            finally:
+                server.shutdown()
+                thread.join(timeout=5)
+        self.assertEqual((self.root / "ADT.ini").read_bytes(), before)
 
     def test_http_boundary(self):
         self.acquire()

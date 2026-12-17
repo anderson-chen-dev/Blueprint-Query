@@ -1,6 +1,8 @@
 SAP 連線設定|SAP connection settings|SAP 接続設定
 SAP ADT 連線設定|SAP ADT connection|SAP ADT 接続設定
-首次連線前，請在 SAP GUI 核對|Before connecting, check in SAP GUI|初回接続前に SAP GUI で確認|首次连接前，请在 SAP GUI 中确认
+SAP 連線操作圖|SAP connection guide|SAP 接続ガイド|SAP 连接操作图
+操作圖無法載入，請依文字步驟核對。|The image could not be loaded. Follow the written steps below.|画像を読み込めません。以下の手順を確認してください。|操作图无法加载，请按下方的文字步骤核对。
+在 SAP GUI 輸入 SMICM，從 Goto 選單開啟 Services。|In SAP GUI, enter SMICM and choose Services from the Goto menu.|SAP GUI で SMICM を実行し、Goto メニューから Services を選択します。|在 SAP GUI 中输入 SMICM，从 Goto 菜单打开 Services。
 查看操作圖|View guide|操作図を見る|查看操作图
 點圖放大|Click an image to enlarge|画像をクリックして拡大|点击图片放大
 查詢 HTTPS 連接埠|Find the HTTPS port|HTTPS ポートの確認|查看 HTTPS 端口
@@ -31,7 +33,6 @@ CA 檔案|CA file|CA ファイル
 HTTPS 會加密，但未驗證伺服器身分。請確認網址與網路可信任。|HTTPS encrypts traffic, but server identity is unchecked. Verify the URL and network before connecting.|HTTPS で通信を暗号化しますが、サーバーの身元は確認しません。URL とネットワークの安全性をご確認ください。
 驗證 SAP 伺服器憑證（選填）|Verify SAP server certificate (optional)|SAP サーバー証明書を検証（任意）
 去識別化保存快照（預設關閉）|Save a masked snapshot (off by default)|マスキングして保存（初期設定はオフ）
-網址範例  https://sap.example.com:443|Example URL  https://sap.example.com:443|URL 例  https://sap.example.com:443
 連線設定由 Windows 帳號加密保存。換電腦或帳號時請重新設定。|Windows encrypts these settings for this user. Set them up again if you change PC or Windows account.|接続設定は Windows ユーザーごとに暗号化されます。PC やアカウントを変更した場合は再設定してください。
 登入身分已變更，請重新填寫密碼。|Logon details changed. Re-enter the password.|ログオン情報が変わりました。パスワードを再入力してください。
 主機已變更，請重新填寫密碼。新連線預設不驗證憑證。|Host changed. Re-enter the password. Certificate verification is off by default for new connections.|ホストが変わりました。パスワードを再入力してください。新規接続では証明書の検証は初期設定でオフです。

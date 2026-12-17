@@ -52,6 +52,42 @@
     </main>
   </div>
   <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <dialog id="connectionGuide" aria-labelledby="connectionGuideTitle">
+    <div class="tools">
+      <h2 id="connectionGuideTitle">SAP 連線操作圖</h2>
+      <button type="button" class="icon" id="connectionGuideClose" aria-label="關閉"></button>
+    </div>
+    <div class="guideTabs" role="tablist" aria-labelledby="connectionGuideTitle">
+      <button type="button" role="tab" id="guideMenu" aria-controls="guideMenuPanel" aria-selected="true">
+        <span aria-hidden="true">1</span><span>SMICM<small>Services</small></span>
+      </button>
+      <button type="button" role="tab" id="guidePort" aria-controls="guidePortPanel" aria-selected="false" tabindex="-1">
+        <span aria-hidden="true">2</span><span>SMICM<small>HTTPS</small></span>
+      </button>
+      <button type="button" role="tab" id="guideAdt" aria-controls="guideAdtPanel" aria-selected="false" tabindex="-1">
+        <span aria-hidden="true">3</span><span>SICF<small>ADT</small></span>
+      </button>
+    </div>
+    <section role="tabpanel" id="guideMenuPanel" aria-labelledby="guideMenu" tabindex="0">
+      <h3>Goto → Services（Shift+F1）</h3>
+      <p>在 SAP GUI 輸入 SMICM，從 Goto 選單開啟 Services。</p>
+      <figure><img data-src="/connection-guide/smicm-services.png" width="338" alt="SMICM · Goto → Services"></figure>
+    </section>
+    <section role="tabpanel" id="guidePortPanel" aria-labelledby="guidePort" tabindex="0" hidden>
+      <h3>查詢 HTTPS 連接埠</h3>
+      <p>在 Active Services 找到 HTTPS，查看該列的 Service Name/Port。</p>
+      <figure><img data-src="/connection-guide/smicm-https.png" width="696" alt="HTTPS · 44300"></figure>
+      <p class="guideExample">網址範例  https://sap.example.com:44300</p>
+      <p>請填實際連接埠。若透過代理伺服器連線，請向 SAP Basis 確認對外網址。</p>
+    </section>
+    <section role="tabpanel" id="guideAdtPanel" aria-labelledby="guideAdt" tabindex="0" hidden>
+      <h3>確認 ADT 是否啟用</h3>
+      <p>在「虛擬主機」輸入 DEFAULT_HOST，按 F8 展開服務樹。</p>
+      <figure><img data-src="/connection-guide/sicf-adt.png" width="856" alt="SICF · ABAP Development Tools"></figure>
+      <p class="guideExample">default_host → sap → bc → adt</p>
+      <p>確認 /sap/bc/adt 及上層節點已啟用。若未啟用或無權查看，請洽 SAP Basis。</p>
+    </section>
+  </dialog>
   <dialog id="sourceConfirm" aria-labelledby="sourcePrompt" aria-describedby="sourceNote"></dialog>
   <dialog id="sourceViewer" aria-labelledby="sourceTitle"></dialog>
   <dialog id="confirmUpdate" aria-labelledby="updateTitle" aria-describedby="updateNote">
