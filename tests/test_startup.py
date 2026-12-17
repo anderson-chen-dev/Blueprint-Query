@@ -1,7 +1,9 @@
 """首次啟動、移機及快照驗證的離線測試。"""
+import io
 import os
 import threading
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -9,7 +11,7 @@ from sample import EXAMPLE, Example, fixture
 from blueprint_query import Application
 from stages import STAGES
 from connection import settings, Failure
-from first_run import configure, defaults, prepare, marker
+from first_run import configure, defaults, prepare, marker, terminal
 from snapshot import refresh
 
 
@@ -24,6 +26,20 @@ class Startup(unittest.TestCase):
                            password="SECRET_EXAMPLE", language="ZF", deidentify="false")
         template = Path(__file__).resolve().parents[1] / "ADT.example.ini"
         (self.root / template.name).write_bytes(template.read_bytes())
+
+    def test_console_guide_before_first_input_only(self):
+        original = self.ini.read_bytes()
+        for cached in (False, True):
+            output = io.StringIO()
+            with self.subTest(cached=cached), redirect_stdout(output), \
+                    patch("first_run.sys.stdin.isatty", return_value=True), \
+                    patch("builtins.input", side_effect=EOFError), \
+                    patch("socket.create_connection", side_effect=AssertionError("Unexpected connection")):
+                self.assertFalse(terminal(defaults(self.root)[1], self.fail, cached, ui="en"))
+                for hint in ("SMICM", "Goto", "Shift+F1", "Service Name/Port", "https://sap.example.com:44300",
+                             "SICF", "DEFAULT_HOST", "F8", "/sap/bc/adt", "SAP Basis"):
+                    self.assertEqual(hint in output.getvalue(), not cached, hint)
+                self.assertEqual(original, self.ini.read_bytes())
 
     def test_cancel_or_blank_keeps_existing_config(self):
         initial = self.ini.read_bytes()

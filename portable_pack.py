@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from catalog import BY_TABLE, MODULES, SPECS, ECC_LEDGERS, FINSC_TABLES, ALL_SPECS
 from localization import words
+from first_run import GUIDE_IMAGES, GUIDE_LABELS
 from stages import PROFILES, STAGE_OF, STAGES
 from guide import LEVELS
 from guide_data import DOCUMENTS, TOPICS
@@ -28,7 +29,8 @@ WEB = tuple('web/' + n for n in ('app.js','index.html','map.js','map.css','links
                                  'i18n.css','i18n.js','words.js'))
 DOC = ('README.md', 'LICENSE', '查詢範圍.md', '手冊參數對照.md', '驗證紀錄.md',
        'docs/en/README.en.md', 'docs/ja/README.ja.md',
-       'docs/assets/plants-zh-Hant.gif', 'docs/assets/plants-en.gif', 'docs/assets/plants-ja.gif')
+       'docs/assets/plants-zh-Hant.gif', 'docs/assets/plants-en.gif', 'docs/assets/plants-ja.gif',
+       *GUIDE_IMAGES)
 
 BASE = Path(sys.base_prefix).resolve()
 TAG = f"python{sys.version_info.major}{sys.version_info.minor}"
@@ -52,6 +54,10 @@ HELP = """Blueprint Query 1.8.0 可攜版　Windows x64
 Created by Anderson
 1. 將 ZIP 全部解壓到新的可寫入目錄。每個客戶使用獨立的資料夾，避免混用連線、憑證和快照。
 2. 關閉舊網頁和舊啟動視窗。雙擊唯一的 Blueprint Query.bat，確認連線設定視窗顯示 1.8.0。
+   首次連線前，請在 SAP GUI 核對以下兩項。點擊圖片即可放大，小螢幕請按「查看操作圖」。
+   SMICM → Goto → Services（Shift+F1），查看 HTTPS 列的 Service Name/Port。44300 只是範例。
+   SICF → 虛擬主機 DEFAULT_HOST → F8，確認 default_host → sap → bc → adt 及上層節點已啟用。
+   網址只填 https://主機:連接埠。使用代理伺服器、服務未啟用或無權查看時，請洽 SAP Basis。
 3. 新連線預設使用 HTTPS，但不驗證 SAP 主機身分，不會要求核對指紋。請確認網址與網路可信任。
    若連線遭攔截，帳密及資料可能送往冒充的主機。需要驗證時，請勾選「驗證 SAP 伺服器憑證」。
 4. 填好登入資訊，按「儲存並開啟」。Windows 會用目前的使用者身分加密整份 ADT.ini。
@@ -223,6 +229,7 @@ def build():
     required = {text for spec in ALL_SPECS for text in (spec.title, spec.note, *spec.fields.values())}
     required.update(item[3] for item in TOPICS)
     required.update(("介面語言", "登入語言", "修改登入與擷取設定", "儲存並套用"))
+    required.update(GUIDE_LABELS)
     require(all(text in labels for text in required if re.search("[一-龥]", text)) and
             all(len(row) == 3 and all(row) for row in labels.values()),
             "語系檔不完整，請先執行 translations/build.py。")
@@ -259,6 +266,8 @@ def build():
                     == {prefix+"Blueprint Query.bat"}, "只允許一個啟動檔")
             require(prefix+"repair_tls.py" in members and prefix+"check_tls.py" not in members,
                     "請確認憑證處理程式")
+            require(all(z.read(prefix+name).startswith(b"\x89PNG\r\n\x1a\n") for name in GUIDE_IMAGES),
+                    "請確認首次連線操作圖完整。")
             require(len(members)==len(z.infolist()) and z.testzip() is None,"壓縮檔完整性檢查失敗")
             import tkinter
             tcl_files = (["DLLs/tcl90.dll", "DLLs/tcl9tk90.dll", "DLLs/libtommath.dll"]

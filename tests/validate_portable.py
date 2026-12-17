@@ -17,6 +17,7 @@ from profile_sample import dictionary, metadata
 from sap_profile import groups, sources
 from stages import STAGES, for_system
 from catalog import FINSC_TABLES
+from first_run import GUIDE_IMAGES
 
 
 discovery = Discovery.do_GET
@@ -105,13 +106,16 @@ assert settings().encrypted and not settings().verify_tls and not settings().pin
 assert not (LOCAL/'trust.json').exists()
 # 實際載入可攜版 Tk 與設定表單，在不顯示視窗的情況下核對既有密碼留空規則。
 from tkinter import ttk
-from first_run import prompt, defaults
+from first_run import prompt, defaults, GUIDE_IMAGES
 class HiddenDialog(tkinter.Tk):
     def __init__(self):
         super().__init__()
         self.withdraw()
     def mainloop(self):
         box, = self.winfo_children()
+        assert 'sap_guide' in box.children
+        assert all((ROOT/name).is_file() for name in GUIDE_IMAGES)
+        assert len([img for img in self.image_names() if img.startswith("pyimage")]) >= 3
         combos = [item for item in box.winfo_children() if isinstance(item, ttk.Combobox)]
         assert len(combos)==2 and all(item.instate(['readonly']) for item in combos)
         assert combos[0].current()==0
@@ -217,6 +221,7 @@ class HiddenEditor(tkinter.Tk):
         self.withdraw()
     def mainloop(self):
         box, = self.winfo_children()
+        assert 'sap_guide' not in box.children
         interface, logon = [w for w in box.winfo_children() if isinstance(w,ttk.Combobox)]
         assert interface.current() == UI_LANGUAGES.index(lang)
         assert logon.instate(['readonly'])
@@ -248,8 +253,11 @@ def verify(path, family):
             assert not any(private.intersection(p.lower().split('/')) for p in archive.namelist())
             for name in ('localization.py','web/index.html','web/words.js','web/i18n.js','web/i18n.css','web/app.js',
                          'sap_profile.py','package_tree.py','package_texts.py','web/packages.js','web/packages.css',
-                         'connection.py','config_store.py','blueprint_query.py','first_run.py','ADT.example.ini'):
+                         'connection.py','config_store.py','blueprint_query.py','first_run.py','ADT.example.ini',
+                         *GUIDE_IMAGES):
                 assert archive.read('Blueprint Query 1.8.0/'+name)==(ROOT/name).read_bytes()
+            assert {p.split('/',1)[1] for p in archive.namelist() if p.startswith('Blueprint Query 1.8.0/docs/')
+                    and p.endswith('.png')} == set(GUIDE_IMAGES)
             archive.extractall(tmp)
         root = (tmp / bats[0]).parent
         assert not (root/'ADT.ini').exists()

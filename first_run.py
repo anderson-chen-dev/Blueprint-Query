@@ -2,9 +2,9 @@
 from __future__ import annotations
 
 import sys
+from pathlib import Path
 if __name__ == "__main__":
     # 可攜版及編輯視窗均使用 Python 隔離模式，只加入本程式所在目錄。
-    from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import configparser
@@ -26,6 +26,26 @@ OPTIONAL = (("expired_cert_sha256", "過期或自簽憑證 SHA-256"), ("ca_file"
 OPTIONS = (("timeout", "逾時秒數（1–180）"), ("max_rows", "每表上限（0 表示不限制）"),
            ("key_date", "基準日（YYYY-MM-DD，空白為今天）"))
 DEFAULTS = {"language": "ZF", "deidentify": "false"}
+
+# 首次連線時提供 SAP GUI 查找位置。範例不帶入表單，也不探測或啟用 SAP 服務。
+GUIDE_TITLE = "首次連線前，請在 SAP GUI 核對"
+PORT_TITLE = "查詢 HTTPS 連接埠"
+PORT_MENU = "Goto → Services（Shift+F1）"
+PORT_STEP = "在 Active Services 找到 HTTPS，查看該列的 Service Name/Port。"
+PORT_SAMPLE = "44300（範例）"
+PORT_NOTE = "請填實際連接埠。若透過代理伺服器連線，請向 SAP Basis 確認對外網址。"
+PORT_EXAMPLE = "網址範例  https://sap.example.com:44300"
+PORT_BRIEF = "Goto → Services（Shift+F1），查看 HTTPS 的 Service Name/Port。"
+ADT_TITLE = "確認 ADT 是否啟用"
+ADT_STEP = "在「虛擬主機」輸入 DEFAULT_HOST，按 F8 展開服務樹。"
+ADT_PATH = "default_host → sap → bc → adt"
+ADT_NOTE = "確認 /sap/bc/adt 及上層節點已啟用。若未啟用或無權查看，請洽 SAP Basis。"
+ADT_BRIEF = "DEFAULT_HOST → F8，確認 /sap/bc/adt 及上層已啟用。若有疑問請洽 SAP Basis。"
+GUIDE_VIEW = "查看操作圖"
+GUIDE_ZOOM = "點圖放大"
+GUIDE_LABELS = (GUIDE_TITLE, PORT_TITLE, PORT_MENU, PORT_STEP, PORT_SAMPLE, PORT_NOTE,
+                PORT_EXAMPLE, PORT_BRIEF, ADT_TITLE, ADT_STEP, ADT_NOTE, ADT_BRIEF, GUIDE_VIEW, GUIDE_ZOOM)
+GUIDE_IMAGES = ("docs/assets/smicm-services.png", "docs/assets/smicm-https.png", "docs/assets/sicf-adt.png")
 
 
 def marker(root, local, cfg, name):
@@ -176,7 +196,7 @@ def configure(root, local, force=False, show=None, *, editing=False, ui=None):
                   editing=editing, remember=remember)
 
 
-def terminal(old, submit, cached):
+def terminal(old, submit, cached, *, ui=DEFAULT_UI):
     print("\nBlueprint Query  ·  SAP ADT 連線設定")
     if not sys.stdin.isatty():
         raise Failure("未取得互動視窗，請在桌面雙擊 Blueprint Query.bat 設定連線。")
@@ -184,6 +204,15 @@ def terminal(old, submit, cached):
         if cached and input("輸入 L 直接查詢本機快照，按 Enter 設定連線  ").strip().upper() == "L":
             submit(None)
             return True
+        if not cached:
+            for tcode, title, steps in (
+                ("SMICM", PORT_TITLE, (PORT_MENU, PORT_STEP, PORT_EXAMPLE, PORT_NOTE)),
+                ("SICF", ADT_TITLE, (ADT_STEP, ADT_PATH, ADT_NOTE)),
+            ):
+                print(f"\n{tcode}  {translate(title, ui)}")
+                for step in steps:
+                    print("  " + translate(step, ui))
+            print()
         values = old.copy()
         while True:
             prior_url = values.get("base_url", "").lower().rstrip("/")
@@ -283,6 +312,144 @@ def confirm_certificate(parent, url, code, fingerprint, source, *, ui=DEFAULT_UI
 
 
 
+def _view_sap_images(parent, images, start, tr, font):
+    """在本機切換三張操作圖。視窗只顯示內建圖片，沒有連線欄位或送出動作。"""
+    import tkinter as tk
+    from tkinter import ttk
+
+    win = parent.winfo_toplevel()
+    viewer = tk.Toplevel(win, bg="white", name="sap_images")
+    viewer.title(tr(GUIDE_TITLE))
+    viewer.transient(win)
+    viewer.resizable(False, False)
+    tabs = ttk.Notebook(viewer)
+    tabs.pack(fill="both", expand=True, padx=12, pady=10)
+    steps = (
+        ("1   SMICM   ·   Services", (PORT_MENU,)),
+        ("2   SMICM   ·   HTTPS", (PORT_STEP, PORT_EXAMPLE, PORT_NOTE)),
+        ("3   SICF   ·   ADT", (ADT_STEP, ADT_PATH, ADT_NOTE)),
+    )
+    sw, sh = win.winfo_screenwidth(), win.winfo_screenheight()
+    width = min(sw-90, max(525, min(880, sw*2//3)))
+    for photo, (tab, lines) in zip(images, steps):
+        body = tk.Frame(tabs, bg="white", padx=12, pady=10)
+        tabs.add(body, text=tab)
+        zoom = 2 if photo.width()*2 < sw-90 and photo.height()*2 < sh-330 else 1
+        pic = tk.Label(body, bg="white")
+        pic.photo = photo.zoom(zoom) if zoom > 1 else photo
+        pic.config(image=pic.photo)
+        pic.pack(expand=True, pady=6)
+        for line in lines:
+            tk.Label(body, text=tr(line), fg="#153d4b", bg="white", font=font,
+                     wraplength=width, justify="left").pack(anchor="w", pady=2)
+    tabs.select(start)
+    ttk.Button(viewer, text=tr("關閉"), command=viewer.destroy).pack(pady=(0, 10))
+    viewer.bind("<Escape>", lambda _: viewer.destroy())
+    viewer.update_idletasks()
+    viewer.geometry(f"+{max(0, (sw - viewer.winfo_reqwidth())//2)}"
+                    f"+{max(0, (sh - viewer.winfo_reqheight() - 80)//2)}")
+    viewer.grab_set()
+    tabs.focus_set()
+
+
+def _sap_guide(box, caption, tr, font, scale, narrow):
+    """首次設定時顯示 SAP GUI 操作指引，窄螢幕則置於輸入欄上方。"""
+    import tkinter as tk
+    from tkinter import ttk
+
+    win = box.winfo_toplevel()
+    try:
+        images = tuple(tk.PhotoImage(master=win, file=str(Path(__file__).resolve().parent / path))
+                       for path in GUIDE_IMAGES)
+    except (tk.TclError, OSError):
+        images = ()  # 解壓不完整時仍顯示文字步驟，不能妨礙使用者登入。
+    # 截圖以原始像素呈現，表單則隨 Windows 的文字比例調整。
+    wide = (bool(images) and win.winfo_screenwidth() >= max(1220, 1130 * scale)
+            and win.winfo_screenheight() >= max(710, 620 * scale))
+    guide = tk.LabelFrame(box, name="sap_guide", bg="white", bd=0,
+                          padx=8 if narrow else 14, pady=3 if narrow else 8,
+                          highlightthickness=1, highlightbackground="#ccdfdf")
+    teal, ink = "#096760", "#233e50"
+    badge = dict(font=("Consolas", font[1]+1, "bold"), fg="white", bg=teal, padx=7, pady=3)
+
+    def view(index=0):
+        _view_sap_images(guide, images, index, tr, font)
+        return "break"
+
+    def picture(parent, index):
+        thumb = tk.Button(parent, name=f"step{index+1}", cursor="hand2", takefocus=True,
+                          bg="white", bd=0, relief="flat", padx=0, pady=0, activebackground="#edf6f5",
+                          highlightthickness=1, highlightbackground="#c6d9df", highlightcolor=teal,
+                          command=lambda: view(index))
+        thumb.photo = images[index] if wide else images[index].subsample(2)
+        thumb.config(image=thumb.photo)
+        thumb.bind("<Return>", lambda _: view(index))
+        return thumb
+
+    if narrow:
+        guide.grid(row=2, column=0, columnspan=2, sticky="ew", pady=3)
+        for row, (code, text) in enumerate((("SMICM", PORT_BRIEF), ("SICF", ADT_BRIEF))):
+            tk.Label(guide, text=code, **badge).grid(row=row, column=0, sticky="ew", pady=2)
+            caption(tk.Label(guide, font=font, bg="white", fg=ink, justify="left",
+                             wraplength=round(390 * scale)), text).grid(row=row, column=1, sticky="w", padx=7)
+        if images:
+            show_guide = caption(ttk.Button(guide, command=view), GUIDE_VIEW)
+            show_guide.grid(row=0, column=2, rowspan=2)
+            show_guide.bind("<Return>", lambda _: view())
+        return
+
+    width = max(546, round(420 * scale)) if wide else round(292 * scale)
+    guide.grid(row=0, column=2, rowspan=17, padx=(22, 0), sticky="nsew")
+
+    def line(text, *, color=ink, bold=False, bg="white", pad=2, parent=guide, wrap=width):
+        item = tk.Label(parent, wraplength=wrap, justify="left", anchor="w", fg=color, bg=bg,
+                        font=(*font, "bold") if bold else font)
+        caption(item, text).pack(fill="x", pady=pad)
+
+    def heading(code, title, hint=""):
+        row = tk.Frame(guide, bg="white")
+        row.pack(fill="x", pady=(4, 3))
+        tk.Label(row, text=code, **badge).pack(side="left")
+        caption(tk.Label(row, font=(*font, "bold"), bg="white", fg=ink,
+                         wraplength=round(210 * scale), justify="left"), title).pack(side="left", padx=(8, 0))
+        if hint:
+            caption(tk.Label(row, font=font, bg="white", fg=teal), hint).pack(side="right")
+
+    heading("SMICM", PORT_TITLE, GUIDE_ZOOM if wide else "")
+    if wide:
+        row = tk.Frame(guide, bg="white")
+        row.pack(fill="x", pady=4)
+        picture(row, 0).pack(side="left", padx=(0, 12))
+        right = tk.Frame(row, bg="white")
+        right.pack(side="left", fill="both", expand=True)
+        line(PORT_MENU, parent=right, wrap=width-190, bold=True)
+        line(PORT_STEP, parent=right, wrap=width-190)
+        picture(right, 1).pack(anchor="w", pady=3)
+        line(PORT_SAMPLE, parent=right, bold=True, color=teal)
+    else:
+        line(PORT_MENU, bold=True)
+        line(PORT_STEP)
+        if images:
+            row = tk.Frame(guide, bg="white")
+            row.pack(pady=2)
+            picture(row, 0).pack(side="left", padx=(0, 8))
+            picture(row, 1).pack(side="left")
+        line(PORT_SAMPLE, bold=True, color=teal)
+    line(PORT_NOTE, color="#456477")
+    ttk.Separator(guide).pack(fill="x", pady=5)
+    heading("SICF", ADT_TITLE, ADT_PATH if wide else "")
+    line(ADT_STEP)
+    if not wide:
+        line(ADT_PATH, bold=True, color=teal)
+    if images:
+        picture(guide, 2).pack(pady=4)
+        if not wide:
+            line(GUIDE_ZOOM, color=teal)
+    else:
+        line("ABAP Development Tools", color=teal)
+    line(ADT_NOTE, color="#456477")
+
+
 def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
     try:
         import tkinter as tk
@@ -290,13 +457,13 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
     except ImportError:
         if editing:
             raise Failure("無法開啟本機設定視窗。")
-        return terminal(old, submit, cached)
+        return terminal(old, submit, cached, ui=ui)
     try:
         win = tk.Tk()
     except tk.TclError:
         if editing:
             raise Failure("無法開啟本機設定視窗。")
-        return terminal(old, submit, cached)
+        return terminal(old, submit, cached, ui=ui)
 
     if ui not in UI_LANGUAGES:
         ui = DEFAULT_UI
@@ -312,17 +479,38 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
     win.title("Blueprint Query 1.8.0  |  " + tr("SAP 連線設定"))
     win.resizable(False, False)
     win.configure(bg="#f4f8f9")
-    font = ("Microsoft JhengHei UI", 10)
-    box = tk.Frame(win, bg="#f4f8f9", padx=26, pady=20)
+    first = not cached and not editing
+    scale = win.winfo_fpixels("1i") / 96
+    sw, sh = win.winfo_screenwidth(), win.winfo_screenheight()
+    narrow = first and (sw < 990 * scale or sh < max(700, 600 * scale))
+    compact = first and sh < 840 * scale
+    short = first and sh < 700 * scale
+    gap = 1 if short else 2 if compact else 4
+    label_gap = 0 if short and narrow else gap
+    font = ("Microsoft JhengHei UI", 9 if short else 10)
+    box = tk.Frame(win, bg="#f4f8f9", padx=16 if narrow else 26, pady=6 if short else 10 if compact else 20)
     box.pack(fill="both", expand=True)
+
+    def position(initial=False):
+        # 語言或進階設定可能使視窗變大，保留標題列、工作列及底部操作按鈕的空間。
+        heading.grid_configure(padx=(0, interface.winfo_reqwidth() + ui_label.winfo_reqwidth() + 24))
+        win.update_idletasks()
+        right = max(0, sw - win.winfo_reqwidth() - 16)
+        bottom = max(0, sh - win.winfo_reqheight() - round(80 * scale))
+        if initial:
+            win.geometry(f"+{right // 2}+{bottom // 2}")
+        elif win.winfo_x() > right or win.winfo_y() > bottom:
+            win.geometry(f"+{max(0, min(right, win.winfo_x()))}+{max(0, min(bottom, win.winfo_y()))}")
+
     def label(text, row, column=0, span=1, color="#233e50", face=font, **kwargs):
         w = tk.Label(box, anchor="w", bg="#f4f8f9", fg=color, font=face, **kwargs)
         caption(w, text)
-        w.grid(row=row, column=column, columnspan=span, sticky="ew", pady=4)
+        w.grid(row=row, column=column, columnspan=span, sticky="ew", pady=label_gap)
         return w
 
-    label("Blueprint Query 1.8.0", 0, span=2, color="#096760", face=("Segoe UI", 17, "bold"))
-    label("SAP ADT 連線設定", 1, span=2, face=(font[0], 13, "bold"))
+    heading = label("Blueprint Query 1.8.0", 0, span=2, color="#096760",
+                    face=("Segoe UI", 14 if short else 17, "bold"))
+    label("SAP ADT 連線設定", 1, span=2, face=(font[0], 11 if short else 13, "bold"))
     interface = ttk.Combobox(box, values=UI_NAMES, font=font, width=13, state="readonly")
     interface.current(UI_LANGUAGES.index(ui))
     interface.grid(row=0, column=1, sticky="e", ipady=3)
@@ -335,11 +523,15 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
         win.title("Blueprint Query 1.8.0  |  " + tr("SAP 連線設定"))
         for widget, text in captions.items():
             widget.config(text=tr(text))
+        position()
 
     interface.bind("<<ComboboxSelected>>", switch_language)
     intro = ("儲存後會切換本機快照。確認更新後才會擷取 SAP 資料。" if editing else
              "請填寫以下五欄。首次擷取後，平常可直接查詢本機快照。")
-    label(intro, 2, span=2, wraplength=510, justify="left")
+    if not narrow:
+        label(intro, 2, span=2, wraplength=510, justify="left")
+    if first:
+        _sap_guide(box, caption, tr, font, scale, narrow)
     codes, labels = SAP_LANGUAGES, SAP_LABELS
     code = old["language"].strip().upper()
     if code in {"DE", "FR", "ES", "KO", "IT", "PT"}:
@@ -362,7 +554,8 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
                 caption(lab, "SAP 密碼（留空沿用）")
         elif name != "language":
             entry.insert(0, old[name])
-        entry.grid(row=row, column=1, sticky="ew", padx=(16, 0), ipady=4, pady=4)
+        entry.grid(row=row, column=1, sticky="ew", padx=(16, 0), ipady=1 if short else 3 if compact else 4,
+                   pady=gap)
         entries[name] = entry
         if i >= 8:
             lab.grid_remove()
@@ -370,7 +563,7 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
             entry.caption = lab
     verify = tk.BooleanVar(value=old["verify_tls"] == "true")
     notice = label("", 11, span=2, justify="left", wraplength=470)
-    def expand():
+    def expand(initial=False):
         for name, _ in OPTIONAL:
             for item in (entries[name], entries[name].caption):
                 item.grid() if verify.get() else item.grid_remove()
@@ -378,16 +571,20 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
             caption(notice, "使用系統信任的憑證，可另填企業 CA 或已確認的指紋。", fg="#456477")
         else:
             caption(notice, "HTTPS 會加密，但未驗證伺服器身分。請確認網址與網路可信任。", fg="#944306")
+        if first and not initial:
+            position()
     caption(ttk.Checkbutton(box, variable=verify, command=expand), "驗證 SAP 伺服器憑證（選填）").grid(
-        row=8, column=0, columnspan=2, sticky="w", pady=6)
-    expand()
+        row=8, column=0, columnspan=2, sticky="w", pady=2 if short else 6)
+    expand(initial=True)
     mask = tk.BooleanVar(value=old["deidentify"] == "true")
     caption(ttk.Checkbutton(box, variable=mask), "去識別化保存快照（預設關閉）").grid(
-        row=12, column=0, columnspan=2, sticky="w", pady=6)
-    label("網址範例  https://sap.example.com:443", 13, span=2, color="#456477")
+        row=12, column=0, columnspan=2, sticky="w", pady=2 if short else 6)
+    label(PORT_EXAMPLE if first else "網址範例  https://sap.example.com:443", 13, span=2, color="#456477")
     label("連線設定由 Windows 帳號加密保存。換電腦或帳號時請重新設定。", 14, span=2,
           color="#456477", wraplength=510, justify="left")
     message = label("", 15, span=2, color="#a33328", justify="left", wraplength=460)
+    if short and narrow:
+        message.grid_remove()
     actions = tk.Frame(box, bg="#f4f8f9")
     actions.grid(row=16, column=0, columnspan=2, sticky="ew", pady=(6, 0))
     done = False
@@ -447,6 +644,7 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
         try:
             if not offline:
                 clear_previous()
+                message.grid()
                 caption(message, "正在檢查連線設定，尚未送出 SAP 帳密。")
                 win.update_idletasks()
             fields = {name: entry.get() for name, entry in entries.items()}
@@ -460,6 +658,8 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
                    lambda *args: confirm_certificate(win, *args, ui=ui))
         except Failure as error:
             caption(message, str(error))
+            if first:
+                position()
             for k, desc in FIELDS + OPTIONAL:
                 if desc in str(error):
                     entries[k].focus_set()
@@ -483,9 +683,7 @@ def prompt(old, submit, cached, *, ui=DEFAULT_UI, editing=False, remember=None):
     win.bind("<Return>", lambda e: None if isinstance(e.widget, ttk.Combobox) else confirm())
     win.bind("<Escape>", lambda _: win.destroy())
     entries[next((k for k, _ in FIELDS if not old[k]), "base_url")].focus_set()
-    win.update_idletasks()
-    win.geometry(f"+{max(0,(win.winfo_screenwidth()-win.winfo_width())//2)}"
-                 f"+{max(0,(win.winfo_screenheight()-win.winfo_height())//2)}")
+    position(initial=True)
     if editing:
         win.lift()
         win.attributes("-topmost", True)

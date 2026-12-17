@@ -1,5 +1,19 @@
 SAP 連線設定|SAP connection settings|SAP 接続設定
 SAP ADT 連線設定|SAP ADT connection|SAP ADT 接続設定
+首次連線前，請在 SAP GUI 核對|Before connecting, check in SAP GUI|初回接続前に SAP GUI で確認|首次连接前，请在 SAP GUI 中确认
+查看操作圖|View guide|操作図を見る|查看操作图
+點圖放大|Click an image to enlarge|画像をクリックして拡大|点击图片放大
+查詢 HTTPS 連接埠|Find the HTTPS port|HTTPS ポートの確認|查看 HTTPS 端口
+Goto → Services（Shift+F1），查看 HTTPS 的 Service Name/Port。|Goto → Services (Shift+F1). Read Service Name/Port for HTTPS.|Goto → Services（Shift+F1）で HTTPS 行の Service Name/Port を確認します。|Goto → Services（Shift+F1），查看 HTTPS 的 Service Name/Port。
+Goto → Services（Shift+F1）|Goto → Services (Shift+F1)|Goto → Services（Shift+F1）|Goto → Services（Shift+F1）
+在 Active Services 找到 HTTPS，查看該列的 Service Name/Port。|In Active Services, find HTTPS and read its Service Name/Port value.|Active Services で HTTPS 行の Service Name/Port を確認します。|在 Active Services 中找到 HTTPS，查看该行的 Service Name/Port。
+44300（範例）|44300 (example)|44300（例）|44300（示例）
+請填實際連接埠。若透過代理伺服器連線，請向 SAP Basis 確認對外網址。|Use your actual port. If you use a proxy, ask SAP Basis for the external URL.|実際のポートを入力します。プロキシ経由の場合は、接続先 URL を SAP Basis に確認してください。|请填写实际端口。若通过代理服务器连接，请向 SAP Basis 确认对外网址。
+網址範例  https://sap.example.com:44300|Example URL  https://sap.example.com:44300|URL 例  https://sap.example.com:44300|网址示例  https://sap.example.com:44300
+確認 ADT 是否啟用|Check the ADT service|ADT サービスの確認|确认 ADT 是否已激活
+DEFAULT_HOST → F8，確認 /sap/bc/adt 及上層已啟用。若有疑問請洽 SAP Basis。|DEFAULT_HOST → F8. Check that /sap/bc/adt and its parents are active. Ask SAP Basis if unsure.|DEFAULT_HOST → F8 で /sap/bc/adt と上位ノードが有効か確認します。不明な場合は SAP Basis にご相談ください。|DEFAULT_HOST → F8，确认 /sap/bc/adt 及上级节点已激活。如有疑问请联系 SAP Basis。
+在「虛擬主機」輸入 DEFAULT_HOST，按 F8 展開服務樹。|Enter DEFAULT_HOST in Virtual Host and press F8 to open the service tree.|仮想ホストに DEFAULT_HOST を入力し、F8 でサービスツリーを開きます。|在“虚拟主机”中输入 DEFAULT_HOST，按 F8 展开服务树。
+確認 /sap/bc/adt 及上層節點已啟用。若未啟用或無權查看，請洽 SAP Basis。|Check that /sap/bc/adt and its parent nodes are active. If inactive or inaccessible, contact SAP Basis.|/sap/bc/adt と上位ノードが有効か確認します。無効な場合や参照権限がない場合は SAP Basis にご相談ください。|确认 /sap/bc/adt 及其上级节点已激活。若未激活或无权查看，请联系 SAP Basis。
 SAP HTTPS 網址|SAP HTTPS URL|SAP HTTPS URL
 用戶端 Client|SAP client|クライアント|SAP 客户端
 SAP 帳號|SAP user|SAP ユーザー

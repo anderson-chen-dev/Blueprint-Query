@@ -28,7 +28,24 @@
 
 1. 64 ビット版 Windows に Tcl/Tk を含む Python 3.10 以降をインストールします。アプリは標準ライブラリで動作します。
 2. ソース一式を展開し、**Blueprint Query.bat** をダブルクリックします。接続情報は端末の設定画面に入力します。`ADT.example.ini` の認証情報は空欄のままにしてください。
+   - **SMICM** → **Goto → Services**（Shift+F1）を選び、Active Services で HTTPS 行の **Service Name/Port** を確認します。URL は `https://ホスト:ポート` の形式で入力します。`44300` は一例です。プロキシ経由の場合は SAP Basis に接続先 URL を確認してください。
+   - **SICF** → 仮想ホストに `DEFAULT_HOST` を入力して F8 を押し、`default_host → sap → bc → adt`（ABAP Development Tools）を展開します。`/sap/bc/adt` と上位ノードが有効か確認します。無効な場合や参照権限がない場合は SAP Basis にご相談ください。初回設定画面は手順を案内するだけで、ポートの探索やサービスの有効化は行いません。
 3. ログオン言語、サーバー証明書の検証、スナップショットのマスキングを設定し、保存します。初回取得後はオフラインで照会できます。画面の表示言語と SAP のログオン言語は個別に選べます。繁体字中国語、英語、日本語、簡体字中国語に対応しています。
+
+<details>
+<summary>初回接続時の操作図 · SMICM と SICF</summary>
+
+設定画面の画像をクリックすると拡大できます。小さな画面では「操作図を見る」を選択してください。画像は操作例です。接続先の現在の状態は SAP GUI で確認してください。
+
+**SMICM**　Services を選択し、HTTPS ポートを確認します。
+
+![Goto メニューの Services](../assets/smicm-services.png)　![HTTPS 行のポート番号 44300 は一例](../assets/smicm-https.png)
+
+**SICF**　サービスツリーで ABAP Development Tools を確認します。
+
+![default_host の下にある sap、bc、adt ノード](../assets/sicf-adt.png)
+
+</details>
 
 [4 分間の操作動画（繁体字中国語字幕）](https://youtu.be/bYBY81MYlzM)　·　[日本語版 PDF のダウンロード申請](https://blueprint-query-demo.pages.dev/?lang=ja&action=pdf)　·　[技術移転](https://blueprint-query-demo.pages.dev/?lang=ja&action=transfer)
 

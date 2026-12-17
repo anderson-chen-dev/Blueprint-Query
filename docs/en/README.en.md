@@ -28,7 +28,24 @@ Open **Compare plants** and select **P100** in the center. The name is **Corpora
 
 1. On 64-bit Windows, install Python 3.10 or later with Tcl/Tk. The desktop application uses the Python standard library.
 2. Extract the entire source archive and double-click **Blueprint Query.bat**. Enter authorized SAP connection details in the local setup dialog. Leave the sample credentials in `ADT.example.ini` blank.
+   - **SMICM** → **Goto → Services** (Shift+F1). In Active Services, read **Service Name/Port** on the HTTPS row. Enter the HTTPS host and port only. For example, `https://sap.example.com:44300` uses the sample port `44300`. For proxy access, ask SAP Basis for the external URL.
+   - **SICF** → Enter `DEFAULT_HOST` in Virtual Host and press F8. Follow `default_host → sap → bc → adt` (ABAP Development Tools). Check that `/sap/bc/adt` and its parent nodes are active. If inactive or inaccessible, contact SAP Basis. The first-run guide only explains the checks. It does not probe ports or activate services.
 3. Choose the logon language, certificate verification and snapshot masking settings. Save and wait for the first capture. You can then query offline. The interface and SAP logon languages are independent. Both support Traditional Chinese, English, Japanese and Simplified Chinese.
+
+<details>
+<summary>First connection · SMICM and SICF screenshots</summary>
+
+Click an image in the setup window to enlarge it. On small screens, select **View guide**. The screenshots illustrate the steps and do not show your system's current status.
+
+**SMICM** · Select Services and check the HTTPS port.
+
+![Services in the Goto menu](../assets/smicm-services.png) ![HTTPS with example port 44300](../assets/smicm-https.png)
+
+**SICF** · Locate ABAP Development Tools in the service tree.
+
+![The sap, bc and adt nodes under default_host](../assets/sicf-adt.png)
+
+</details>
 
 [Four-minute video with Traditional Chinese subtitles](https://youtu.be/bYBY81MYlzM) · [Request the English PDF](https://blueprint-query-demo.pages.dev/?lang=en&action=pdf) · [Technology transfer](https://blueprint-query-demo.pages.dev/?lang=en&action=transfer)
 

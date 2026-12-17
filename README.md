@@ -28,7 +28,24 @@
 
 1. 在 Windows x64 安裝含 Tcl/Tk 的 Python 3.10 以上版本。執行本機版只需標準函式庫。
 2. 完整解壓原始碼，雙擊 **Blueprint Query.bat**，在本機設定視窗填寫已授權的連線資料。請將 `ADT.example.ini` 保持空白。
+   - **SMICM** → **Goto → Services**（Shift+F1）。在 Active Services 查看 HTTPS 列的 **Service Name/Port**。網址只填 `https://主機:連接埠`，`44300` 是範例。若透過代理伺服器，請向 SAP Basis 確認對外網址。
+   - **SICF** → 在「虛擬主機」輸入 `DEFAULT_HOST`，按 F8，展開 `default_host → sap → bc → adt`（ABAP Development Tools）。確認 `/sap/bc/adt` 及上層節點已啟用。未啟用或無權查看時，請洽 SAP Basis。
 3. 選擇登入語言、主機憑證驗證與是否去識別化，再儲存。首次擷取後即可離線查詢。介面與 SAP 登入語言各自設定，支援繁中、英文、日文、簡中。
+
+<details>
+<summary>首次連線操作圖 · SMICM 與 SICF</summary>
+
+設定視窗可直接點圖放大，小螢幕請按「查看操作圖」。這些圖片只用來指引操作，不代表目前的 SAP 服務狀態。
+
+**SMICM**　選擇 Services，核對 HTTPS 連接埠。
+
+![Goto 選單中的 Services](docs/assets/smicm-services.png)　![HTTPS 列的 44300 為範例](docs/assets/smicm-https.png)
+
+**SICF**　展開服務樹，找到 ABAP Development Tools。
+
+![default_host 下的 sap、bc 和 adt 節點](docs/assets/sicf-adt.png)
+
+</details>
 
 [四分鐘操作影片（繁中字幕）](https://youtu.be/bYBY81MYlzM)　·　[產品簡介 PDF 下載表單](https://blueprint-query-demo.pages.dev/?lang=zh-Hant&action=pdf)　·　[技術轉移](https://blueprint-query-demo.pages.dev/?lang=zh-Hant&action=transfer)
 

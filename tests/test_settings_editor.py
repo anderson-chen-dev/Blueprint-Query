@@ -9,7 +9,9 @@ from urllib.parse import parse_qs, urlsplit
 from sample import Example, fixture, refresh, settings
 from blueprint_query import Application
 from connection import ADT, Failure, TableFailure
-from first_run import configure, defaults, prompt, prepare, marker
+from first_run import (ADT_BRIEF, ADT_NOTE, ADT_PATH, ADT_STEP, GUIDE_IMAGES, GUIDE_LABELS,
+                       GUIDE_VIEW, PORT_BRIEF, PORT_EXAMPLE, PORT_MENU, PORT_SAMPLE, PORT_STEP,
+                       configure, defaults, prompt, prepare, marker)
 from localization import UI_LANGUAGES, UI_NAMES, SAP_LABELS, SAP_LANGUAGES, preferred_ui, translate, words
 from config_store import protected
 
@@ -176,6 +178,107 @@ class Editor(unittest.TestCase):
         self.assertEqual(translate("憑證錯誤 18，請確認網址、主機名稱和系統時間。","en"),
                          "Certificate error 18. Check the URL, host name and system clock.")
 
+    def test_first_run_sap_guide_and_image_viewer(self):
+        import tkinter as tk
+        from tkinter import ttk
+
+        outer = self
+        old = dict(defaults(self.folder)[1], base_url="", user="", client="", password="", language="ZF")
+        original = self.ini.read_bytes()
+        submit = Mock(side_effect=AssertionError("Preview must not submit settings"))
+
+        def descendants(widget):
+            for item in widget.winfo_children():
+                yield item
+                yield from descendants(item)
+
+        class HiddenViewer(tk.Toplevel):
+            def __init__(self, *args, **kwargs):
+                super().__init__(*args, **kwargs)
+                self.withdraw()
+
+        class Hidden(tk.Tk):
+            def __init__(self):
+                super().__init__()
+                self.withdraw()
+                self.tk.call("tk", "scaling", 96 / 72)
+
+            def winfo_screenwidth(self):
+                return width
+
+            def winfo_screenheight(self):
+                return height
+
+            def mainloop(self):
+                try:
+                    box, = self.winfo_children()
+                    if cached or editing:
+                        outer.assertNotIn("sap_guide", box.children)
+                        return
+                    guide = box.children["sap_guide"]
+                    ui, logon = [w for w in box.winfo_children() if isinstance(w, ttk.Combobox)]
+                    url = box.grid_slaves(row=3, column=1)[0]
+                    title = next(w for w in box.winfo_children()
+                                 if isinstance(w, tk.Label) and w["text"].startswith("Blueprint Query"))
+                    for n, locale in enumerate(UI_LANGUAGES):
+                        ui.current(n)
+                        ui.event_generate("<<ComboboxSelected>>")
+                        self.update()
+                        text = [w["text"] for w in descendants(guide) if isinstance(w, (tk.Label, ttk.Button))]
+                        expected = ((PORT_BRIEF, ADT_BRIEF, GUIDE_VIEW) if width < 990 else
+                                    (PORT_MENU, PORT_STEP, PORT_SAMPLE, ADT_STEP, ADT_PATH, ADT_NOTE))
+                        for key in ("SMICM", "SICF", *expected):
+                            outer.assertIn(translate(key, locale), text)
+                        outer.assertIn(translate(PORT_EXAMPLE, locale),
+                                       [w["text"] for w in box.winfo_children() if isinstance(w, tk.Label)])
+                        outer.assertFalse(url.get())
+                        outer.assertEqual(logon.current(), 0)
+                        desc = next(w for w in box.winfo_children() if isinstance(w, tk.Label)
+                                    and w["text"] == translate("介面語言", locale))
+                        outer.assertLessEqual(title.winfo_x() + title.winfo_reqwidth(), desc.winfo_x())
+                        outer.assertLessEqual(box.winfo_reqwidth(), width-12)
+                        outer.assertLessEqual(box.winfo_reqheight(), height-60)
+                    pics = [w for w in descendants(guide) if isinstance(w, tk.Button) and w["image"]]
+                    if not available:
+                        outer.assertFalse(pics)
+                        outer.assertIn("ABAP Development Tools", text)
+                        return
+                    if width < 990:
+                        button, = [w for w in descendants(guide) if isinstance(w, ttk.Button)]
+                        actions = [button.invoke]
+                    else:
+                        outer.assertEqual(len(pics), 3)
+                        actions = [p.invoke for p in pics]
+                    for index, action in enumerate(actions):
+                        action()
+                        self.update()
+                        viewer = self.children["sap_images"]
+                        tabs, = [w for w in viewer.winfo_children() if isinstance(w, ttk.Notebook)]
+                        outer.assertEqual(len(tabs.tabs()), 3)
+                        outer.assertEqual(tabs.index("current"), index)
+                        outer.assertLessEqual(viewer.winfo_reqwidth(), width-12)
+                        outer.assertLessEqual(viewer.winfo_reqheight(), height-60)
+                        viewer.destroy()
+                finally:
+                    self.destroy()
+
+        for key in GUIDE_LABELS:
+            self.assertIn(key, words())
+            self.assertTrue(all(words()[key]))
+        for width, height, cached, editing, available in (
+            (1920, 1080, False, False, True), (1024, 768, False, False, True),
+            (800, 600, False, False, True), (1280, 800, False, False, False),
+            (1280, 800, True, False, True), (1280, 800, False, True, True),
+        ):
+            files = GUIDE_IMAGES if available else ("missing-guide.png",)
+            with self.subTest(width=width, cached=cached, editing=editing, available=available), \
+                    patch.object(tk, "Tk", Hidden), patch.object(tk, "Toplevel", HiddenViewer), \
+                    patch("first_run.GUIDE_IMAGES", files), \
+                    patch("socket.create_connection", side_effect=AssertionError("Unexpected connection")):
+                self.assertFalse(prompt(old, submit, cached, editing=editing))
+        submit.assert_not_called()
+        self.assertEqual(self.ini.read_bytes(), original)
+
     def test_native_setup_four_languages_and_blank_password(self):
         import tkinter as tk
         from tkinter import ttk
@@ -187,6 +290,7 @@ class Editor(unittest.TestCase):
                 self.withdraw()
             def mainloop(self):
                 box,=self.winfo_children()
+                outer.assertNotIn("sap_guide", box.children)
                 interface,logon=[w for w in box.winfo_children() if isinstance(w,ttk.Combobox)]
                 outer.assertEqual(tuple(interface["values"]),UI_NAMES)
                 outer.assertEqual(tuple(logon["values"]),SAP_LABELS)
