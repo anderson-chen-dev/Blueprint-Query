@@ -1,0 +1,209 @@
+未記錄 SAP 版本|SAP version not recorded|SAP バージョン未記録
+請從「連線設定」開啟本機編輯視窗。|Open the desktop editor from Connection settings.|接続設定からデスクトップの編集画面を開いてください。
+連線設定已變更，請重新整理頁面。|Connection settings have changed. Reload the page.|接続設定が変更されました。ページを再読み込みしてください。
+正在讀取 SAP，請完成後再修改設定。|SAP data is being read. Wait until it finishes before editing settings.|SAP データを読み込み中です。完了してから設定を変更してください。
+無法開啟本機設定視窗。|The desktop settings window could not open.|デスクトップの設定画面を開けません。
+請選擇有效的更新組別。|Choose a valid update group.|有効な更新グループを選択してください。
+請先儲存或取消本機的連線設定。|Save or cancel the changes in the desktop settings window first.|先にデスクトップの接続設定を保存またはキャンセルしてください。
+讀取連線設定|Reading connection settings|接続設定を読み込んでいます
+本機快照寫入失敗，請檢查磁碟空間和資料夾權限。|Could not save the snapshot. Check disk space and folder permissions.|スナップショットを保存できません。空き容量とフォルダーの権限を確認してください。
+更新未完成 ({0})，請重試或檢查設定。|Update incomplete ({0}). Try again or check the settings.|更新が完了しませんでした（{0}）。再試行するか設定を確認してください。
+版本未提供欄位|Fields unavailable in this version|このバージョンに存在しない項目
+請先確認是否觀看程式碼。|Confirm that you want to view source code.|ソースコードを表示するか確認してください。
+請使用未去識別化的快照查看程式碼。|Open an unmasked snapshot to view source code.|ソースコードを表示するには匿名化していないスナップショットを使用してください。
+請從客製程式與增強明細選擇物件。|Select an object in Custom code & exits.|「カスタム開発・拡張」の明細からオブジェクトを選択してください。
+找不到對應的程式碼物件，請重新選取該筆明細。|No source object found. Select the record again.|該当するソースオブジェクトがありません。明細を再選択してください。
+連線或去識別化設定已變更，請重新整理頁面。|Connection or masking settings have changed. Reload the page.|接続または匿名化の設定が変更されました。ページを再読み込みしてください。
+快照已切換，請重新整理頁面。|The snapshot has changed. Reload the page.|スナップショットが切り替わりました。ページを再読み込みしてください。
+找不到查詢項目。|Query not found.|該当する照会がありません。
+本機工作階段已更換，請重新整理頁面。|Your local session has changed. Reload the page.|ローカルセッションが変わりました。ページを再読み込みしてください。
+尚未確認更新。請選擇組別並按「確定更新」。|Select an update group and confirm the update.|更新グループを選んで「更新を確認」を押してください。
+請確認查詢條件。|Check the search criteria.|検索条件を確認してください。
+本機資料夾讀取失敗，請檢查檔案權限。|Could not read the local folder. Check file permissions.|ローカルフォルダーを読み取れません。ファイル権限を確認してください。
+找不到 ADT.ini，請先設定連線。|ADT.ini is missing. Set up the connection first.|ADT.ini がありません。先に接続を設定してください。
+快照時間|Snapshot time|取得日時
+未擷取|Not captured|未取得
+已取消設定，未啟動連線。雙擊 Blueprint Query.bat 可再設定。|Setup cancelled. Double-click Blueprint Query.bat to try again.|設定をキャンセルしました。Blueprint Query.bat をダブルクリックしてやり直してください。
+入口已啟動|Portal started|ポータルを開始しました
+偵測到另一個入口仍在執行，本次改用另一個本機連接埠。|Another portal is running. This session uses a different local port.|他のポータルが起動しているため、別のローカルポートを使用します。
+本機連接埠無法使用，請改用 --port 指定其他連接埠。|Local port unavailable. Specify another port with --port.|ローカルポートを使用できません。--port で別のポートを指定してください。
+請保留此視窗。按 Ctrl+C 結束服務。|Keep this window open. Press Ctrl+C to stop the service.|この画面は開いたままにしてください。Ctrl+C でサービスを停止できます。
+正在關閉入口。若有更新，將在完成後結束。|Closing the portal after any update in progress finishes.|進行中の更新が終わり次第、ポータルを閉じます。
+本機檔案或網路操作失敗|Local file or network operation failed|ローカルファイルまたはネットワークの操作に失敗しました
+請以 Blueprint Query.bat --setup 填寫網址、Client、帳號及密碼。|Enter the URL, client, user and password in Connection settings.|接続設定で URL、クライアント、ユーザー、パスワードを入力してください。
+請以 Blueprint Query.bat --setup 確認三碼 Client、帳號和密碼。|Check the three-digit client, user and password in Connection settings.|接続設定で 3 桁のクライアント、ユーザー、パスワードを確認してください。
+verify_tls 請設定為 true 或 false。|Set verify_tls to true or false.|verify_tls を true または false に設定してください。
+語言請填 ZF、ZH、EN、DE、JA、FR、ES、KO、IT 或 PT。|Select a supported SAP logon language.|サポートされている SAP ログオン言語を選択してください。
+找不到 ADT.ini，請雙擊 Blueprint Query.bat 設定連線。|ADT.ini was not found. Double-click Blueprint Query.bat to set up the connection.|ADT.ini がありません。Blueprint Query.bat をダブルクリックして接続を設定してください。
+無法讀取連線設定。請檢查設定檔是否完整或執行 Blueprint Query.bat --setup。|Could not read the connection settings. Check the file or run Blueprint Query.bat --setup.|接続設定を読み取れません。ファイルを確認するか、Blueprint Query.bat --setup を実行してください。
+資料預覽格式不符。|Unexpected data preview format.|データプレビューの形式が正しくありません。
+無法解析 ADT 的 XML 回應。|Could not parse the ADT XML response.|ADT の XML 応答を解析できません。
+回應不是 ADT 資料預覽，請核對登入及權限。|The response is not an ADT preview. Check sign-in and permissions.|ADT データプレビューの応答ではありません。ログオンと権限を確認してください。
+缺少欄位資訊或資料集。|Field information or data is missing.|項目情報またはデータがありません。
+回傳欄位與查詢定義不符。|The returned fields do not match the query definition.|返された項目が照会定義と一致しません。
+資料列格式不符。|Unexpected row format.|データ行の形式が正しくありません。
+欄位缺漏或筆數不一致。|Fields are missing or row counts differ.|項目がないか、件数が一致しません。
+不支援此 SAP 物件名稱。|Unsupported SAP object name.|この SAP オブジェクト名はサポートされていません。
+此物件無法直接讀取程式碼。|Source code is not available directly for this object.|このオブジェクトからソースコードを直接取得できません。
+伺服器憑證與已登記的指紋不一致，已中止登入。請向管理員核對，再以 Blueprint Query.bat --setup 更新進階設定。|The server certificate does not match the saved fingerprint. Sign-in stopped. Check with your administrator and update the advanced connection settings.|サーバー証明書と登録済みの指紋が一致しないため、ログオンを中止しました。管理者に確認し接続の詳細設定を更新してください。
+程式碼超過單次讀取容量，請直接在 SAP ADT 檢視。|Source file too large. View it in SAP ADT.|ソースコードが大きすぎます。SAP ADT で確認してください。
+單批回應過大，無法安全解析。|The response is too large to process safely.|応答が大きすぎるため安全に処理できません。
+SAP 登入失敗 (401)，請核對 Client、帳號及密碼。|SAP sign-in failed (401). Check the client, user and password.|SAP ログオンに失敗しました（401）。クライアント、ユーザー、パスワードを確認してください。
+SAP 拒絕讀取程式碼 (403)，請確認此物件的 ADT 顯示權限。|SAP denied source access (403). Check ADT display permissions for this object.|SAP がソースの取得を拒否しました（403）。このオブジェクトの ADT 照会権限を確認してください。
+ADT 找不到可讀的啟用版本或不支援此物件 ({0})。請核對物件與客製快照。|ADT found no readable active version or does not support this object ({0}). Check the object and snapshot.|有効バージョンが読み取れないか、ADT がこのオブジェクトに対応していません（{0}）。オブジェクトとスナップショットを確認してください。
+無法讀取程式碼 (HTTP {0})，請確認 SAP ADT 服務。|Could not read the source (HTTP {0}). Check the SAP ADT service.|ソースを読み取れません（HTTP {0}）。SAP ADT サービスを確認してください。
+SAP 回應不是純文字程式碼，請確認登入狀態及 ADT 服務。|SAP did not return plain text source code. Check the session and ADT service.|SAP からプレーンテキストのソースが返されません。セッションと ADT サービスを確認してください。
+HTTP 403 · ADT discovery 連線遭拒，尚未讀取資料表。請核對主機、Client 和帳號，並請 Basis 檢查 SICF、S_ADT_RES 及代理伺服器。|HTTP 403 · ADT discovery denied before any table was read. Check the host, client and user. Ask Basis to check SICF, S_ADT_RES and the proxy.|HTTP 403 · ADT discovery へのアクセスが拒否されました。テーブルはまだ読み込んでいません。ホスト、クライアント、ユーザーを確認し、Basis 担当者に SICF、S_ADT_RES、プロキシの確認を依頼してください。
+HTTP 403 · ADT 資料預覽要求有效的 CSRF 權杖。請重新更新，若仍失敗，請 Basis 檢查工作階段與代理伺服器。|HTTP 403 · ADT preview requires a valid CSRF token. Retry the update. If it fails again, ask Basis to check the session and proxy.|HTTP 403 · ADT データプレビューには有効な CSRF トークンが必要です。再度更新し、解決しなければ Basis 担当者にセッションとプロキシの確認を依頼してください。
+HTTP 403 · ADT datapreview/freestyle 拒絕資料預覽。請確認此服務與資料表的讀取權限。|HTTP 403 · ADT datapreview/freestyle denied the preview. Check access to the service and read permissions for the table.|HTTP 403 · ADT datapreview/freestyle でプレビューが拒否されました。サービスとテーブルの読取権限を確認してください。
+ADT 回傳 HTTP {0}。請確認 /sap/bc/adt/{1} 是否支援、已啟用並允許此帳號讀取。|ADT returned HTTP {0}. Check that /sap/bc/adt/{1} is supported, active and accessible to this user.|ADT が HTTP {0} を返しました。/sap/bc/adt/{1} がサポートされ、有効で、このユーザーからアクセスできることを確認してください。
+ADT 回傳 {0}，請核對資料表、欄位或讀取權限。|ADT returned {0}. Check the table, fields and read access.|ADT が {0} を返しました。テーブル、項目、読取権限を確認してください。
+ADT 回傳 HTTP {0}，請確認服務及權限。|ADT returned HTTP {0}. Check service availability and permissions.|ADT が HTTP {0} を返しました。サービスと権限を確認してください。
+未取得 ADT 驗證權杖，請核對登入方式及權限。|No ADT token received. Check authentication and permissions.|ADT トークンを取得できません。認証方法と権限を確認してください。
+SAP 使用自簽憑證（代碼 18），此網址沒有已登記的指紋。請關閉入口並重新雙擊 Blueprint Query.bat，核對該環境的憑證。|Self-signed SAP certificate (18). This URL has no saved fingerprint. Check the certificate in Connection settings.|SAP の自己署名証明書（18）です。この URL に指紋が登録されていません。接続設定で証明書を確認してください。
+SAP HTTPS 憑證已過期。請在「Blueprint Query.bat --setup」的進階設定填入管理員確認的 SHA-256 指紋。|The SAP HTTPS certificate has expired. In Connection settings, enter the SHA-256 fingerprint verified by your administrator.|SAP HTTPS 証明書の有効期限が切れています。接続設定に管理者が確認した SHA-256 指紋を入力してください。
+憑證與網址不符。請在「Blueprint Query.bat --setup」改用憑證列出的主機名稱。|The certificate does not match the URL. Use the host name listed on the certificate.|証明書と URL が一致しません。証明書に記載のホスト名を使用してください。
+憑證尚未生效。請確認電腦日期及憑證生效日。|The certificate is not valid yet. Check the computer date and the certificate start date.|証明書は有効期間前です。PC の日付と証明書の開始日を確認してください。
+HTTPS 憑證驗證失敗（代碼 {0}）。請確認系統時間與信任鏈，必要時從「Blueprint Query.bat --setup」指定管理員提供的 CA 檔案。|HTTPS verification failed (code {0}). Check the system clock and trust chain. If necessary, specify your administrator's CA file in Connection settings.|HTTPS 証明書の検証に失敗しました（コード {0}）。時刻と信頼チェーンを確認し、必要に応じて接続設定で管理者提供の CA ファイルを指定してください。
+HTTPS 憑證驗證失敗，請確認主機名稱、信任鏈與憑證有效期。|HTTPS verification failed. Check the host name, trust chain and certificate validity.|HTTPS 証明書の検証に失敗しました。ホスト名、信頼チェーン、証明書の有効期限を確認してください。
+SAP 連線逾時，請確認網路或調整 timeout。|SAP connection timed out. Check the network or adjust the timeout.|SAP 接続がタイムアウトしました。ネットワークを確認するかタイムアウトを調整してください。
+無法連線至 ADT，請確認網路、VPN、主機與連接埠。|Cannot connect to ADT. Check the network, VPN, host and port.|ADT に接続できません。ネットワーク、VPN、ホスト、ポートを確認してください。
+SAP 程式碼的字元編碼無法辨識，請在 ADT 檢視。|Unrecognized source encoding. View the code in ADT.|ソースの文字コードを認識できません。ADT で確認してください。
+SAP 未傳回程式碼，請確認該物件有啟用版本。|SAP returned no source code. Check for an active version.|SAP からソースが返されません。有効バージョンを確認してください。
+SAP 未傳回有效的 ABAP 程式碼，請確認登入狀態及 ADT 服務。|Invalid ABAP source received. Check the session and ADT service.|有効な ABAP ソースが返されません。セッションと ADT サービスを確認してください。
+無法核對 SAP 筆數。|Could not verify the SAP row count.|SAP の件数を確認できません。
+ADT 回傳筆數超過本批要求，請核對資料來源。|ADT returned more rows than requested for this batch. Check the source.|ADT の返却件数が今回の要求を超えました。データソースを確認してください。
+文字語言與設定不符。|Text language does not match the settings.|テキスト言語が設定と一致しません。
+{0} 已達擷取上限，部分名稱與說明可能缺漏。|{0} reached the capture limit. Some names and descriptions may be missing.|{0} は取得上限に達しました。一部の名称や説明が欠けている可能性があります。
+{0} 未取得名稱與說明。{1}|Names and descriptions unavailable for {0}. {1}|{0} の名称と説明を取得できません。{1}
+文字語言與查詢條件不符。|Text language does not match the query.|テキスト言語が検索条件と一致しません。
+{0} 已達擷取上限，部分文字可能缺漏。|{0} reached the capture limit. Some texts may be missing.|{0} は取得上限に達しました。一部のテキストが欠けている可能性があります。
+{0} 未取得文字。{1}|No text retrieved for {0}. {1}|{0} のテキストを取得できません。{1}
+（簡中）|(Simplified Chinese)|（簡体字中国語）
+（內建繁中）|(built-in Traditional Chinese)|（内蔵繁体字中国語）
+{0} 無法建立安全的續讀條件，更新中止。|{0} cannot resume safely. Update stopped.|{0} の安全な継続条件を作成できないため、更新を中止しました。
+{0} 續讀時來源群組已變更，請重新更新。|The source group for {0} changed while reading. Update again.|{0} のデータグループが読取中に変更されました。再度更新してください。
+{0} 分批交界未能核對，更新中止。|Could not verify the batch boundary for {0}. Update stopped.|{0} のバッチ境界を確認できないため、更新を中止しました。
+回傳的 Client 與設定不一致，已中止更新。|The returned client differs from the configured client. Update stopped.|応答のクライアントが設定と異なるため、更新を中止しました。
+{0} 續讀時出現重複識別鍵，更新中止。|Duplicate key while reading {0}. Update stopped.|{0} の読取中にキーが重複したため、更新を中止しました。
+{0} 讀取未完整（{1} / {2}），請重新更新。|Only part of {0} was read ({1} of {2}). Update again.|{0} の読取が不完全です（{1} / {2}）。再度更新してください。
+{0} 分批讀取期間來源筆數變更，請重新更新。|The row count for {0} changed during capture. Update again.|{0} の取得中に件数が変わりました。再度更新してください。
+無法解密 ADT.ini。請使用原電腦及 Windows 帳號，或在新的資料夾重新設定連線。原設定檔未變更。|Cannot decrypt ADT.ini. Use the original PC and Windows account or set up a new folder. The original file is unchanged.|ADT.ini を復号できません。元の PC と Windows アカウントを使うか、新しいフォルダーで接続を設定してください。元ファイルに変更はありません。
+加密的 ADT.ini 需要 Windows 使用者資料保護服務。|The encrypted ADT.ini requires Windows user data protection.|暗号化された ADT.ini には Windows のユーザーデータ保護が必要です。
+ADT.ini 格式或大小不符，未寫入設定。|Invalid ADT.ini format or size. Settings were not saved.|ADT.ini の形式またはサイズが正しくありません。設定は保存されませんでした。
+Windows 無法加密 ADT.ini，未寫入明文。|Windows could not encrypt ADT.ini. No plain text was written.|Windows で ADT.ini を暗号化できません。平文は保存されていません。
+ADT.ini 無法解析，原設定檔未變更。|Cannot parse ADT.ini. The file is unchanged.|ADT.ini を解析できません。ファイルに変更はありません。
+ADT.ini 缺少 SAP 或 Query 設定區段，原設定檔未變更。|ADT.ini is missing the SAP or Query section. The file is unchanged.|ADT.ini に SAP または Query セクションがありません。ファイルに変更はありません。
+加密驗證失敗，原設定檔未變更。|Encryption verification failed. The file is unchanged.|暗号化の検証に失敗しました。ファイルに変更はありません。
+另一個視窗正在儲存連線設定，請稍後再試。|Another window is saving settings. Try again shortly.|別の画面で設定を保存しています。しばらくしてからやり直してください。
+密文寫入驗證失敗，原設定檔未變更。|Could not verify the encrypted file. The file is unchanged.|暗号化ファイルを検証できません。ファイルに変更はありません。
+ADT.ini 不能使用檔案連結，原設定檔未變更。|ADT.ini cannot be a file link. The file is unchanged.|ADT.ini にファイルリンクは使えません。ファイルに変更はありません。
+設定檔已由其他程式變更，請重新開啟設定。|Another program changed the file. Open settings again.|他のプログラムがファイルを変更しました。設定画面を開き直してください。
+無法讀取設定範本。請檢查 ADT.ini 及 ADT.example.ini 的格式，原檔未變更。|Cannot read the template. Check the format of ADT.ini and ADT.example.ini. The original is unchanged.|テンプレートを読み取れません。ADT.ini と ADT.example.ini の形式を確認してください。元ファイルに変更はありません。
+未取得互動視窗，請在桌面雙擊 Blueprint Query.bat 設定連線。|No interactive window is available. Double-click Blueprint Query.bat on the desktop to set up the connection.|対話画面を開けません。デスクトップで Blueprint Query.bat をダブルクリックして接続を設定してください。
+產品版本未判定|SAP product not identified|SAP 製品バージョン未判定
+CVERS 未提供可辨識的 S4CORE 或 SAP_APPL 版本。使用通用查詢清單。|CVERS did not identify S4CORE or SAP_APPL. Using the standard query list.|CVERS で S4CORE または SAP_APPL のバージョンを識別できないため、共通の照会一覧を使います。
+元件筆數不符。|Component counts differ.|コンポーネントの件数が一致しません。
+元件資料無法判定。|Cannot identify the components.|コンポーネントを判定できません。
+元件清單不完整。|Incomplete component list.|コンポーネント一覧が不完全です。
+無法核對 CVERS，請確認版本及讀取權限。使用通用查詢清單。|Cannot verify CVERS. Check the version and read access. Using the standard query list.|CVERS を確認できません。バージョンと読取権限を確認してください。共通の照会一覧を使います。
+本次無法核對 CVERS，已保留原快照。請確認 SAP 元件版本的讀取權限。|Could not verify CVERS. Kept the existing snapshot. Check read access to SAP component versions.|CVERS を確認できないため、元のスナップショットを保持しました。SAP コンポーネントバージョンの読取権限を確認してください。
+CVERS 未完整提供先前的軟體元件，已保留原快照。請核對版本及讀取權限。|CVERS did not return all previous components. Kept the existing snapshot. Check version and access.|CVERS の情報に以前のコンポーネントが不足しています。元のスナップショットを保持しました。バージョンと権限を確認してください。
+ECC 使用 T881、T882G 核對分類帳，略過此 S/4HANA 設定。|ECC uses T881 and T882G for ledgers. This S/4HANA setting is skipped.|ECC では T881 と T882G で元帳を照会するため、この S/4HANA 設定をスキップします。
+DD03L 回應不完整。|Incomplete DD03L response.|DD03L の応答が不完全です。
+DD03L 回應範圍不符。|Unexpected DD03L response scope.|DD03L の応答範囲が一致しません。
+無法確認 DD03L 的可用性。|Cannot verify DD03L availability.|DD03L が利用可能か確認できません。
+未能完整讀取 DD03L，改用固定欄位。請核對字典權限和未取得的表。|DD03L could not be read in full. Using predefined fields. Check dictionary access and missing tables.|DD03L を完全に読み取れないため、定義済み項目を使います。ディクショナリ権限と未取得テーブルを確認してください。
+{0} 不在本次字典核對範圍。|{0} is outside the scope of this dictionary check.|{0} は今回のディクショナリ確認の対象外です。
+目前系統的 DD03L 找不到 {0} 的有效欄位。|No active fields for {0} in this system’s DD03L.|このシステムの DD03L に {0} の有効な項目がありません。
+{0} 缺少必要欄位 {1}，未執行查詢。|Skipped {0}. Required fields missing: {1}.|{0} に必須項目 {1} がないため照会をスキップしました。
+{0} 的用戶端欄位和查詢定義不符。|The client field of {0} differs from the query definition.|{0} のクライアント項目が照会定義と一致しません。
+T000 缺少 LOGSYS，無法安全核對 EWM 的來源系統。|T000 lacks LOGSYS. Cannot verify the EWM source system.|T000 に LOGSYS がないため、EWM のソースシステムを確認できません。
+{0} 缺少對照欄位 {1}。|{0} is missing mapping fields {1}.|{0} に対応項目 {1} がありません。
+此版快照尚未擷取本項，請按「更新資料」。|This snapshot does not contain the item. Select Update data.|この項目はまだ取得されていません。「データ更新」を選択してください。
+無法讀取本機快照，請檢查 local 資料夾及 previous.json 備份。|Cannot read the snapshot. Check the local folder and previous.json backup.|スナップショットを読み取れません。local フォルダーと previous.json バックアップを確認してください。
+已有更新工作進行中，請等待完成。|An update is in progress. Wait for it to finish.|更新処理中です。完了までお待ちください。
+本機別名金鑰異常，請檢查 local 資料夾。|Invalid local alias key. Check the local folder.|ローカルの別名キーに問題があります。local フォルダーを確認してください。
+識別鍵重複，請核對 DDIC 或文字表分配。|Duplicate key. Check DDIC or text table assignments.|キーが重複しています。DDIC またはテキストテーブルの割当を確認してください。
+尚未擷取。請點選上方「{0}」讀取此表。|Not captured. Select “{0}” above to read this table.|未取得です。上の「{0}」を選択してこのテーブルを取得してください。
+找不到指定的更新範圍。|Update scope not found.|指定の更新範囲が見つかりません。
+請先完成核心設定，再擷取其他組別。|Capture core settings before other groups.|他のグループの前に基本設定を取得してください。
+登入 SAP ADT|Signing in to SAP ADT|SAP ADT にログオン中
+辨識 SAP 產品與元件版本|Identifying SAP product and component versions|SAP 製品とコンポーネントのバージョンを判定中
+偵測到 SAP 版本已變更，請先更新核心設定。原快照已保留。|The SAP version has changed. Update core settings first. The previous snapshot was kept.|SAP バージョンが変わりました。先に基本設定を更新してください。前のスナップショットは保持されています。
+未取得用戶端或公司代碼，請確認範圍與讀取權限。|No client or company code was returned. Check the scope and read access.|クライアントまたは会社コードを取得できません。対象範囲と読取権限を確認してください。
+{0} 更新中止。{1}|{0} update stopped. {1}|{0} の更新を中止しました。{1}
+儲存本機快照|Saving local snapshot|ローカルスナップショットを保存中
+左側工廠不在目前範圍。|The first plant is outside this scope.|左のプラントは対象範囲外です。
+請選擇目前範圍內的另一座工廠。|Select another plant within this scope.|範囲内の別のプラントを選択してください。
+未知的藍圖檢視。|Unknown blueprint view.|不明なブループリント表示です。
+請重新選擇組織範圍。|Select the organization scope again.|組織の対象範囲を再選択してください。
+此銷售組織不屬於目前選取的公司。|This sales organization is outside the selected company.|この販売組織は選択した会社に属していません。
+所選工廠不在這份供貨或公司範圍內。|The selected plant is outside this company or delivery scope.|選択したプラントはこの会社または供給の範囲外です。
+查詢字串最多 150 個字元。|Enter up to 150 characters.|検索文字列は 150 文字以内で入力してください。
+分頁參數錯誤。|Invalid page settings.|ページ設定が正しくありません。
+請選擇有效的擷取組別。|Select a valid capture group.|有効な取得グループを選択してください。
+請選擇有效的 SAP 模組。|Select a valid SAP module.|有効な SAP モジュールを選択してください。
+公司代碼不在這份快照中。|Company code not in this snapshot.|このスナップショットに会社コードがありません。
+所選公司已不在快照內。|The selected company is no longer in this snapshot.|このスナップショットに選択した会社はありません。
+找不到這張設定表。|Settings table not found.|設定テーブルが見つかりません。
+公司連結已失效。|Company link expired.|会社のリンクが無効になっています。
+無效的代碼連結。|Invalid code link.|コードのリンクが無効です。
+不支援的排序欄位。|Unsupported sort field.|この項目では並べ替えできません。
+無法開啟本機資料庫，請確認 local 資料夾完整。|Cannot open the local database. Check the local folder.|ローカルデータベースを開けません。local フォルダーを確認してください。
+快照識別鍵重複，無法核對資料。|Duplicate snapshot keys prevent verification.|スナップショットのキーが重複しているため、データを確認できません。
+專案參考索引無法讀取。通用設定主題仍可查詢。|The project reference index is unavailable. General settings topics remain searchable.|プロジェクト索引を読み取れません。共通設定のトピックは検索できます。
+核對資料表與欄位|Checking tables and fields|テーブルと項目を確認中
+此版快照缺少欄位，請更新「{0}」。|Fields missing from this snapshot. Update “{0}”.|スナップショットに項目が不足しています。「{0}」を更新してください。
+傳統 BAdI 實作|Classic BAdI implementations|従来型 BAdI 実装
+傳統 BAdI 定義|Classic BAdI definitions|従来型 BAdI 定義
+CMOD 專案|CMOD projects|CMOD プロジェクト
+SMOD 增強|SMOD enhancements|SMOD 拡張
+表單介面|Form interfaces|フォームインタフェース
+傳輸物件定義|Transport object definitions|移送オブジェクト定義
+套件定義|Package definitions|パッケージ定義
+附加結構|Append structures|追加構造
+僅部分資料|Partial data|一部のデータのみ
+套件連結已失效，請回到套件清單重新選取。|Package link expired. Select it again in the package list.|パッケージリンクが無効です。一覧で再選択してください。
+此列沒有套件代碼。|This row has no package code.|この行にパッケージコードがありません。
+套件定義不在快照內，依物件目錄的套件指派顯示。|Package definition not in snapshot. Showing assignments from the object directory.|パッケージ定義がスナップショットにないため、オブジェクトディレクトリの割当を表示しています。
+上層套件指向自己，請核對套件指派。|The parent package refers to itself. Check the assignment.|上位パッケージが自分自身を参照しています。割当を確認してください。
+套件間有循環指派，請核對上層套件。|Circular package assignment. Check the parent packages.|パッケージの割当に循環があります。上位パッケージを確認してください。
+TRDIR {0}，部分程式類型待確認。|TRDIR {0}. Some program types need review.|TRDIR {0}。一部のプログラムタイプは要確認です。
+類型待確認|Type to verify|タイプ要確認
+去識別化檢視隱藏說明與程式碼，無法核對的物件保留在待分類項目。|Masking hides descriptions and code. Objects with unverified types remain unclassified.|匿名化により説明とソースを非表示にしています。タイプを確認できないオブジェクトは未分類です。
+此快照尚未補齊字典類別與說明。請更新「客製與增強」一次。|This snapshot lacks dictionary types and descriptions. Update Custom code & exits.|ディクショナリの種類と説明が不足しています。「カスタム開発・拡張」を更新してください。
+有 {0} 個字典物件缺少明確類別，列入「資料表或結構（待分類）」。|{0} dictionary objects without a confirmed type are listed under unclassified tables or structures.|種別を確認できなかったディクショナリオブジェクト {0} 件は「テーブルまたは構造（未分類）」に含まれています。
+TADIR 套件目錄筆數有變動，請重新更新。|The package directory count in TADIR changed. Update again.|TADIR のパッケージ一覧の件数が変わりました。再度更新してください。
+套件結構補充|Package structure details|パッケージ構成の補足
+只取得部分資料。|Only partial data obtained.|データを一部のみ取得しました。
+未取得，請核對版本及授權。|Unavailable. Check version and permissions.|取得できません。バージョンと権限を確認してください。
+交易啟動程式 · TSTC|Transaction start program · TSTC|トランザクション起動プログラム · TSTC
+群組成員 · ENLFDIR|Group member · ENLFDIR|グループメンバー · ENLFDIR
+群組成員 · TFDIR|Group member · TFDIR|グループメンバー · TFDIR
+增強實作 Include · ENHINCINX|Enhancement implementation include · ENHINCINX|拡張実装インクルード · ENHINCINX
+BAdI 實作類別 · BADI_IMPL|BAdI implementation class · BADI_IMPL|BAdI 実装クラス · BADI_IMPL
+傳統 BAdI 實作類別 · SXC_CLASS|Classic BAdI implementation class · SXC_CLASS|従来型 BAdI 実装クラス · SXC_CLASS
+增強元件函式 · MODSAP|Enhancement component function · MODSAP|拡張コンポーネント汎用モジュール · MODSAP
+程式目錄 · TADIR|Program directory · TADIR|プログラムディレクトリ · TADIR
+物件目錄 · TADIR|Object directory · TADIR|オブジェクトディレクトリ · TADIR
+函式目錄 · TADIR|Function directory · TADIR|汎用モジュールディレクトリ · TADIR
+程式目錄 · TRDIR|Program directory · TRDIR|プログラムディレクトリ · TRDIR
+客製 Include · D010INC|Custom include · D010INC|カスタムインクルード · D010INC
+函式模組 ·|Function module ·|汎用モジュール ·
+BAdI 介面 · BADI_MAIN|BAdI interface · BADI_MAIN|BAdI インタフェース · BADI_MAIN
+BAdI 預設類別 · BADI_MAIN|Default BAdI class · BADI_MAIN|BAdI デフォルトクラス · BADI_MAIN
+傳統 BAdI 介面 · SXS_INTER|Classic BAdI interface · SXS_INTER|従来型 BAdI インタフェース · SXS_INTER
+BTE 客戶函式 ·|BTE customer function ·|BTE 顧客汎用モジュール ·
+指紋檔格式異常，未修改。|Invalid fingerprint file. No changes were made.|指紋ファイルの形式が不正です。変更はありません。
+無法載入 CA 檔案。請選擇管理員提供的 PEM 檔。|Cannot load the CA file. Choose the PEM file provided by your administrator.|CA ファイルを読み込めません。管理者が提供した PEM ファイルを選択してください。
+憑證與已登記指紋不同。請向管理員核對新指紋後再更新進階設定。|Certificate fingerprint mismatch. Verify the new fingerprint with your administrator before changing settings.|証明書の指紋が一致しません。設定を変更する前に新しい指紋を管理者に確認してください。
+憑證錯誤 {0}，請確認網址、主機名稱和系統時間。|Certificate error {0}. Check the URL, host name and system clock.|証明書エラー {0}。URL、ホスト名、システム時刻を確認してください。
+伺服器憑證與已登記指紋不同。請先向管理員核對，未覆蓋原設定。|The certificate does not match the saved fingerprint. Verify it with your administrator. Original settings retained.|証明書が登録済みの指紋と一致しません。管理者に確認してください。元の設定は保持しています。
+確認登記這個網址請輸入 YES，其他輸入會取消|Enter YES to register the URL. Any other input cancels.|URL を登録するには YES と入力してください。それ以外はキャンセルされます。
+已取消，未變更設定。|Cancelled. Settings are unchanged.|キャンセルしました。設定に変更はありません。
+憑證驗證未通過（代碼 {0}）。請向該環境管理員核對並輸入此主機憑證的 SHA-256。取消可返回設定並指定 CA 檔案。|Certificate verification failed (code {0}). Ask your administrator to confirm the server fingerprint, then enter its SHA-256 value. Or cancel and select a CA file.|証明書の検証に失敗しました（コード {0}）。管理者に確認したサーバー証明書の SHA-256 指紋を入力するか、キャンセルして CA ファイルを指定してください。
+未輸入或指紋不符，沒有變更設定。|Fingerprint missing or incorrect. No changes were made.|指紋が未入力または不一致です。設定に変更はありません。
+指紋檔已更新，請重試。|The fingerprint file changed. Try again.|指紋ファイルが変更されました。再試行してください。
+連接埠必須介於 1 至 65535。|Use a port from 1 to 65535.|ポートは 1～65535 を指定してください。
+尚無快照。首次啟動入口會自動讀取。|No local snapshot yet. First launch will capture core settings.|スナップショットがありません。初回起動時に基本設定を取得します。

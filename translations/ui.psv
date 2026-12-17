@@ -1,0 +1,243 @@
+介面語言|Interface language|表示言語|界面语言
+SAP 企業藍圖|SAP Blueprint|SAP 企業ブループリント
+主要功能|Main menu|メインメニュー
+關閉選單|Close menu|メニューを閉じる
+切換側欄|Toggle sidebar|サイドバーの切替
+工作區|Workspace|ワークスペース
+藍圖總覽|Blueprint overview|全体概要
+組織關聯|Organization map|組織関連図
+更新紀錄|Refresh history|更新履歴
+手冊對照|Manual index|マニュアル照合
+資料專區|Data explorer|データ検索
+模組查詢|Modules|モジュール
+核心設定|Core settings|基本設定
+模組參數|Module settings|モジュール設定
+客製與增強|Custom code|開発・拡張
+客製程式與增強|Custom code & exits|アドオン・拡張
+財務會計|Financial accounting|財務会計
+管理會計|Controlling|管理会計
+物料管理|Materials mgmt.|在庫購買管理
+銷售與配銷|Sales & distribution|販売管理
+生產規劃|Production planning|生産計画
+資產會計|Asset accounting|固定資産管理
+本機快照|Local snapshot|ローカルスナップショット
+尚無快照|No snapshot|スナップショットなし
+去識別化|Mask data|マスキング
+由 ADT.ini 控制，無法在此顯示原值|Masking is enforced in ADT.ini. Original values are unavailable.|ADT.ini でマスキングが指定されているため、元の値は表示できません。
+關閉本分頁去識別化，顯示 SAP 原值|Show original SAP values in this tab|このタブで SAP の元の値を表示
+只在本分頁開啟去識別化|Mask data in this tab only|このタブだけマスキング
+舊版快照|Legacy snapshot|旧スナップショット
+待首次擷取|Awaiting first capture|初回取得待ち
+略過|Skipped|スキップ
+表 · 調整欄位|tables · Adjusted|テーブル・項目調整
+下次更新時自動辨識版本。|The next refresh will identify the SAP version.|次回の更新時に SAP バージョンを自動判定します。
+更新時自動辨識 ECC 或 S/4HANA，依 SAP 資料字典選取可用的表與欄位。查詢本機快照時沿用上次結果。|A refresh detects ECC or S/4HANA and checks the SAP Dictionary for available tables and fields. Offline searches use the last result.|更新時に ECC と S/4HANA を自動判別し、SAP ディクショナリから利用可能なテーブルと項目を選びます。ローカル検索では前回の結果を使います。
+未能完整核對 DD03L，已使用固定欄位。請確認字典讀取權限。|DD03L could not be fully checked. Using predefined fields. Check Dictionary read access.|DD03L をすべて確認できないため固定項目を使用しています。ディクショナリの参照権限をご確認ください。
+偵測到版本變更，已重建核心設定。需要的其他組別請分別更新。|SAP version changed. Core settings were rebuilt. Refresh the other groups you need.|SAP バージョンの変更を検出し、基本設定を再構築しました。必要な他のグループも個別に更新してください。
+按部門或工作單位歸集成本|Group costs by department or work unit|部門や作業単位ごとに原価を集計
+按責任單位分析收入、成本與損益|Review revenue, costs and profit by responsibility center|責任単位ごとに収益・原価・損益を分析
+查詢作業名稱、計量單位與分攤類別|Find activity names, units and allocation categories|活動名・数量単位・配賦区分を検索
+最後更新|Last refresh|最終更新
+本機已讀|Stored locally|ローカル取得済み
+張設定表|configuration tables|設定テーブル
+設定表查詢|Configuration tables|設定テーブル検索
+搜尋表名、欄位、代碼或名稱|Search tables, fields, codes or names|テーブル・項目・コード・名称を検索
+全部狀態|All statuses|すべての状態
+開啟組織圖|Open organization map|組織図を開く
+設定項目|Setting|設定項目
+SAP 資料表|SAP table|SAP テーブル
+所屬模組|Module|モジュール
+本機筆數|Local rows|ローカル件数
+擷取狀態|Capture status|取得状況
+符合|Matches|一致
+沒有符合的設定表，請調整關鍵字或篩選條件。|No tables match. Try another keyword or filter.|一致するテーブルがありません。キーワードや条件を変更してください。
+尚未擷取。請從上方選擇「{0}」。|Not captured yet. Select “{0}” above.|未取得です。上の「{0}」を選択してください。
+尚未擷取。請從上方選擇「|Not captured yet. Select “|未取得です。上の「
+此快照缺少|This snapshot lacks|このスナップショットの不足項目
+欄位。請更新「|fields. Refresh “|。更新対象は「
+本表超過擷取上限，只能查詢前|Row limit reached. Only the first|取得上限を超えています。先頭の
+筆。下列筆數以本機資料為準。|rows are searchable. Counts below reflect local data.|件を検索できます。以下の件数はローカルデータに基づきます。
+返回|Back to|戻る
+本表為跨用戶端設定。|This table contains cross-client settings.|このテーブルはクライアント非依存です。
+擷取時間|Captured|取得日時
+識別鍵|Key fields|キー項目
+文字語言　繁體中文優先|Texts in Traditional Chinese first|テキストは繁体字中国語を優先
+文字語言|Text language|テキスト言語
+依本次字典調整查詢，未擷取|Fields omitted after Dictionary check|ディクショナリに基づき除外した項目
+去識別化模式下無法查看原始程式碼。|Source code is unavailable while masking is on.|マスキング中はソースコードを表示できません。
+名稱與說明依登入語言|Names and descriptions use logon language|名称と説明のログオン言語
+讀取。破折號表示沒有對應文字。|. A dash means no text was found.|。対応テキストがない場合はダッシュを表示します。
+設定明細|Setting details|設定明細
+搜尋中心代碼、名稱或說明|Search center codes, names or descriptions|センタコード・名称・説明を検索
+搜尋作業代碼、名稱、單位或類別|Search activities, names, units or categories|活動コード・名称・単位・区分を検索
+搜尋本表欄位值|Search values in this table|テーブル内の値を検索
+程式碼|Code|コード
+此版本已略過本表。|This table is unavailable in this release.|このバージョンでは対象外のテーブルです。
+這張表尚未取得資料。|No data has been captured for this table.|このテーブルのデータは未取得です。
+找不到符合的資料。|No matching rows.|一致するデータがありません。
+正在核對本機物件索引…|Checking the local object index…|ローカルのオブジェクト索引を照合中…
+去識別化或尚無快照時，隱藏參考物件名稱。|Reference names are hidden when masking is on or there is no snapshot.|マスキング時またはスナップショットがない場合、参照オブジェクト名は非表示です。
+本機無此連線的專案名稱索引，仍可查詢設定表與客製物件。|No local project index for this connection. Configuration and custom objects remain searchable.|この接続のプロジェクト索引はありません。設定表やアドオンは検索できます。
+增強參考名稱|Enhancement references|拡張の参照名
+個，快照中有|names, with|件、同名のオブジェクトは
+個同名物件。名稱相同不代表已啟用。|matching names. Check activation separately.|件です。同名でも有効とは限りません。
+擷取「客製與增強」後可比對手冊內的技術名稱。|Capture Custom code to check the technical names in the manuals.|「開発・拡張」を取得するとマニュアルの技術名を照合できます。
+份文件|documents|文書
+個主題|topics|トピック
+直接對應表示可查主要設定表。部分核對仍須確認相關欄位、規則或程式邏輯。操作說明不會執行。|Direct matches link to the main settings. Partial matches need field, rule or code review. Instructions are for reference only.|直接対応は主要な設定を参照できます。部分対応は関連項目やルール、ロジックの確認が必要です。操作手順は実行されません。
+搜尋主題、交易碼、表名或物件|Search topics, transactions, tables or objects|トピック・トランザクション・テーブル・オブジェクトを検索
+全部文件|All documents|すべての文書
+全部類型|All types|すべてのタイプ
+均已擷取|All captured|すべて取得済み
+仍待擷取|Pending capture|未取得あり
+物件同名|Object name matches|同名オブジェクト
+設定主題與參考交易碼|Topic and transactions|設定トピックと T コード
+對應程度|Coverage|対応範囲
+設定表與本機筆數|Tables and local rows|設定表とローカル件数
+流程參考|Process reference|手順参照
+找不到相關主題，請調整關鍵字或篩選條件。|No matching topics. Try different filters or keywords.|該当トピックがありません。条件やキーワードを変更してください。
+各組獨立更新，保留最近 20 次完成紀錄。|Each group refreshes separately. The latest 20 completed runs are listed.|グループごとに更新し、直近 20 回の完了履歴を表示します。
+完成時間|Completed|完了日時
+組別|Group|グループ
+SAP 版本|SAP version|SAP バージョン
+耗時|Duration|所要時間
+擷取筆數|Rows captured|取得件数
+基準日|Key date|基準日
+本機總筆數|Total local rows|ローカル総件数
+調整欄位|Adjusted fields|項目調整
+未記錄|Not recorded|記録なし
+設定表異動|Configuration changes|設定テーブルの変更
+列出各表上次更新與該組前一版的差異。缺少資料、欄位範圍改變或基準日不同時不比較。|Compare each table with its previous snapshot. Missing data, field changes or a different key date prevent comparison.|前回のスナップショットとの差分を表示します。データが不足している場合や、項目範囲・基準日が異なる場合は比較しません。
+目前為第一版。下次更新後可比較新增、修改和移除筆數。|This is the first snapshot. After the next refresh you can compare added, changed and removed rows.|初回のスナップショットです。次回更新後に追加・変更・削除件数を比較できます。
+資料表|Table|テーブル
+上次擷取|Last capture|前回取得
+狀態|Status|ステータス
+新增|Added|追加
+修改|Changed|変更
+移除|Removed|削除
+尚無快照紀錄。|No snapshots yet.|スナップショット履歴はありません。
+請在 Windows 視窗完成設定|Finish in the Windows dialog|Windows 画面で設定してください
+修改登入與擷取設定|Edit logon and capture settings|ログオン・取得設定を変更
+連線與資料設定|Connection and data|接続とデータの設定
+在本機 Windows 視窗修改帳號、密碼及 SAP 登入語言。「擷取選項」可調整每表上限、基準日與逾時秒數。儲存後會切換本機快照，確認更新後才會擷取資料。|Edit the SAP user, password and logon language in the Windows dialog. Capture options include the row limit, key date and timeout. Saving switches snapshots. Confirm a refresh to read SAP data.|Windows 画面でユーザー、パスワード、SAP ログオン言語を変更します。「取得オプション」で上限、基準日、タイムアウトを設定できます。保存後は該当スナップショットに切り替わり、更新の確認後にデータを取得します。
+執行版本|Running version|実行バージョン
+舊版|Legacy|旧版
+登入來源|Logon settings|ログオン設定元
+設定待確認|Check settings|設定要確認
+SAP_AI 專案設定|SAP_AI project settings|SAP_AI プロジェクト設定
+SAP 產品|SAP product|SAP 製品
+下次更新時辨識|Detected on next refresh|次回更新時に判定
+軟體元件|Software components|ソフトウェアコンポーネント
+登入用戶端|Logon client|ログオンクライアント
+SAP 登入語言|SAP logon language|SAP ログオン言語
+SAP 憑證驗證設定|SAP certificate check|SAP 証明書の検証
+略過（僅加密）|Skipped (encryption only)|スキップ（暗号化のみ）
+啟用|Enabled|有効
+待確認|To be verified|要確認
+ADT.ini 保護|ADT.ini protection|ADT.ini の保護
+Windows 帳號加密|Windows user encryption|Windows ユーザー単位で暗号化
+尚未加密|Unencrypted|未暗号化
+每表上限|Rows per table|テーブル別上限
+不限制|Unlimited|無制限
+逾時秒數|Timeout (seconds)|タイムアウト（秒）
+擷取基準日|Capture key date|取得基準日
+擷取當日|Day of capture|取得当日
+快照基準日|Snapshot key date|スナップショット基準日
+快照去識別化|Snapshot masking|保存時のマスキング
+開啟|On|オン
+關閉|Close|閉じる
+已停用|Off|オフ
+HTTPS 連線會加密，但沒有驗證 SAP 伺服器身分。請確認網址與網路可信任。需要驗證時，可在連線設定勾選「驗證 SAP 伺服器憑證」。|HTTPS traffic is encrypted. Server identity is unchecked. Confirm the URL and network are trusted, or enable certificate verification in connection settings.|HTTPS 通信は暗号化されますが、SAP サーバーの身元は確認していません。URL とネットワークが信頼できることを確認するか、接続設定で証明書の検証を有効にしてください。
+勾選「去識別化保存快照」後，新快照使用代碼別名，與原始快照分開保存。舊的原始檔仍會保留。|Saving a masked snapshot replaces codes with aliases and stores it separately. Earlier unmasked files are retained.|マスキングして保存すると、コードを別名に置き換えたスナップショットを別途保存します。既存の元ファイルは残ります。
+右上方眼睛按鈕只切換這個分頁的顯示。關閉分頁即重設，不影響設定檔與已儲存的資料。|The eye icon changes this tab only. Closing it resets the view. Saved settings and data stay unchanged.|右上の目のボタンはこのタブの表示だけを切り替えます。タブを閉じると元に戻り、保存済みの設定やデータには影響しません。
+移機與本機資料|Moving to another PC|PC の移行とローカルデータ
+快照、前一版、金鑰及首次檢視紀錄集中在|Snapshots, previous versions, keys and first-view records are stored in|現在と前回のスナップショット、鍵、初回確認履歴は
+內。移機重抓時請略過該資料夾。每個客戶請使用獨立資料夾。|. Skip this folder when starting fresh on a new PC. Use a separate folder per customer.|に保存されます。移行先で再取得する場合はこのフォルダーを除外し、顧客ごとに別のフォルダーを使用してください。
+本機查詢|Local search|ローカル検索
+更新時分批讀取整張表，核對 SAP 筆數後儲存。|Refreshes read complete tables in batches and check SAP row counts before saving.|更新時にテーブル全体を分割取得し、SAP の件数を照合してから保存します。
+首次只擷取核心設定。更新前以 CVERS 自動辨識 ECC 或 S/4HANA，再依 DD03L 選取適用欄位。相同版本各組分別更新，若 SAP 版本改變，請先更新核心再重新擷取其他組。預估依參考環境或該組最近一次完成紀錄計算。設定紀錄代表系統已定義的內容，實際使用情形仍需業務確認。|The first capture covers core settings. CVERS identifies ECC or S/4HANA and DD03L determines the fields. Refresh groups separately. After a version change, rebuild core settings first. Estimates use a reference system or the last run. Confirm actual use with business owners.|初回は基本設定のみを取得します。CVERS で ECC または S/4HANA を判定し、DD03L で項目を選びます。各グループは個別に更新し、バージョン変更時は基本設定から再取得してください。見積りは参照環境か前回実績に基づきます。実際の利用状況は業務担当者にご確認ください。
+快照已切換，舊連結已失效。請重新點選代碼。|Snapshot changed. Select the code again.|スナップショットが変わりました。コードを選び直してください。
+這個組織連結已失效，請重新選擇公司。|This organization link has expired. Select the company again.|組織リンクが無効です。会社を選び直してください。
+舊版入口可繼續查詢原快照。請重新雙擊 Blueprint Query.bat 開啟新版。|The previous version can still open its snapshots. Run Blueprint Query.bat again for the new version.|旧版でも以前のスナップショットは検索できます。Blueprint Query.bat を再実行して新版を開いてください。
+原公司代碼已不在新快照內。請重新選取公司。|The new snapshot no longer includes that company code. Select another company.|新しいスナップショットに会社コードがありません。会社を選び直してください。
+原指派已變更，請核對新快照的銷售組織與工廠。|Assignments changed. Check sales organizations and plants in the new snapshot.|割当が変更されました。新しいスナップショットで販売組織とプラントを確認してください。
+這組設定尚無本機快照，請點選上方「核心設定」。|No snapshot for these settings. Select Core settings above.|この設定のスナップショットはありません。上の「基本設定」を選択してください。
+小時|h|時間
+分|min|分
+秒|s|秒
+分鐘|min|分
+整批更新|Full refresh|一括更新
+目前快照為|Current snapshot|現在のスナップショット
+展開分組選項|Show capture groups|取得グループを表示
+收合分組選項|Hide capture groups|取得グループを折りたたむ
+更新中|Refreshing|更新中
+更新|Refresh|更新
+擷取|Capture|取得
+已讀|Read|読込済み
+正在讀取 SAP|Reading SAP|SAP 読込中
+（缺少欄位）|(missing fields)|（項目不足）
+（部分）|(partial)|（一部）
+依上次耗時 {0} 估算|Based on the previous run of {0}|前回の所要時間 {0} から推定
+依參考環境估算，實際時間依 SAP 與網路而異|Estimate from a reference system. SAP and network speeds may vary.|参照環境に基づく目安です。SAP とネットワークの状況で変わります。
+瀏覽|Browse|表示
+更新資料|Refresh|データ更新
+分組擷取與更新估算|Capture groups and estimates|取得グループと更新見積り
+是否更新資料？|Refresh data?|データを更新しますか？
+關閉確認視窗|Close confirmation|確認画面を閉じる
+更新範圍|Refresh scope|更新範囲
+設定表|Tables|設定テーブル
+預估筆數|Estimated rows|見込件数
+預估時間|Estimated time|見込時間
+確認後會連線 SAP，重新辨識 ECC 或 S/4HANA 並核對欄位。會更新整組資料，畫面篩選不影響範圍。若 SAP 版本改變，需先重建核心快照，再分別擷取其他組。|Confirm to connect to SAP, detect ECC or S/4HANA and verify fields. The entire group is refreshed regardless of filters. If the version changed, rebuild the core snapshot first, then capture the other groups.|確認後に SAP に接続し、ECC または S/4HANA を再判定して項目を照合します。表示条件に関係なくグループ全体を更新します。バージョン変更時は基本設定を再構築し、他のグループを個別に再取得してください。
+確定更新|Confirm refresh|更新を実行
+本機快照  /  首次驗證|Local snapshot / first review|ローカルスナップショット / 初回確認
+首次擷取|First capture|初回取得
+首次擷取明細|First capture details|初回取得明細
+已處理設定表|Processed tables|処理済みテーブル
+搜尋模組、表名或用途|Search modules, tables or purposes|モジュール・テーブル名・用途を検索
+篩選擷取明細|Filter capture details|取得明細の絞り込み
+篩選狀態|Filter by status|ステータスで絞り込み
+已完成|Completed|完了
+模組|Module|モジュール
+表名與用途|Table and purpose|テーブル名と用途
+已讀筆數|Rows read|読込件数
+來源筆數|Source rows|取得元件数
+已讀取搬入或既有的快照|Local snapshot loaded|保存済みスナップショットを読み込みました
+正在擷取{0}|Capturing {0}|{0}を取得中
+首次擷取中止|First capture stopped|初回取得を中断しました
+擷取完成，有項目需要確認|Captured with items to review|取得完了・要確認項目あり
+首次擷取完成|First capture complete|初回取得完了
+已用|Elapsed|経過
+已從 local 載入，未連線至 SAP。|Loaded from local storage without connecting to SAP.|SAP に接続せずローカルから読み込みました。
+資料已儲存於 local，可直接在本機查詢。|Data saved locally for offline searches.|ローカルに保存しました。オフラインで検索できます。
+需確認|Review|要確認
+等候中|Waiting|待機中
+擷取中|Capturing|取得中
+完成|Done|完了
+部分|Partial|一部
+沒有符合條件的項目|No matching items|該当項目なし
+保留 BAT 視窗即可繼續擷取。|Keep the BAT window open to continue.|取得を続けるには BAT ウィンドウを開いたままにしてください。
+請核對連線設定，再按「核心設定」。|Check connection settings, then select Core settings.|接続設定を確認し「基本設定」を選択してください。
+來源筆數沿用當次紀錄，未記錄時顯示 —。|Source counts are from that capture. A dash means no count was recorded.|取得時の件数を表示します。記録がない場合は — で示します。
+下次啟動會直接進入本機查詢。|Next time, local search opens directly.|次回からローカル検索が直接開きます。
+背景繼續|Run in background|バックグラウンドで続行
+返回入口|Back to portal|ポータルに戻る
+進入查詢|Start exploring|検索を開始
+無法記錄首次檢視，下次啟動可能再次顯示。|Could not save the review state. This may reappear next time.|確認状態を保存できません。次回も表示される場合があります。
+已取消，原設定未變更。|Cancelled. Settings unchanged.|キャンセルしました。設定は変更されていません。
+無法開啟或套用設定。請核對本機視窗及設定檔權限。|Could not open or apply settings. Check the desktop dialog and file access.|設定を開くか適用できませんでした。画面とファイル権限をご確認ください。
+擷取明細|Capture details|取得明細
+已更新可讀取的資料，請查看更新紀錄。|Available data refreshed. Check the refresh history.|参照可能なデータを更新しました。更新履歴をご確認ください。
+本機快照已更新|Local snapshot refreshed|ローカルスナップショットを更新しました
+目前顯示上次成功的快照。|Showing the last successful snapshot.|前回正常に取得したスナップショットを表示しています。
+淺色模式|Light mode|ライトモード
+深色模式|Dark mode|ダークモード
+切換到淺色模式|Switch to light mode|ライトモードに切替
+切換到深色模式|Switch to dark mode|ダークモードに切替
+已切換外觀，瀏覽器未允許儲存偏好。|Theme changed. The browser blocked saving this preference.|テーマを変更しました。ブラウザーが設定の保存を許可していません。
+連線設定|Connection settings|接続設定
+正在切換資料顯示…|Switching view…|表示を切替中…
+正在讀取本機快照…|Loading local snapshot…|ローカルスナップショットを読込中…
+本分頁已去識別化，原始快照保持不變。|Masked in this tab. The original snapshot is unchanged.|このタブだけマスキングしました。元のスナップショットは変更されません。
+已顯示原始設定值。|Showing original values.|元の設定値を表示しています。
+已套用連線設定，正在使用本機快照。|Settings applied. Using the local snapshot.|接続設定を適用し、ローカルスナップショットを開きました。

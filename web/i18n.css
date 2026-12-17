@@ -1,0 +1,47 @@
+[hidden]{display:none!important}
+#editSettings{width:100%;justify-content:center;margin-bottom:10px;white-space:normal;height:auto;min-height:40px}
+#notice .banner.bad{flex-wrap:wrap}
+#notice .banner.bad span{flex:1 1 280px;overflow-wrap:anywhere}
+#notice .banner.bad .light,#capture #capEdit{height:auto;min-height:36px;white-space:normal}
+#capture .capFooter small{min-width:140px}
+#capture .capFooter button{max-width:100%;white-space:normal}
+#dialog dd{overflow-wrap:anywhere}
+
+/* 語系控制保留原生選單與鍵盤操作。縮窄時仍顯示目前語系。 */
+#languagePicker{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;height:38px;min-width:83px;border:1px solid var(--line);border-radius:8px;padding:0 9px;background:var(--paper,#fff);color:var(--ink,#183645);font-size:13px;font-weight:600;line-height:1.25;white-space:nowrap}
+#languagePicker:after{content:"";display:block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 0}
+#languagePicker:hover{border-color:var(--accent,#076d63);color:var(--accent,#076d63)}
+#languagePicker:focus-within{outline:3px solid #38aa9d80;outline-offset:2px}
+#uiLanguage{opacity:0;position:absolute;inset:0;width:100%;height:100%;min-width:0;z-index:1;cursor:pointer;font-size:14px}
+#uiLanguage option{background:var(--paper,#fff);color:var(--ink,#183645)}
+[lang="ja"] body{font-family:"Segoe UI","Yu Gothic UI","Meiryo",sans-serif}
+[lang="zh-Hans"] body{font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+:root:not([lang="zh-Hant"]) .navitem{gap:9px;padding-inline:9px;line-height:1.35}
+:root:not([lang="zh-Hant"]) .navitem .navTitle{white-space:normal;overflow-wrap:anywhere}
+:root:not([lang="zh-Hant"]) .navitem small{flex:none}
+:root:not([lang="zh-Hant"]) .stageTitle{flex-wrap:wrap;row-gap:4px}
+:root:not([lang="zh-Hant"]) :is(.stageTitle b,.stageLast,.stageSize){white-space:normal}
+:root:not([lang="zh-Hant"]) main :is(.title,.tools){flex-wrap:wrap}
+:root:not([lang="zh-Hant"]) .title>div{max-width:100%}
+:root:not([lang="zh-Hant"]) header :is(.light,.primary){padding-inline:10px}
+:root:not([lang="zh-Hant"]) #crumb{min-width:0;overflow:hidden}
+:root:not([lang="zh-Hant"]) #crumb b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:root:not([lang="zh-Hant"]) #dialog dl{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:12px}
+@media(max-width:1190px){
+  header .actions{gap:8px}
+  #crumb a,#crumb svg{display:none}
+  #crumb{min-width:0;overflow:hidden}
+  #theme span,#privacy span{display:none}
+}
+@media(max-width:760px){
+  #languagePicker{height:35px;min-width:0;gap:6px;padding-inline:8px}
+  :root:not([data-demo-ui]) :is(#crumb,.bar){display:none}
+}
+@media(max-width:480px){
+  #languagePicker svg{display:none}
+  :root:not([data-demo-ui]) header{padding-inline:10px}
+  :root:not([data-demo-ui]) header .actions{gap:5px}
+  :root:not([data-demo-ui]) header :is(.light,.primary){padding-inline:7px;font-size:12px}
+  :root:not([data-demo-ui]) #privacy svg{display:none}
+  :root:not([data-demo-ui]) #languagePicker{padding-inline:6px;font-size:12px}
+}

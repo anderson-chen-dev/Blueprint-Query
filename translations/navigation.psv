@@ -1,0 +1,103 @@
+尚未擷取|Not captured|未取得
+版本略過|Not applicable|バージョン対象外
+未取得|Unavailable|取得不可
+部分資料|Partial|一部取得
+缺少欄位|Missing fields|項目不足
+已調整欄位|Fields adjusted|項目調整済み
+無資料|Empty|データなし
+已擷取|Captured|取得済み
+無法連線至本機入口，請確認 BAT 視窗仍開啟。|Cannot connect to the local portal. Check that the BAT window is open.|ローカルポータルに接続できません。BAT ウィンドウをご確認ください。
+查詢失敗，請重新整理。|Search failed. Reload the page.|検索に失敗しました。ページを再読み込みしてください。
+約|Est.|約
+筆|rows|件
+共|of|全
+筆／頁|rows/page|件／ページ
+表|tables|テーブル
+項|items|件
+張|tables|件
+張表|tables|テーブル
+請先擷取核心設定|Capture core settings first|先に基本設定を取得してください
+一次只能更新一組|Refresh one group at a time|一度に更新できるのは 1 グループです
+連線 SAP，更新本組全部 {0} 張表|Connect to SAP to refresh all {0} tables in this group|SAP に接続してグループ内の全 {0} テーブルを更新
+最近擷取|Last capture|最終取得
+尚未擷取，可先查看表名及欄位|Preview table names and fields before capture|取得前でもテーブル名と項目を確認できます
+依財務、成本、物料、銷售、生產與資產模組查詢設定|Explore finance, controlling, materials, sales, production and asset settings|財務・原価・在庫購買・販売・生産・固定資産の設定を検索
+完整擷取|Fully captured|取得完了
+查看異常項目|Review issues|問題のある項目を確認
+此版本無適用表|No applicable tables for this release|このバージョンでは対象なし
+適用表已擷取完成|All applicable tables captured|対象テーブルは取得済み
+表尚未擷取|tables pending|テーブル未取得
+整組擷取預估|Group estimate|全体の取得見積り
+全部模組|All modules|すべてのモジュール
+搜尋表名、設定項目、欄位或代碼|Search tables, settings, fields or codes|テーブル・設定・項目・コードを検索
+預設順序|Default order|標準順
+本機筆數由多至少|Most rows first|ローカル件数の多い順
+資料表 A–Z|Tables A–Z|テーブル A–Z
+最近擷取優先|Most recent first|取得日時の新しい順
+重設|Reset|リセット
+正在搜尋本機快照…|Searching local snapshot…|ローカルスナップショットを検索中…
+沒有符合的設定表。請調整搜尋條件，或按「重設」查看整組。|No tables match. Change the search or reset to show the whole group.|一致するテーブルがありません。検索条件を変更するか「リセット」でグループ全体を表示できます。
+同值連結|Related values|同じ値のリンク
+再看|Show more|さらに表示
+其他欄位也有「{0}」|Other fields containing “{0}”|「{0}」を含む他の項目
+以下僅比對完整代碼，欄位意義不同。若要確認組織指派，請查看關聯圖。|These codes match exactly but the fields have different meanings. Check the organization map to verify assignments.|コードは完全一致していますが、項目の意味は異なります。割当は組織関連図で確認してください。
+返回套件結構|Back to package tree|パッケージ構成に戻る
+展開套件結構|Explore package tree|パッケージ構成を展開
+正在整理本機套件結構…|Building local package tree…|ローカルのパッケージ構成を読込中…
+上層套件|Parent package|上位パッケージ
+直屬物件|Direct objects|直下のオブジェクト
+子套件|Subpackages|サブパッケージ
+物件目錄|Object directory|オブジェクト一覧
+套件清單|Package list|パッケージ一覧
+同值連結與明細|Related values and details|同じ値のリンクと明細
+全部展開|Expand all|すべて展開
+全部收合|Collapse all|すべて折りたたむ
+物件名稱|Object name|オブジェクト名
+說明|Description|説明
+類型|Type|タイプ
+再顯示 {0} 項（剩餘 {1} 項）|Show {0} more ({1} remaining)|さらに {0} 件表示（残り {1} 件）
+查看程式碼|View code|コードを表示
+找不到符合的物件或子套件。|No matching objects or subpackages.|一致するオブジェクトやサブパッケージはありません。
+物件目錄尚不完整，請更新「客製與增強」。|Object directory incomplete. Refresh Custom code.|オブジェクト一覧が不完全です。「開発・拡張」を更新してください。
+本機快照中沒有直屬物件或子套件。|This snapshot has no direct objects or subpackages.|このスナップショットには直下のオブジェクトやサブパッケージがありません。
+個物件、|objects and|オブジェクト、
+個子套件|subpackages|サブパッケージ
+本機目錄未找到可讀取的程式或實作，請查看物件明細。|No readable program or implementation in this directory. See object details.|読込可能なプログラムや実装がありません。オブジェクト明細をご確認ください。
+ABAP 程式|ABAP program|ABAP プログラム
+ABAP 類別|ABAP class|ABAP クラス
+ABAP 介面|ABAP interface|ABAP インタフェース
+函式模組|Function module|汎用モジュール
+點選套件，展開子套件與物件結構|Select a package to explore its subpackages and objects|パッケージを選択して下位構成とオブジェクトを展開
+查看報表、模組集與 Include|Browse reports, module pools and includes|レポート・モジュールプール・インクルードを参照
+依增強名稱查詢實作程式碼|View implementation code by enhancement name|拡張名から実装コードを検索
+查看 BAdI 實作類別|View BAdI implementation classes|BAdI 実装クラスを参照
+進入明細後按「查看程式碼」。確認後才連線 SAP，讀取該物件目前的啟用版本。|Open details and select View code. SAP is contacted only after confirmation to read the current active version.|明細から「コードを表示」を選択してください。確認後に SAP に接続し、有効なバージョンを読み込みます。
+無對應程式碼|No source available|対応するコードなし
+是否觀看程式碼？|View source code?|ソースコードを表示しますか？
+選擇要讀取的物件（共 {0} 個）|Select an object ({0} available)|オブジェクトを選択（全 {0} 件）
+確定後將連線 SAP，即時讀取所選物件的啟用版本。程式碼可能含敏感資訊，僅在本頁顯示，不寫入快照。|After confirmation, SAP returns the active version of this object. Code may contain sensitive information. It appears only on this page and is excluded from snapshots.|確認後に SAP から選択したオブジェクトの有効版を取得します。コードは機密情報を含む可能性があるため、この画面だけに表示し、スナップショットには保存しません。
+確定觀看|View code|表示する
+讀取中…|Loading…|読込中…
+確定重試|Try again|再試行
+程式開頭|Top of program|プログラム先頭
+ABAP 程式碼|ABAP code|ABAP コード
+啟用版本|Active version|有効バージョン
+讀取時間|Retrieved|取得日時
+程式物件|Program object|プログラムオブジェクト
+程式結構|Program outline|プログラム構成
+原始碼|Source code|ソースコード
+行|lines|行
+上一頁|Previous|前へ
+下一頁|Next|次へ
+找不到|Not found|該当なし
+上一步|Previous|前へ
+下一步|Next|次へ
+搜尋|Search|検索
+清除|Clear|クリア
+收合|Collapse|折りたたむ
+展開|Expand|展開
+檢視|View|表示
+更多|More|その他
+個|items|件
+組|groups|組
+組織|Organization|組織

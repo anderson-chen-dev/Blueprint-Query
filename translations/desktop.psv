@@ -1,0 +1,64 @@
+SAP 連線設定|SAP connection settings|SAP 接続設定
+SAP ADT 連線設定|SAP ADT connection|SAP ADT 接続設定
+SAP HTTPS 網址|SAP HTTPS URL|SAP HTTPS URL
+用戶端 Client|SAP client|クライアント|SAP 客户端
+SAP 帳號|SAP user|SAP ユーザー
+SAP 密碼|SAP password|SAP パスワード
+SAP 密碼（留空沿用）|SAP password (blank to keep)|SAP パスワード（空欄で維持）
+登入語言|Logon language|ログオン言語
+過期或自簽憑證 SHA-256|Expired or self-signed cert. SHA-256|期限切れ・自己署名証明書の SHA-256
+CA 檔案|CA file|CA ファイル
+逾時秒數（1–180）|Timeout in seconds (1–180)|タイムアウト秒数（1～180）
+每表上限（0 表示不限制）|Rows per table (0 for unlimited)|テーブルごとの上限（0 は無制限）
+基準日（YYYY-MM-DD，空白為今天）|Key date (YYYY-MM-DD, blank for today)|基準日（YYYY-MM-DD、空欄は本日）
+儲存後會切換本機快照。確認更新後才會擷取 SAP 資料。|Saving opens the matching local snapshot. SAP data is read only after you confirm a refresh.|保存すると対応するローカルスナップショットに切り替わります。更新を確認するまで SAP データは取得しません。
+請填寫以下五欄。首次擷取後，平常可直接查詢本機快照。|Complete these five fields. After the first download, you can search your local snapshot offline.|次の 5 項目を入力してください。初回取得後はローカルのスナップショットをオフラインで検索できます。
+使用系統信任的憑證，可另填企業 CA 或已確認的指紋。|Use a trusted certificate. You can also specify a corporate CA file or a verified fingerprint.|システムが信頼する証明書を使用します。社内 CA ファイルや確認済みのフィンガープリントも指定できます。
+HTTPS 會加密，但未驗證伺服器身分。請確認網址與網路可信任。|HTTPS encrypts traffic, but server identity is unchecked. Verify the URL and network before connecting.|HTTPS で通信を暗号化しますが、サーバーの身元は確認しません。URL とネットワークの安全性をご確認ください。
+驗證 SAP 伺服器憑證（選填）|Verify SAP server certificate (optional)|SAP サーバー証明書を検証（任意）
+去識別化保存快照（預設關閉）|Save a masked snapshot (off by default)|マスキングして保存（初期設定はオフ）
+網址範例  https://sap.example.com:443|Example URL  https://sap.example.com:443|URL 例  https://sap.example.com:443
+連線設定由 Windows 帳號加密保存。換電腦或帳號時請重新設定。|Windows encrypts these settings for this user. Set them up again if you change PC or Windows account.|接続設定は Windows ユーザーごとに暗号化されます。PC やアカウントを変更した場合は再設定してください。
+登入身分已變更，請重新填寫密碼。|Logon details changed. Re-enter the password.|ログオン情報が変わりました。パスワードを再入力してください。
+主機已變更，請重新填寫密碼。新連線預設不驗證憑證。|Host changed. Re-enter the password. Certificate verification is off by default for new connections.|ホストが変わりました。パスワードを再入力してください。新規接続では証明書の検証は初期設定でオフです。
+擷取選項|Capture options|取得オプション
+取消|Cancel|キャンセル
+套用|Apply|適用
+儲存並套用|Save and apply|保存して適用
+儲存並開啟|Save and open|保存して開く
+直接查本機快照|Open local snapshot|スナップショットを開く
+正在檢查連線設定，尚未送出 SAP 帳密。|Checking settings. SAP credentials have not been sent.|接続設定を確認中です。SAP 認証情報はまだ送信していません。
+無法儲存設定，請確認程式資料夾有寫入權限。|Cannot save settings. Check write access to the application folder.|設定を保存できません。アプリのフォルダーへの書き込み権限をご確認ください。
+請填寫{0}。|Please enter {0}.|{0} を入力してください。
+{0} 不可包含換行或控制字元。|{0} cannot contain line breaks or control characters.|{0} に改行や制御文字は使用できません。
+密碼前後不可有空白，若有需要請使用 BLUEPRINT_SAP_PASSWORD 環境變數。|Use BLUEPRINT_SAP_PASSWORD for passwords with leading or trailing spaces.|パスワードの前後に空白がある場合は環境変数 BLUEPRINT_SAP_PASSWORD を使用してください。
+用戶端 Client 請輸入三位數字，例 000。|Enter a three-digit SAP client, such as 000.|クライアントには 000 など 3 桁の数字を入力してください。
+密碼格式無法完整儲存，請改用 BLUEPRINT_SAP_PASSWORD。|This password cannot be saved as entered. Use BLUEPRINT_SAP_PASSWORD.|この形式のパスワードは保存できません。BLUEPRINT_SAP_PASSWORD を使用してください。
+本機尚無可用快照。|No local snapshot is available.|利用可能なローカルスナップショットがありません。
+連線檢查失敗，請確認網路、VPN、主機、連接埠及 CA 檔案。|Connection check failed. Check network, VPN, host, port and CA file.|接続を確認できません。ネットワーク、VPN、ホスト、ポート、CA ファイルをご確認ください。
+設定檔已由其他程式變更，請關閉視窗再重新開啟。|Settings were changed by another process. Close this window and reopen it.|別のプロセスが設定を変更しました。ウィンドウを閉じて開き直してください。
+base_url 請填 HTTPS 主機及連接埠，不要加路徑或帳密。|Enter the HTTPS host and port only. Omit paths and credentials.|HTTPS のホストとポートのみを入力し、パスや認証情報は含めないでください。
+請在「擷取選項」填寫整數。每表上限為 0 表示不限制，逾時秒數為 1 至 180。|Enter integers in Capture options. Set the row limit to 0 for unlimited rows and the timeout to 1–180 seconds.|取得オプションには整数を入力してください。上限 0 は無制限、タイムアウトは 1～180 秒です。
+key_date 請使用 YYYY-MM-DD。|Enter the key date as YYYY-MM-DD.|基準日は YYYY-MM-DD 形式で入力してください。
+max_rows 請留空、填 0（不限制）或正整數。timeout 必須介於 1 至 180 秒。|Leave the row limit blank, enter 0 for unlimited or use a positive integer. Timeout must be 1–180 seconds.|上限は空欄、0（無制限）または正の整数を指定してください。タイムアウトは 1～180 秒です。
+找不到 ca_file，請確認本機 CA 憑證路徑。|CA file not found. Check the local certificate path.|CA ファイルが見つかりません。証明書のパスをご確認ください。
+憑證指紋格式不正確，請確認 SHA-256。|Invalid fingerprint format. Check the SHA-256 value.|フィンガープリントの形式が正しくありません。SHA-256 をご確認ください。
+確認 SAP 伺服器憑證|Confirm SAP server certificate|SAP サーバー証明書の確認
+核對 SAP 憑證|Check SAP certificate|SAP 証明書の照合
+核對 SAP 伺服器憑證|Check SAP server certificate|SAP サーバー証明書の照合
+憑證已過期|Certificate expired|証明書の有効期限が切れています
+伺服器使用自簽憑證|Self-signed server certificate|サーバーは自己署名証明書を使用しています
+憑證鏈有自簽憑證|Self-signed certificate in chain|証明書チェーンに自己署名証明書があります
+找不到簽發憑證的機構|Certificate issuer not found|発行元が見つかりません
+無法核對簽發鏈|Cannot verify the certificate chain|証明書チェーンを検証できません
+憑證驗證未通過|Certificate verification failed|証明書を検証できませんでした
+{0}（代碼 {1}）。尚未送出 SAP 帳號或密碼。|{0} (code {1}). No SAP credentials have been sent.|{0}（コード {1}）。SAP 認証情報は送信していません。
+此主機回傳的 SHA-256 指紋|SHA-256 fingerprint from this host|このホストの SHA-256 フィンガープリント
+請與 SAP 管理員透過其他管道提供的指紋逐字比對。若無法核對，請返回設定並指定企業 CA 檔案。|Compare it with the full fingerprint provided separately by your SAP administrator. If you cannot verify it, go back and specify the corporate CA file.|SAP 管理者から別経路で入手した値と全文字を照合してください。確認できない場合は設定に戻り、社内 CA ファイルを指定してください。
+我已核對此網址與完整指紋，兩者都相符|I checked the URL and full fingerprint. Both match.|URL とフィンガープリントの全体が一致することを確認しました
+返回設定|Back to settings|設定に戻る
+信任此主機並繼續|Trust host and continue|このホストを信頼して続行
+已取消，未登入。請核對此環境的 CA 或指紋。|Cancelled before logon. Check the CA or fingerprint for this system.|ログオンを中止しました。この環境の CA またはフィンガープリントをご確認ください。
+與原機憑證相符，但網址或連接埠不同，請重新確認此環境。|The certificate matches, but the URL or port changed. Check this environment again.|証明書は一致しますが URL またはポートが異なります。環境を再確認してください。
+此憑證與移機來源不同，請確認此環境的指紋。|This certificate differs from the original. Verify the fingerprint for this environment.|以前の証明書と異なります。この環境のフィンガープリントをご確認ください。
+未登記憑證，尚未登入。請向管理員核對，或在進階設定指定 CA 檔案。|No certificate was registered and no logon took place. Check with your administrator or specify the CA file.|証明書は未登録で、ログオンは行われていません。管理者に確認するか CA ファイルを指定してください。

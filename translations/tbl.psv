@@ -1,0 +1,433 @@
+公司與控制範圍分配|Company code to controlling area|会社コードと管理領域の割当
+用戶端|Client|クライアント
+會計科目表|Chart of accounts|勘定コード表
+會計年度變式|Fiscal year variant|会計年度バリアント
+幣別代碼|Currency code|通貨コード
+會計憑證類型|Accounting document type|会計伝票タイプ
+過帳碼|Posting key|転記キー
+付款條件|Payment terms|支払条件
+稅碼|Tax code|税コード
+功能範圍|Functional area|機能領域
+業務範圍|Business area|事業領域
+部門區段|Segment|セグメント
+工廠與採購組織分配|Plant to purchasing organization|プラントと購買組織の割当
+採購群組|Purchasing group|購買グループ
+物料類型|Material type|品目タイプ
+採購文件類型|Purchasing document type|購買伝票タイプ
+庫存移動類型|Goods movement type|移動タイプ
+自動科目決定|Automatic account determination|自動勘定設定
+銷售範圍與辦公室分配|Sales area to office|販売エリアと営業所の割当
+辦公室與銷售群組分配|Office to sales group|営業所と営業グループの割当
+銷售組織與供貨工廠|Sales organization and supplying plant|販売組織と供給プラント
+工廠與出貨點分配|Plant to shipping point|プラントと出荷ポイントの割当
+銷售文件類型|Sales document type|販売伝票タイプ
+交貨類型|Delivery type|出荷タイプ
+請款類型|Billing type|請求タイプ
+工廠 MRP 參數|Plant MRP parameters|プラント別 MRP パラメータ
+MRP 類型|MRP type|MRP タイプ
+MRP 控制員|MRP controller|MRP 管理者
+生產排程員|Production scheduler|生産計画担当者
+訂單類型|Order type|指図タイプ
+公司折舊表分配|Company to chart of depreciation|会社と減価償却表の割当
+折舊範圍|Depreciation area|減価償却範囲
+儲存地點與倉庫分配|Storage location to warehouse|保管場所と倉庫の割当
+儲存地點與 EWM 分配|Storage location to EWM|保管場所と EWM の割当
+國家與地區檢查規則|Country and region checks|国・地域別チェック
+匯率類型|Exchange rate type|換算レートタイプ
+貨幣換算比率|Currency conversion ratios|通貨換算比率
+匯率維護工作清單|Exchange rate worklist|為替レート更新作業一覧
+匯率與工作清單指派|Rates assigned to worklists|作業一覧への換算レート割当
+工廠地點|Plant location|プラント所在地
+公司營業處|Business place|事業所
+欄位狀態變式|Field status variant|項目ステータスバリアント
+欄位狀態群組|Field status group|項目ステータスグループ
+分類帳定義|Ledger definition|元帳定義
+分類帳與公司幣別類型|Currency types by ledger and company|元帳・会社別通貨タイプ
+分類帳與公司會計原則|Accounting principles by ledger and company|元帳・会社別会計原則
+公司幣別換算規則|Company currency conversion rules|会社別通貨換算規則
+貨幣類型|Currency type|通貨タイプ
+允許過帳期間與科目區間|Open posting periods and account ranges|転記可能期間と勘定範囲
+附加本位幣設定|Additional local currencies|追加国内通貨
+會計文件驗證|Accounting document validations|会計伝票チェック
+會計文件替代|Accounting document substitutions|会計伝票代入
+文件明細更改規則|Document line change rules|伝票明細変更規則
+員工允差群組|Employee tolerance groups|従業員許容範囲グループ
+總帳科目允差群組|G/L account tolerance groups|総勘定元帳勘定の許容範囲グループ
+稅務科目決定|Tax account determination|税勘定設定
+扣繳稅類型|Withholding tax types|源泉徴収税タイプ
+扣繳稅代碼|Withholding tax codes|源泉徴収税コード
+扣繳稅計算公式|Withholding tax formulas|源泉徴収税計算式
+扣繳稅最小及最大金額規則|Withholding tax limits|源泉徴収税の最小・最大金額規則
+公司與扣繳稅類型分配|Company to withholding tax type|会社と源泉徴収税タイプの割当
+一般訊息控制|General message control|一般メッセージ制御
+總帳科目群組|G/L account groups|G/L 勘定グループ
+財務報表版本|Financial statement version|財務諸表バージョン
+行項目版面配置|Line item layout|明細レイアウト
+匯兌差額科目與幣別類型|Exchange difference accounts and currency types|為替差額勘定と通貨タイプ
+外幣評價科目|Foreign currency valuation accounts|外貨評価勘定
+匯兌損益科目|Exchange gain and loss accounts|為替差損益勘定
+結清規則代碼|Clearing rule code|消込規則コード
+迴轉原因|Reversal reason|反対仕訳理由
+外幣評價方法明細|Foreign currency valuation method details|外貨評価方法明細
+評價範圍與方法|Valuation areas and methods|評価エリアと方法
+會計原則與目標分類帳群組|Accounting principles and target ledger groups|会計原則と対象元帳グループ
+評價範圍與會計原則|Valuation areas and accounting principles|評価エリアと会計原則
+客戶科目群組與號碼範圍|Customer account groups and number ranges|得意先勘定グループと番号範囲
+供應商科目群組與號碼範圍|Vendor account groups and number ranges|仕入先勘定グループと番号範囲
+主檔雙重控制敏感欄位|Sensitive master data fields for dual control|二重管理対象のマスタ項目
+行項目顯示附加欄位|Extra fields in line item display|明細表示の追加項目
+付款差異原因代碼|Payment difference reasons|支払差額理由コード
+付款凍結原因|Payment block reasons|支払保留理由
+付款交易公司參數|Payment transaction settings by company|支払取引の会社別設定
+付款公司參數|Paying company settings|支払会社の設定
+國家付款方式|Payment methods by country|国別支払方法
+公司付款方式|Payment methods by company|会社別支払方法
+付款銀行排序|Bank ranking for payments|支払銀行の優先順位
+付款銀行科目決定|Payment bank account determination|支払銀行勘定設定
+銀行間付款科目決定|Interbank payment accounts|銀行間支払勘定設定
+付款方式補充|Payment method supplement|支払方法追加
+特別總帳與代用調節科目|Special G/L and alternative reconciliation accounts|特殊仕訳と代替統制勘定
+特別總帳指示特性|Special G/L indicator properties|特殊仕訳コード属性
+允許的代用總帳科目|Permitted alternative G/L accounts|使用可能な代替 G/L 勘定
+往來銀行代碼|House bank ID|取引銀行 ID
+往來銀行帳戶設定|House bank account settings|取引銀行口座設定
+現金管理群組|Cash management grouping|資金管理グルーピング
+現金管理群組結構|Cash management group structure|資金管理グループ構成
+現金規劃層次|Planning level|計画レベル
+現金規劃群組|Planning group|計画グループ
+業務夥伴分組與號碼區間|Business partner groups and number ranges|ビジネスパートナグループと番号範囲
+外幣評價方法|Foreign currency valuation methods|外貨評価方法
+行項目選擇欄位|Line item selection fields|明細選択項目
+控制範圍年度元件與獲利能力分析|Controlling area components and CO-PA by year|管理領域別の年度コンポーネントと CO-PA
+成本中心類別|Cost center category|原価センタカテゴリ
+控制範圍版本|Controlling area versions|管理領域バージョン
+會計年度版本參數|Version settings by fiscal year|会計年度別バージョン設定
+CO 版本與分類帳|CO versions and ledgers|CO バージョンと元帳
+規劃種類|Planning type|計画タイプ
+驗證規則定義|Validation rules|チェック規則
+替代規則定義|Substitution rules|代入規則
+驗證與替代的出口程式|Validation and substitution exits|チェック・代入のユーザー Exit
+獲利能力區段過帳例外|Profitability segment posting exceptions|収益性セグメント転記の例外
+貨幣與評價設定檔|Currency and valuation profile|通貨・評価プロファイル
+貨幣與評價檔明細|Currency and valuation details|通貨・評価プロファイル明細
+移轉價格評價差異科目|Transfer pricing difference accounts|移転価格評価差額勘定
+利潤中心會計科目決定|Profit center accounting determination|利益センタ会計勘定設定
+自動科目指派預設值|Default account assignments|自動勘定設定初期値
+依評價範圍與業務範圍的科目指派|Assignments by valuation and business area|評価・事業領域別勘定設定
+依利潤中心的自動科目指派|Automatic assignments by profit center|利益センタ別自動勘定設定
+分割結構|Splitting structure|分割構造
+分割結構指派|Splitting structure assignments|分割構造の割当
+分割結構欄位與集合|Splitting fields and sets|分割構造の項目とセット
+分割規則|Splitting rules|分割規則
+成本分配與分攤循環|Distribution and assessment cycles|付替・配賦サイクル
+循環區段與分攤規則|Cycle segments and allocation rules|サイクルセグメントと配賦規則
+狀態設定檔|Status profile|ステータスプロファイル
+使用者狀態|User status|ユーザーステータス
+狀態管理權限碼|Status authorization keys|ステータス権限キー
+狀態選擇設定檔|Status selection profile|ステータス選択プロファイル
+預算與計畫設定檔|Budget and planning profiles|予算・計画プロファイル
+可用度控制允差|Availability control tolerances|利用可能額管理の許容範囲
+結算設定檔|Settlement profile|決済プロファイル
+來源群組|Origin group|起源グループ
+成本元件結構|Cost component structure|原価構成分割構造
+成本元件|Cost component|原価構成要素
+成本要素區間與成本元件|Cost element ranges and cost components|原価要素範囲と原価構成要素
+銷貨成本分割方案|COGS splitting scheme|売上原価分割スキーム
+銷貨成本分割文件類型|COGS split document types|売上原価分割伝票タイプ
+銷貨成本來源科目|COGS source accounts|売上原価の元勘定
+銷貨成本抵銷科目|COGS offsetting accounts|売上原価の相手勘定
+銷貨成本分割目標科目|COGS split target accounts|売上原価の分割先勘定
+使用者定義訊息類型|User-defined message types|ユーザー定義メッセージタイプ
+成本計算變式|Costing variant|原価計算バリアント
+成本計算評價變式|Valuation variant for costing|原価計算評価バリアント
+成本估算移轉控制|Cost estimate transfer control|原価見積の転送制御
+控制範圍幣別成本元件分割|Cost component split in CO area currency|管理領域通貨での原価構成分割
+跨公司成本計算|Cross-company costing|会社間原価計算
+成本計算版本|Costing version|原価計算バージョン
+結果分析碼|Results analysis key|結果分析キー
+結果分析版本|Results analysis version|結果分析バージョン
+結果分析行識別碼|Results analysis line ID|結果分析行 ID
+結果分析更新|Results analysis update|結果分析更新
+結果分析與在製品過帳規則|Results analysis and WIP posting rules|結果分析・仕掛品転記規則
+差異碼|Variance key|差異キー
+差異變式|Variance variant|差異バリアント
+目標成本版本|Target cost version|目標原価バージョン
+物料分類帳類型與幣別|Material ledger types and currencies|品目元帳タイプと通貨
+物料分類帳類型與評價範圍|Material ledger types and valuation areas|品目元帳タイプと評価エリア
+價格更改原因與科目修改|Price change reasons and account modifiers|価格変更理由と勘定修正
+耗用差異分配控制|Consumption variance allocation|消費差異配賦制御
+實際成本在製品啟用|Actual costing for WIP|仕掛品実際原価計算の有効化
+營運考量狀態|Operating concern status|経営分析対象ステータス
+營運考量管理|Operating concern administration|経営分析対象管理
+營運考量與 CO-PA 分類帳|Operating concerns and CO-PA ledgers|経営分析対象と CO-PA 元帳
+營運考量特性與值欄位|Operating concern characteristics and value fields|経営分析対象の特性と値項目
+獲利能力分析欄位目錄|CO-PA field catalog|CO-PA 項目カタログ
+營運考量特性來源|Operating concern characteristic sources|経営分析対象の特性ソース
+結算分配結構|Settlement allocation structure|決済配賦構造
+分配結構與成本要素區間|Allocation structure and cost element ranges|配賦構造と原価要素範囲
+結算來源結構|Settlement source structure|決済元構造
+來源結構與集合指派|Source structure and set assignments|元構造とセット割当
+獲利能力分析結算結構|CO-PA settlement structure|収益性分析決済構造
+計畫員設定檔|Planner profile|計画担当者プロファイル
+計畫員設定檔與計畫領域|Planner profiles and planning areas|計画担当者プロファイルと計画領域
+計畫格式與設定檔指派|Planning layout and profile assignments|計画レイアウトとプロファイル割当
+物料更新結構|Material update structure|品目更新構造
+物料更新結構與異動類型群組|Material update structures and movement groups|品目更新構造と移動タイプグループ
+物料更新結構與評價範圍|Material update structures and valuation areas|品目更新構造と評価エリア
+間接成本碼|Overhead key|間接費キー
+結果分析行識別碼指派|Results analysis line ID assignments|結果分析行 ID の割当
+特性衍生策略|Characteristic derivation strategy|特性誘導方針
+特性衍生策略版本|Characteristic derivation versions|特性誘導方針のバージョン
+特性衍生步驟與狀態|Derivation steps and status|特性誘導ステップとステータス
+計量單位與換算|Units of measure and conversions|数量単位と換算
+業務夥伴角色|Business partner roles|ビジネスパートナロール
+業務夥伴角色類別|Business partner role categories|ビジネスパートナロールカテゴリ
+業務夥伴授權類型|Business partner authorization types|ビジネスパートナ権限タイプ
+業務夥伴角色欄位屬性|Business partner role field attributes|ビジネスパートナロールの項目属性
+業務夥伴與客戶號碼指派|Business partner to customer numbers|ビジネスパートナと得意先番号の割当
+業務夥伴與供應商號碼指派|Business partner to supplier numbers|ビジネスパートナと仕入先番号の割当
+供應商公司畫面格式|Supplier company screen layout|仕入先会社画面レイアウト
+物料主檔欄位屬性|Material master field attributes|品目マスタ項目属性
+物料主檔欄位選擇|Material master field selection|品目マスタ項目選択
+物料群組與預設評價類別|Material groups and default valuation classes|品目グループと標準評価クラス
+物料狀態|Material status|品目ステータス
+請購與採購文件類型對照|Requisition to purchase order types|購買依頼と購買伝票タイプの対応
+庫存移轉交貨與檢查規則|Stock transfer delivery and checking rules|在庫転送出荷と確認規則
+工廠間庫存移轉訂單類型|Interplant stock transfer order types|プラント間在庫転送発注タイプ
+採購核發群組|Purchasing release groups|購買承認グループ
+採購核發代碼|Purchasing release codes|購買承認コード
+核發策略與各階段代碼|Release strategies and stage codes|承認方針と段階別コード
+核發先決條件|Release prerequisites|承認前提条件
+核發狀態與指示碼|Release status and indicators|承認状態と承認区分
+採購文件核發指示碼|Purchasing release indicators|購買伝票承認区分
+請購及採購文件欄位選擇|Requisition and purchasing field selection|購買依頼・購買伝票の項目選択
+採購科目指派欄位選擇|Account assignment field selection|購買勘定設定の項目選択
+採購科目指派類別|Account assignment categories|勘定設定カテゴリ
+採購文件項目類別|Purchasing item categories|購買伝票明細カテゴリ
+採購文件表頭內文|Purchasing header texts|購買伝票ヘッダテキスト
+採購文件項目內文|Purchasing item texts|購買伝票明細テキスト
+採購文件附加內文|Additional purchasing texts|購買伝票追加テキスト
+採購文件列印相關變更|Print-relevant purchasing changes|購買伝票の印刷対象変更
+可變訊息控制|Variable message control|可変メッセージ制御
+異動類型與交易碼修改|Movement type and transaction modifiers|移動タイプとトランザクション修正
+異動類型的數量與價值控制|Quantity and value control by movement type|移動タイプ別数量・金額制御
+異動類型的系統更新規則|Movement type update rules|移動タイプ別更新規則
+工廠庫存管理與盤點參數|Plant inventory and physical count settings|プラント別在庫管理・棚卸設定
+物料文件報表欄位選擇|Material document report fields|入出庫伝票レポート項目選択
+評價類別|Valuation class|評価クラス
+科目類別參考|Account category reference|勘定カテゴリ参照
+自動科目決定規則|Automatic account determination rules|自動勘定設定規則
+交易事件與科目鍵|Transaction events and account keys|取引イベントと勘定キー
+發票驗證允差限制|Invoice verification tolerances|請求書照合許容範囲
+後勤發票驗證參數|Logistics invoice verification settings|ロジスティクス請求書照合設定
+發票驗證預設稅碼與過帳碼|Invoice tax defaults and posting keys|請求書照合の税コード初期値と転記キー
+採購組織計算綱要群組|Purchasing organization schema group|購買組織計算スキーマグループ
+採購計算綱要決定|Purchasing schema determination|購買計算スキーマ決定
+庫存移轉計算綱要|Stock transfer calculation schema|在庫転送計算スキーマ
+採購與請購版本管理|Purchasing and requisition version management|購買伝票・購買依頼バージョン管理
+採購版本更改原因|Purchasing version change reasons|購買バージョン変更理由
+採購變更欄位顯示|Purchasing change fields|購買変更項目表示
+請購單版本相關欄位|Requisition version fields|購買依頼バージョン関連項目
+聯絡人對映啟用|Contact mapping activation|担当者マッピング有効化
+銷售組織與共同配銷通路|Common distribution channels by sales organization|販売組織と共通流通チャネル
+銷售組織與共同部門|Common divisions by sales organization|販売組織と共通製品部門
+EDI 收入發票參數|EDI incoming invoice settings|EDI 受信請求書設定
+EDI 發票與公司代碼指派|EDI invoice company code assignments|EDI 請求書と会社コードの割当
+EDI 發票總帳科目|EDI invoice G/L accounts|EDI 請求書の G/L 勘定
+EDI 外部稅率與稅碼|EDI external tax rates and codes|EDI 外部税率と税コード
+信用區段|Credit segment|与信セグメント
+信用區段整合|Credit segment integration|与信セグメント統合
+信用控制範圍與信用區段|Credit control areas and segments|与信管理領域と与信セグメント
+信用風險類別|Credit risk class|与信リスククラス
+信用檢查規則|Credit check rules|与信チェック規則
+信用檢查步驟|Credit check steps|与信チェックステップ
+自動信用控制|Automatic credit control|自動与信管理
+信用控制風險類別|Credit control risk categories|与信管理リスクカテゴリ
+信用管理群組|Credit management groups|与信管理グループ
+產品階層|Product hierarchy|製品階層
+外部物料群組|External material group|外部品目グループ
+包裝物料類型|Packaging material types|梱包材タイプ
+包裝物料群組|Packaging material groups|梱包材グループ
+允許包裝物料類型|Allowed packaging types|使用可能な梱包材タイプ
+條件契約類型|Condition contract type|条件契約タイプ
+業務量決定設定檔|Business volume determination profile|取引量決定プロファイル
+條件契約結算設定|Condition contract settlement settings|条件契約決済設定
+銷售地區|Sales district|販売地域
+國際貿易條件|Incoterms|インコタームズ
+國際貿易條件版本|Incoterms versions|インコタームズバージョン
+國貿條件與版本|Incoterms and versions|インコタームズとバージョン
+聯絡人功能|Contact person functions|担当者機能
+物料科目指派群組|Material account assignment group|品目勘定設定グループ
+客戶科目指派群組|Customer account assignment group|得意先勘定設定グループ
+條件表結構|Condition table structure|条件テーブル構造
+條件存取順序|Condition access sequences|条件検索順序
+存取順序與條件表|Access sequences and condition tables|検索順序と条件テーブル
+存取欄位與來源|Access fields and sources|検索項目とソース
+定價、輸出與批次條件類型|Pricing, output and batch condition types|価格・出力・ロット条件タイプ
+價格條件控制|Pricing condition controls|価格条件制御
+輸出條件類型控制|Output condition type controls|出力条件タイプ制御
+批次策略類型|Batch strategy types|ロット方針タイプ
+定價、計算與決定程序|Pricing, calculation and determination procedures|価格・計算・決定表
+程序步驟、公式與科目鍵|Procedure steps, formulas and account keys|手順ステップ・計算式・勘定キー
+條件排除群組|Condition exclusion groups|条件除外グループ
+排除群組的條件類型|Excluded condition types|除外グループの条件タイプ
+定價報表欄位|Pricing report fields|価格設定レポート項目
+預定義價格元素|Predefined pricing elements|定義済価格要素
+價格元素識別選項|Pricing element identification options|価格要素識別オプション
+程序與預定義價格元素|Procedures and predefined pricing elements|手順と定義済価格要素
+文件類型與價格元素|Document types and pricing elements|伝票タイプと価格要素
+客戶稅分類|Customer tax classification|得意先税分類
+物料稅分類|Material tax classification|品目税分類
+國家與稅別|Countries and tax categories|国と税分類
+收入科目決定．客戶與物料群組|Revenue accounts by customer and material groups|得意先・品目グループ別収益勘定
+收入科目決定．客戶群組|Revenue accounts by customer group|得意先グループ別収益勘定
+收入科目決定．物料群組|Revenue accounts by material group|品目グループ別収益勘定
+收入科目決定．一般|General revenue accounts|一般収益勘定
+收入科目決定．科目鍵|Revenue accounts by account key|勘定キー別収益勘定
+銷售文件項目類別|Sales item categories|販売伝票明細カテゴリ
+排程明細類別|Schedule line categories|納入日程カテゴリ
+項目與 MRP 類型的排程明細決定|Schedule lines by item and MRP type|明細・MRP タイプ別納入日程決定
+交貨項目類別與 POD|Delivery item categories and POD|出荷明細カテゴリと POD
+銷售文件項目類別決定|Sales item category determination|販売明細カテゴリ決定
+交貨項目類別決定|Delivery item category determination|出荷明細カテゴリ決定
+項目類別群組|Item category groups|明細カテゴリグループ
+拒絕原因|Rejection reasons|拒否理由
+拒絕原因與銷售組織指派|Rejection reasons by sales organization|販売組織別拒否理由
+訂購原因|Order reasons|受注理由
+訂購原因與銷售組織指派|Order reasons by sales organization|販売組織別受注理由
+銷售文件凍結原因|Sales document block reasons|販売伝票ブロック理由
+訂購原因與成本中心決定|Cost centers by order reason|受注理由別原価センタ決定
+出貨點決定|Shipping point determination|出荷ポイント決定
+廠商交貨收貨點|Receiving points for vendor deliveries|仕入先納入の入荷ポイント
+路徑與運輸時間|Routes and transit times|輸送経路と輸送時間
+銷售文件路徑決定|Sales document route determination|販売伝票の経路決定
+交貨路徑決定|Delivery route determination|出荷経路決定
+交貨允許路徑|Allowed delivery routes|出荷可能経路
+出貨凍結原因|Shipping block reasons|出荷ブロック理由
+交貨凍結原因指派|Delivery block assignments|出荷ブロック理由割当
+撿貨儲存地點決定|Picking location determination|ピッキング保管場所決定
+交貨清單設定檔|Delivery list profiles|出荷一覧プロファイル
+建立交貨參數|Delivery creation settings|出荷作成パラメータ
+出貨條件|Shipping conditions|出荷条件
+夥伴功能|Partner functions|取引先機能
+夥伴決定程序|Partner determination procedure|取引先決定表
+客戶科目群組與夥伴功能|Customer account groups and partner functions|得意先勘定グループと取引先機能
+內文決定存取順序|Text determination access sequences|テキスト決定検索順序
+內文識別碼|Text ID|テキスト ID
+內文物件|Text objects|テキストオブジェクト
+不完整程序|Incompletion procedures|不完全決定表
+不完整程序欄位|Incompletion fields|不完全決定表の項目
+不完整狀態群組|Incompletion status groups|不完全ステータスグループ
+不完整物件類別|Incompletion object categories|不完全オブジェクトカテゴリ
+請款凍結原因|Billing block reasons|請求ブロック理由
+銷售範圍允許的文件類型|Allowed document types by sales area|販売エリア別使用可能伝票タイプ
+輸出處理程式與表單|Output programs and forms|出力処理プログラムと帳票
+核准請求原因|Approval request reasons|承認依頼理由
+核准原因與文件類別|Approval reasons and document categories|承認理由と伝票カテゴリ
+自訂例程與增強指派|Custom routine and enhancement assignments|独自ルーチンと拡張の割当
+編號例程登錄|Numbered routine registry|番号付きルーチン登録
+國際貿易計量單位系統|International trade unit systems|国際貿易の数量単位体系
+貿易計量單位代碼|Trade unit codes|貿易数量単位コード
+貿易計量單位對映|Trade unit mapping|貿易数量単位マッピング
+信用額度計算規則與區段|Credit limit calculation rules and segments|与信限度額計算規則とセグメント
+國際貿易編號綱要|Trade numbering schemes|国際貿易番号体系
+編號綱要內容|Numbering scheme content|番号体系の内容
+編號綱要內容啟用期間|Numbering scheme validity|番号体系の有効期間
+國家與編號綱要指派|Country to numbering scheme|国と番号体系の割当
+企業系統群組|Business system groups|ビジネスシステムグループ
+邏輯系統與佇列類型|Logical systems and queue types|論理システムとキュータイプ
+國定假日規則|Public holiday rules|祝日規則
+假日行事曆|Holiday calendars|祝日カレンダ
+工廠行事曆|Factory calendars|稼働日カレンダ
+物料表修改與控制參數|BOM change and control settings|部品表変更・制御設定
+物料表用途優先順序|BOM usage priority|部品表用途優先順位
+物料表應用程式|BOM applications|部品表アプリケーション
+物料表用途|BOM usage|部品表用途
+工作中心標準值碼|Work center standard value keys|作業区標準値キー
+工作中心公式|Work center formulas|作業区計算式
+途程作業控制碼|Routing operation control keys|作業手順の作業管理キー
+MRP 群組參數|MRP group settings|MRP グループ設定
+特殊採購類型|Special procurement types|特殊調達タイプ
+MRP 範圍|MRP area|MRP エリア
+MRP 範圍與儲存地點|MRP areas and storage locations|MRP エリアと保管場所
+總計畫的計畫範圍|Total planning scope|総合計画の計画範囲
+計畫範圍與工廠順序|Planning scope and plant sequence|計画範囲とプラント順序
+排程邊際碼與浮動時間|Scheduling margin keys and floats|日程計画余裕キーと余裕時間
+訂單報表設定檔|Order report profiles|指図レポートプロファイル
+生產排程設定檔|Production scheduling profiles|生産計画プロファイル
+生產訂單可用度檢查控制|Production order availability controls|製造指図の利用可能在庫確認制御
+生產訂單檢查規則|Production order checking rules|製造指図チェック規則
+工廠與訂單類型參數|Plant and order type settings|プラント・指図タイプ別設定
+排程計畫階層與控制|Scheduling levels and controls|日程計画レベルと制御
+生產工單排程參數|Production order scheduling settings|製造指図日程計画設定
+計畫訂單排程參數|Planned order scheduling settings|計画手配日程計画設定
+工單確認參數|Order confirmation settings|指図確認パラメータ
+可用度檢查群組|Availability checking groups|利用可能在庫確認グループ
+可用度檢查群組預設值|Default checking groups|確認グループ初期値
+可用度檢查規則|Availability checking rules|利用可能在庫確認規則
+可用度檢查範圍|Scope of availability check|利用可能在庫確認範囲
+需求類型|Requirements types|所要量タイプ
+需求類別|Requirements classes|所要量クラス
+計畫策略群組|Planning strategy groups|計画方針グループ
+計畫策略|Planning strategies|計画方針
+MRP 平行處理資源分配|Parallel MRP resource allocation|MRP 並列処理のリソース割当
+折舊表定義|Chart of depreciation definition|減価償却表定義
+資產科目決定代碼|Asset account determination keys|資産勘定設定キー
+資產畫面格式規則|Asset screen layout rules|資産画面レイアウト規則
+資產類別與號碼範圍|Asset classes and number ranges|資産クラスと番号範囲
+折舊範圍承接與平行幣別|Area value transfer and parallel currencies|償却範囲の値引継と並行通貨
+資產負債表科目分配|Balance sheet account assignments|貸借対照表勘定割当
+折舊與價值調整科目|Depreciation and adjustment accounts|減価償却・価額調整勘定
+資產取得技術結清帳戶|Technical clearing account for asset acquisition|資産取得の技術消込勘定
+資產會計科目指派物件|Asset accounting assignment objects|固定資産の勘定設定オブジェクト
+科目指派物件啟用|Account assignment object activation|勘定設定オブジェクト有効化
+折舊多層方法|Multilevel depreciation methods|複数段階償却方法
+折舊期間控制方法|Depreciation period controls|減価償却期間管理方法
+折舊碼|Depreciation keys|減価償却キー
+折舊基礎法|Base depreciation methods|基本償却方法
+殘值鍵|Scrap value keys|残存価額キー
+資產評估群組|Asset evaluation groups|資産評価グループ
+公司折舊過帳控制|Company depreciation posting controls|会社別減価償却転記制御
+科目指派物件的異動類型|Account assignment transaction types|勘定設定オブジェクトの取引タイプ
+資產舊資料轉檔參數|Legacy asset transfer settings|旧資産データ移行設定
+客製物件目錄與套件|Custom object directory and packages|アドオン一覧とパッケージ
+ABAP 程式與 Include|ABAP programs and includes|ABAP プログラムとインクルード
+程式標題|Program titles|プログラム表題
+客製交易碼與啟動程式|Custom transactions and start programs|独自トランザクションと起動プログラム
+客製交易碼說明|Custom transaction descriptions|独自トランザクション説明
+客製開發套件|Custom packages|開発パッケージ
+函式模組與函式群組|Function modules and groups|汎用モジュールと汎用グループ
+函式模組與主程式|Function modules and main programs|汎用モジュールとメインプログラム
+主程式與客製 Include|Main programs and custom includes|メインプログラムと独自インクルード
+客製 Append 結構|Custom append structures|独自追加構造
+CMOD 專案狀態|CMOD project status|CMOD プロジェクト状態
+CMOD 專案與增強指派|CMOD projects and enhancements|CMOD プロジェクトと拡張割当
+SMOD 增強與元件|SMOD enhancements and components|SMOD 拡張と構成要素
+增強實作 ENHO|Enhancement implementations ENHO|拡張実装 ENHO
+增強實作與被增強物件|Implementations and enhanced objects|拡張実装と拡張対象
+原始碼增強與 Include 索引|Source enhancements and include index|ソース拡張とインクルード索引
+增強點 ENHS|Enhancement spots ENHS|拡張スポット ENHS
+增強點與物件|Enhancement spots and objects|拡張スポットとオブジェクト
+複合增強實作 ENHC|Composite enhancement implementations ENHC|複合拡張実装 ENHC
+複合實作與子增強|Composite implementations and children|複合実装と下位拡張
+複合實作的階層|Composite implementation hierarchy|複合実装階層
+複合增強點 ENSC|Composite enhancement spots ENSC|複合拡張スポット ENSC
+複合增強點與子增強點|Composite spots and subspots|複合スポットと下位スポット
+複合增強點階層|Composite spot hierarchy|複合スポット階層
+新式 BAdI 實作與啟用設定|New BAdI implementations and activation|新 BAdI 実装と有効化設定
+BAdI 實作類別|BAdI implementation classes|BAdI 実装クラス
+BAdI 定義與介面|BAdI definitions and interfaces|BAdI 定義とインタフェース
+BAdI 定義與增強點|BAdI definitions and enhancement spots|BAdI 定義と拡張スポット
+BAdI 篩選器定義|BAdI filter definitions|BAdI フィルタ定義
+傳統 BAdI 實作 SXCI|Classic BAdI implementations SXCI|従来の BAdI 実装 SXCI
+傳統 BAdI 實作與定義|Classic BAdI implementations and definitions|従来の BAdI 実装と定義
+傳統 BAdI 實作類別|Classic BAdI implementation classes|従来の BAdI 実装クラス
+傳統 BAdI 定義 SXSD|Classic BAdI definitions SXSD|従来の BAdI 定義 SXSD
+傳統 BAdI 定義與介面|Classic BAdI definitions and interfaces|従来の BAdI 定義とインタフェース
+VOFM 需求、公式與例程|VOFM requirements, formulas and routines|VOFM 要件・計算式・ルーチン
+BTE 客戶產品|BTE customer products|BTE 顧客製品
+BTE 客戶事件與函式|BTE customer events and functions|BTE 顧客イベントと汎用モジュール
+Smart Forms 客製表單|Custom Smart Forms|独自 Smart Forms
+BTE 客戶程序與函式|BTE customer processes and functions|BTE 顧客プロセスと汎用モジュール
+ECC 分類帳主檔|ECC ledger master|ECC 元帳マスタ
+ECC 公司代碼與分類帳分配|ECC company codes and ledgers|ECC 会社コードと元帳の割当

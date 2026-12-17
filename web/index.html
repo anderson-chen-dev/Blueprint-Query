@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant" data-default-ui="__UI__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="blueprint" content="__TOKEN__">
+  <title>Blueprint Query · SAP 企業藍圖</title>
+  <link rel="icon" type="image/svg+xml" href="/mark.svg">
+  <script src="/links.js"></script>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/map.css">
+  <link rel="stylesheet" href="/groups.css">
+  <link rel="stylesheet" href="/source.css">
+  <link rel="stylesheet" href="/packages.css">
+  <link rel="stylesheet" href="/i18n.css">
+  <script src="/words.js"></script>
+  <script src="/i18n.js"></script>
+  <script defer src="/map.js"></script>
+  <script defer src="/groups.js"></script>
+  <script defer src="/source.js"></script>
+  <script defer src="/packages.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside id="rail">
+    <a href="#home" class="brand"><img src="/mark.svg" alt="" width="39" height="39"><span>Blueprint Query<small>SAP 企業藍圖 · 1.8.0</small><small class="byline" translate="no">Created by Anderson</small></span></a>
+    <nav id="nav" aria-label="主要功能"></nav>
+    <div class="bottom">
+      <button id="settings" class="navitem"></button>
+      <div id="local"></div>
+    </div>
+  </aside>
+  <button id="backdrop" aria-label="關閉選單"></button>
+  <div id="workspace">
+    <header>
+      <button class="icon" id="menu" aria-label="切換側欄"></button><span class="bar"></span>
+      <div id="crumb"></div>
+      <div class="actions">
+        <span id="languagePicker"></span>
+        <button class="light" id="theme" aria-label="深色模式" aria-pressed="false"></button>
+        <button id="privacy" class="light"></button>
+        <div class="refreshActions">
+          <button id="refresh" class="primary" aria-haspopup="dialog" aria-controls="confirmUpdate" disabled></button>
+          <button id="toggleStages" class="primary" aria-controls="stageOptions" aria-expanded="true" aria-label="收合分組選項"></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="stageOptions" aria-label="分組擷取與更新估算" hidden></section>
+      <section aria-live="polite" id="notice"></section>
+      <div id="page"><p class="muted">正在讀取本機快照…</p></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <dialog id="sourceConfirm" aria-labelledby="sourcePrompt" aria-describedby="sourceNote"></dialog>
+  <dialog id="sourceViewer" aria-labelledby="sourceTitle"></dialog>
+  <dialog id="confirmUpdate" aria-labelledby="updateTitle" aria-describedby="updateNote">
+    <div class="tools">
+      <h2 id="updateTitle">是否更新資料？</h2>
+      <button type="button" class="icon" id="updateClose" aria-label="關閉確認視窗"></button>
+    </div>
+    <section>
+      <label for="updateStage">更新範圍</label>
+      <select id="updateStage"></select>
+      <div aria-live="polite">
+        <p id="updateDescription"></p>
+        <dl>
+          <dt>設定表</dt><dd id="updateTables"></dd>
+          <dt>預估筆數</dt><dd id="updateRows"></dd>
+          <dt>預估時間</dt><dd id="updateTime"></dd>
+          <dt>上次擷取</dt><dd id="updateLast"></dd>
+        </dl>
+      </div>
+      <p id="updateNote">確認後會連線 SAP，重新辨識 ECC 或 S/4HANA 並核對欄位。會更新整組資料，畫面篩選不影響範圍。若 SAP 版本改變，需先重建核心快照，再分別擷取其他組。</p>
+    </section>
+    <div class="confirmActions">
+      <button type="button" id="updateCancel" class="light" autofocus>取消</button>
+      <button type="button" id="updateAccept" class="primary">確定更新</button>
+    </div>
+  </dialog>
+  <dialog id="capture" aria-labelledby="capture-title">
+    <div class="capHead"><span id="capStage"></span><h2 id="capture-title">首次擷取明細</h2>
+      <p id="capText" role="status"></p>
+      <progress id="capProgress" aria-label="已處理設定表"></progress>
+      <div id="capStats"></div>
+    </div>
+    <div class="capBar">
+      <input type="search" id="capSearch" placeholder="搜尋模組、表名或用途" aria-label="篩選擷取明細">
+      <select id="capFilter" aria-label="篩選狀態">
+        <option value="">全部狀態</option><option value="reading">擷取中</option><option value="done">已完成</option>
+        <option value="issue">需確認</option><option value="pending">等候中</option>
+        <option value="skipped">版本略過</option><option value="adapted">已調整欄位</option>
+      </select>
+    </div>
+    <div class="capScroll" tabindex="0">
+      <table><thead><tr><th>模組</th><th>表名與用途</th><th>已讀筆數</th><th>來源筆數</th><th>狀態</th></tr></thead>
+        <tbody id="capRows"></tbody></table>
+    </div>
+    <div class="capFooter"><small id="capNote"></small>
+      <button class="light" id="capEdit" hidden>修改登入與擷取設定</button>
+      <button class="primary" id="capClose">進入查詢</button></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript>請啟用 JavaScript 以使用本機入口。</noscript>
+</body>
+</html>

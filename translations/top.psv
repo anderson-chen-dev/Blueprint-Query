@@ -1,0 +1,511 @@
+進入參數設定|Open configuration|設定を開く
+設定特定國家檢查|Set country-specific checks|国別チェック設定
+檢查匯率類型|Check exchange rate types|換算レートタイプ確認
+定義貨幣換算的換算比率|Define translation ratios|通貨換算比率定義
+定義匯率輸入項的工作清單|Define exchange rate worklists|為替レート入力作業一覧定義
+指派匯率至工作清單|Assign rates to worklists|作業一覧に為替レートを割当
+定義公司|Define companies|会社定義
+編輯、複製、刪除、檢查公司代碼|Edit, copy, delete or check company codes|会社コードの編集・コピー・削除・確認
+定義位置|Define locations|場所定義
+指派公司代碼至公司|Assign company codes to companies|会社に会社コードを割当
+指派公司代碼到成本控制範圍 (CO部分)|Assign company codes to controlling areas (CO)|会社コードと管理領域の割当（CO）
+定義營業處|Define business places|事業所定義
+將營業處指派給工廠|Assign business places to plants|プラントに事業所を割当
+定義欄位狀態變式|Define field status variants|項目ステータスバリアント定義
+指派公司代碼給欄位狀態變式|Assign company codes to field status variants|項目ステータスバリアントへの会社コード割当
+定義分類帳和幣別類型的設定|Configure ledgers and currency types|元帳と通貨タイプの設定
+將公司代碼指派給會計年度變數|Assign fiscal year variants|会計年度バリアントへの会社コード割当
+定義未結過帳期間變式|Define posting period variants|転記期間バリアント定義
+指派變式至公司代碼|Assign variants to company codes|会社コードにバリアントを割当
+開帳與關帳過帳期間|Open and close posting periods|転記期間の開始・終了
+輸入通用參數|Enter global parameters|グローバルパラメータ入力
+設定生產的公司代碼|Set productive company codes|本稼働会社コード設定
+啟動擴增扣繳稅款|Activate extended withholding tax|拡張源泉徴収税の有効化
+定義文件類型|Define document types|伝票タイプ定義
+定義文件號碼範圍|Define document number ranges|伝票番号範囲定義
+複製到公司代碼|Copy to company code|会社コードへのコピー
+複製到會計年度|Copy to fiscal year|会計年度へのコピー
+定義過帳碼|Define posting keys|転記キー定義
+文件更改規則，明細項目|Line item change rules|伝票明細変更規則
+定義員工允差群組|Define employee tolerance groups|従業員許容範囲グループ定義
+定義營業稅代碼|Define sales tax codes|売上税コード定義
+定義稅務科目|Define tax accounts|税勘定定義
+定義發票過帳的扣繳稅類型|Withholding tax types for invoices|請求書転記の源泉徴収税タイプ
+定義付款過帳的扣繳稅類型|Withholding tax types for payments|支払転記の源泉徴収税タイプ
+定義扣繳稅代碼|Define withholding tax codes|源泉徴収税コード定義
+定義扣繳稅計算公式|Define withholding formulas|源泉徴収税計算式定義
+定義扣繳稅代碼的最小/最大金額|Define withholding limits by code|税コード別源泉徴収税額上限・下限定義
+指派扣繳稅類型給公司代碼|Assign withholding types to company codes|会社コードに源泉徴収税タイプを割当
+定義待繳交的扣繳稅科目|Define withholding tax payable accounts|未払源泉徴収税勘定定義
+會計文件中的驗證|Accounting document validations|会計伝票チェック
+會計文件中的替代|Accounting document substitutions|会計伝票代入
+更改訊息控制|Change message control|メッセージ制御変更
+編輯會計科目表清單|Edit chart of accounts list|勘定コード表一覧編集
+指派公司代碼到會計科目表|Assign charts of accounts|会社コードに勘定コード表を割当
+定義科目群組|Define account groups|勘定グループ定義
+定義保留盈餘科目|Define retained earnings accounts|利益剰余金勘定定義
+定義財務報表版本|Define financial statement versions|財務諸表バージョン定義
+定義行配置|Define line layouts|明細レイアウト定義
+定義匯率差額的科目-OB09|Exchange difference accounts (OB09)|為替差額勘定定義（OB09）
+定義結清規則|Define clearing rules|消込規則定義
+定義總帳科目的允差群組|Define G/L tolerance groups|G/L 勘定許容範囲グループ定義
+定義迴轉原因|Define reversal reasons|取消理由定義
+定義評估方法|Define valuation methods|評価方法定義
+定義評價範圍|Define valuation areas|評価エリア定義
+檢查指派至分類帳群組的會計原則|Check ledger group accounting principles|元帳グループ会計原則の確認
+指派評價範圍和會計原則|Assign accounting principles to valuation areas|評価エリアと会計原則の割当
+定義含畫面格式的科目群組(客戶)|Customer account groups and screen layouts|得意先勘定グループと画面レイアウト
+建立客戶科目號碼範圍|Create customer number ranges|得意先番号範囲作成
+指派客戶科目群組的號碼範圍|Assign customer account group numbers|得意先勘定グループ番号範囲割当
+刪除客戶主檔資料|Delete customer master data|得意先マスタ削除
+定義含畫面格式的科目群組(供應商)|Supplier account groups and screen layouts|仕入先勘定グループと画面レイアウト
+建立供應商科目號碼範圍|Create supplier number ranges|仕入先番号範囲作成
+指派供應商科目群組的號碼範圍|Assign supplier account group numbers|仕入先勘定グループ番号範囲割当
+定義雙重控制靈敏欄位(供應商)|Supplier dual-control fields|仕入先二重管理対象項目定義
+定義明細項目顯示的其他欄位|Additional line item display fields|明細表示追加項目定義
+維護付款條件|Maintain payment terms|支払条件更新
+定義原因代碼（人工支出的付款）|Reason codes for manual outgoing payments|マニュアル支払理由コード定義
+選取選擇欄位|Choose selection fields|選択項目の指定
+定義付款凍結原因|Define payment block reasons|支払保留理由定義
+設定付款交易的所有公司代碼|Set all company codes for payments|支払取引の全会社コード設定
+設定付款交易的付款公司代碼|Configure paying company codes|支払会社コード設定
+設定各個國家/地區付款交易的付款方式|Payment methods by country or region|国・地域別支払方法設定
+按公司代碼設定付款交易的付款方式|Payment methods by company code|会社コード別支払方法設定
+設立付款交易的銀行決定|Configure bank determination|支払銀行決定設定
+定義付款方式補充|Define payment method supplements|支払方法追加定義
+定義客戶預付款的調節科目|Reconciliation accounts for customer down payments|得意先前受金統制勘定定義
+定義預付款的代用調節科目|Alternative reconciliation accounts for advances|前払金代替統制勘定定義
+定義供應商的代用調節科目|Supplier alternative reconciliation accounts|仕入先代替統制勘定定義
+定義代用的調節科目|Define alternative reconciliation accounts|代替統制勘定定義
+定義往來銀行|Define house banks|取引銀行定義
+NWBC 建立銀行帳戶|Create bank accounts in NWBC|NWBC で銀行口座作成
+複製折舊參考表/折舊範圍|Copy reference depreciation charts and areas|参照減価償却表・償却範囲コピー
+將折舊表指派至公司代碼|Assign depreciation chart to company code|会社コードに減価償却表を割当
+指定公司代碼的號碼指派|Specify numbering by company code|会社コード別番号割当指定
+指定科目確定|Specify account determination|勘定設定指定
+建立畫面格式規則|Create screen layout rules|画面レイアウト規則作成
+定義編號範圍區間|Define number intervals|番号範囲間隔定義
+定義資產類別|Define asset classes|資産クラス定義
+定義將折舊區域過帳至總帳的方式|Define G/L posting by depreciation area|償却範囲別 G/L 転記方法定義
+指派總帳科目|Assign G/L accounts|G/L 勘定割当
+定義整合資產取得的技術結清帳戶|Technical clearing for integrated asset acquisitions|統合資産取得の技術消込勘定定義
+針對必要欄位控制定義不同的技術結清帳戶|Technical clearing accounts by required field control|必須項目制御別の技術消込勘定
+指派未稅採購的進項稅指示|Input tax indicator for tax-free purchases|非課税購買の仮払税区分割当
+指定資產報表的財務報表版本|Financial statement versions for asset reports|資産レポート財務諸表バージョン指定
+指定過帳折舊的文件類型|Depreciation posting document type|償却転記伝票タイプ指定
+啟用科目指派物件|Activate account assignment objects|勘定設定オブジェクト有効化
+科目指派物件的特殊科目指派類型|Special assignment types by object|オブジェクト別特殊勘定設定タイプ
+決定資產類別中的折舊範圍|Determine areas by asset class|資産クラス別償却範囲決定
+停用折舊表的資產類別|Deactivate asset classes by depreciation chart|償却表別資産クラス無効化
+規定低值資產+資產類別的最大金額|Limits for low-value assets and classes|少額資産・資産クラス上限定義
+指定平行幣別的使用|Specify parallel currency usage|並行通貨の使用指定
+決定折舊範圍|Determine depreciation areas|償却範囲決定
+定義多層方法|Define multilevel methods|複数段階方法定義
+維護期間控制方式|Maintain period control methods|期間管理方法更新
+維護折舊碼|Maintain depreciation keys|償却キー更新
+定義殘值鍵|Define scrap value keys|残存価額キー定義
+定義固定資產主檔資料的畫面配置|Define asset master screen layout|資産マスタ画面レイアウト定義
+定義資產折舊區域的畫面格式|Define area screen layout|資産償却範囲画面レイアウト定義
+定義4字元的評估群組|Define four-character evaluation groups|4 桁評価グループ定義
+更改評估群組的關鍵字|Change evaluation group keywords|評価グループキーワード変更
+定義舊資料傳輸的沖銷科目|Define legacy transfer offset accounts|旧データ移行相手勘定定義
+定義轉帳日期和附加參數|Set transfer date and additional parameters|移行日・追加パラメータ定義
+維護群組與維護表頭|Maintain groups and headers|グループ・ヘッダ更新
+維護結構|Maintain structures|構造更新
+定義規劃層次|Define planning levels|計画レベル定義
+定義規劃群組|Define planning groups|計画グループ定義
+定義群組及指派號碼範圍|Define groups and assign number ranges|グループ定義と番号範囲割当
+維護稅賦編碼的預設值|Maintain default tax codes|標準税コード更新
+發票 PDF 表單版面|Invoice PDF layout|請求書 PDF レイアウト
+BTE 商業事件|BTE business events|BTE ビジネスイベント
+User Exit、例程與增強|User exits, routines and enhancements|ユーザー Exit・ルーチン・拡張
+客製程式目錄|Custom program directory|独自プログラム一覧
+設定背景排程(SM36)|Schedule background jobs (SM36)|バックグラウンドジョブ設定（SM36）
+查看排程(SM37)|Review jobs (SM37)|ジョブ確認（SM37）
+維護成本控制範圍|Maintain controlling areas|管理領域更新
+建立營運考量|Create operating concern|経営分析対象作成
+指派公司代碼到成本控制範圍|Assign company codes to controlling areas|管理領域への会社コード割当
+指派成本控制範圍到營運考量|Assign controlling areas to operating concern|経営分析対象への管理領域割当
+維護號碼範圍|Maintain number ranges|番号範囲更新
+維護版本|Maintain versions|バージョン更新
+定義CO版本的分類帳|Define ledgers for CO versions|CO バージョン別元帳定義
+維護規劃的種類|Maintain planning types|計画タイプ更新
+定義驗證|Define validations|チェック定義
+定義替代|Define substitutions|代入定義
+FI替代|FI substitution|FI 代入
+過帳至獲利能力區段的異常|Profitability segment posting exceptions|収益性セグメント転記例外
+維護貨幣及評價結構概述|Maintain currency and valuation profiles|通貨・評価プロファイル更新
+維護貨幣及評價結構概述至成本控制範圍|Maintain valuation profiles for CO areas|管理領域の通貨・評価プロファイル更新
+定義估價結算科目|Define valuation clearing accounts|評価決済勘定定義
+多重評價方式|Multiple valuation approaches|複数評価方法
+定義成本中心類別|Define cost center categories|原価センタカテゴリ定義
+建立成本要素計畫格式|Create cost element planning layouts|原価要素計画レイアウト作成
+建立作業類型計畫的計畫格式|Create activity planning layouts|活動タイプ計画レイアウト作成
+建立統計關鍵數值計畫格式|Statistical key figure planning layouts|統計キー数値計画レイアウト作成
+維護使用者定義的計畫員設定檔|Maintain custom planner profiles|ユーザー定義計画担当者プロファイル更新
+定義分配結構|Define allocation structures|配賦構造定義
+定義分割結構|Define splitting structures|分割構造定義
+指派分割結構到成本中心|Assign splitting structures to cost centers|原価センタに分割構造を割当
+定義訂單類型|Define order types|指図タイプ定義
+維護訂單號碼範圍|Maintain order number ranges|指図番号範囲更新
+定義狀態設定檔|Define status profiles|ステータスプロファイル定義
+定義模型訂單|Define model orders|モデル指図定義
+定義狀態選擇設定檔|Define status selection profiles|ステータス選択プロファイル定義
+維護預算設定檔|Maintain budget profiles|予算プロファイル更新
+定義可用度控制的允差限制|Define availability control tolerances|利用可能額管理許容範囲定義
+維護分配結構|Maintain allocation structures|配賦構造更新
+定義來源群組|Define origin groups|起源グループ定義
+定義成本元件結構|Define cost component structures|原価構成分割構造定義
+定義銷貨成本分割科目|Define COGS split accounts|売上原価分割勘定定義
+定義成本計算表|Define costing sheets|原価計算表定義
+定義計算基礎、間接成本碼與貸方|Calculation bases, overhead keys and credits|計算基準・間接費キー・貸方定義
+定義使用者定義訊息類型|Define custom message types|ユーザー定義メッセージタイプ設定
+定義成本計算變式|Define costing variants|原価計算バリアント定義
+成本計算時所選的功能|Selected costing functions|原価計算の選択機能
+啟動跨公司成本計算|Activate cross-company costing|会社間原価計算の有効化
+啟動成本控制範圍貨幣的成本元件分割|Activate splits in CO area currency|管理領域通貨での原価構成分割有効化
+定義成本計算版本|Define costing versions|原価計算バージョン定義
+定義結果分析碼|Define results analysis keys|結果分析キー定義
+定義結果分析版本|Define results analysis versions|結果分析バージョン定義
+定義估價方法-實際成本計算|Actual cost valuation methods|実際原価計算の評価方法定義
+定義行ID|Define line IDs|行 ID 定義
+定義指派|Define assignments|割当定義
+定義更新|Define updates|更新定義
+定義結算在製品的過帳規則|WIP settlement posting rules|仕掛品決済転記規則定義
+定義差異碼|Define variance keys|差異キー定義
+定義工廠的預設差異碼|Set default variance keys by plant|プラント別標準差異キー定義
+查核差異變式|Check variance variants|差異バリアント確認
+定義目標成本版本|Define target cost versions|目標原価バージョン定義
+建立結算設定檔|Create settlement profiles|決済プロファイル作成
+建立分配結構|Create allocation structures|配賦構造作成
+檢查需求等級|Check requirements classes|所要量クラス確認
+檢查需求類型|Check requirements types|所要量タイプ確認
+指派貨幣類型至物料分類帳類型|Assign currency types to material ledgers|品目元帳タイプに通貨タイプを割当
+指派物料分類帳類型至評價範圍|Assign ledger types to valuation areas|評価エリアに品目元帳タイプを割当
+啟動物料分類帳的評價範圍|Activate material ledger by valuation area|評価エリア別品目元帳有効化
+設定動態價格更改|Configure dynamic price changes|動的価格変更設定
+指派價格更改原因|Assign price change reasons|価格変更理由割当
+定義物料分類帳的異動類型群組|Define ML movement type groups|品目元帳の移動タイプグループ定義
+指派物料分類帳的異動類型群組|Assign ML movement type groups|品目元帳の移動タイプグループ割当
+指派物料更新結構至工廠|Assign update structures to plants|プラントへの品目更新構造割当
+啟用實際成本計算|Activate actual costing|実際原価計算有効化
+啟用實際成本元件分割|Activate actual cost component split|実際原価構成分割有効化
+啟用耗用差異的分配|Activate consumption variance allocation|消費差異配賦有効化
+啟用實際成本的在製品|Activate WIP at actual cost|実際原価仕掛品有効化
+物料分類帳生產啟動|Material ledger production startup|品目元帳本稼働開始
+定義標準階層|Define standard hierarchy|標準階層定義
+建立DUMMY利潤中心|Create dummy profit center|ダミー利益センタ作成
+維護成本控制範圍設定|Maintain controlling area settings|管理領域設定更新
+定價基礎設定|Basic pricing settings|価格設定の基本設定
+定義定價報表|Define pricing reports|価格レポート定義
+定義內部物料異動的科目決定|Accounts for internal material movements|内部品目移動の勘定設定
+定義傳送至其他利潤中心時生產變動的科目確定|Production variance accounts for profit center transfers|利益センタ間振替時の製造差異勘定設定
+維護特性|Maintain characteristics|特性更新
+維護營運考量|Maintain operating concerns|経営分析対象更新
+查詢特性/值欄位的使用清單 ( KECM )|Where-used list for characteristics and value fields (KECM)|特性・値項目の使用先一覧（KECM）
+定義特性擷取|Define characteristic derivation|特性誘導定義
+自動科目指派|Automatic account assignments|自動勘定設定
+啟用獲利能力分析|Activate profitability analysis|収益性分析有効化
+維護模型訂單|Maintain model orders|モデル指図更新
+替代規則（Substitution）|Substitution rules|代入規則
+檢查計量單位|Check units of measure|数量単位確認
+定義工廠|Define plants|プラント定義
+定義儲存位置|Define storage locations|保管場所定義
+定義採購組織|Define purchasing organizations|購買組織定義
+指派工廠到公司代碼|Assign plants to company codes|会社コードにプラントを割当
+指派採購組織到公司代碼|Assign purchasing organizations to company codes|会社コードに購買組織を割当
+指派採購組織到工廠|Assign purchasing organizations to plants|プラントに購買組織を割当
+指派標準採購組織到工廠|Assign standard purchasing organizations|プラントに標準購買組織を割当
+定義業務夥伴號碼區間|Define business partner number ranges|BP 番号範囲定義
+定義業務夥伴分組及指派號碼區間|Define BP groups and assign number ranges|BP グループ定義・番号範囲割当
+定義供應商科目群組|Define supplier account groups|仕入先勘定グループ定義
+定義採購組織特定畫面配置|Purchasing organization screen layout|購買組織別画面レイアウト定義
+定義並指派供應商號碼區間|Define and assign supplier number ranges|仕入先番号範囲定義・割当
+定義供應商採購組織內文類型|Supplier purchasing text types|仕入先購買組織テキストタイプ定義
+整合業務夥伴與供應商|Integrate business partners and suppliers|BP と仕入先の統合
+定義物料類型|Define material types|品目タイプ定義
+設定物料主檔欄位選擇(欄位屬性)|Material master field selection and attributes|品目マスタの項目選択・属性設定
+定義並指派物料號碼區間|Define and assign material number ranges|品目番号範囲定義・割当
+定義物料群組|Define material groups|品目グループ定義
+定義物料狀態|Define material status|品目ステータス定義
+指派批次搜尋程序|Assign batch search procedures|ロット検索手順割当
+定義請購單號碼區間|Define requisition number ranges|購買依頼番号範囲定義
+定義請購單文件類型|Define requisition types|購買依頼伝票タイプ定義
+設定請購單畫面格式|Configure requisition screen layout|購買依頼画面レイアウト設定
+建立採購群組|Create purchasing groups|購買グループ作成
+定義採購單號碼區間|Define PO number ranges|購買発注番号範囲定義
+定義採購單文件類型|Define purchase order types|購買発注伝票タイプ定義
+設定採購單畫面格式|Configure purchase order screens|購買発注画面設定
+設定採購單核發程序|Configure purchase order release|購買発注承認手順設定
+設定採購單內文|Configure purchase order texts|購買発注テキスト設定
+設定價格條件-維護條件表|Maintain pricing condition tables|価格条件テーブル更新
+設定價格條件-定義存取順序|Define pricing access sequences|価格条件検索順序定義
+設定價格條件-定義條件類型|Define pricing condition types|価格条件タイプ定義
+設定價格條件-設計計算綱要|Design calculation schemas|計算スキーマ設計
+設定價格條件-決定計算綱要|Determine calculation schemas|計算スキーマ決定
+設定科目指派類別|Configure account assignment categories|勘定設定カテゴリ指定
+啟用採購單版本管理|Activate PO version management|購買発注バージョン管理有効化
+設定版本變更相關欄位|Specify version-relevant fields|バージョン変更対象項目設定
+定義異動類型|Define movement types|移動タイプ定義
+定義物料文件清單欄位選擇|Material document list fields|入出庫伝票一覧の項目選択
+設定儲存位置權限檢查|Check storage location authorization|保管場所権限チェック設定
+設定評價範圍分組|Group valuation areas|評価エリアグルーピング
+定義評價分類|Define valuation classes|評価クラス定義
+設定不含物料主檔的科目指派|Account assignment without material master|品目マスタなしの勘定設定
+啟用採購科目|Activate purchase accounts|購買勘定有効化
+設定過帳科目|Configure posting accounts|転記勘定設定
+設定允差限制|Configure tolerance limits|許容限度設定
+維護行事曆|Maintain calendars|カレンダ更新
+國定假日|Public holidays|祝日
+料表的控制資料-定義修改參數|BOM change parameters|部品表変更パラメータ定義
+定義物料表使用權的優先順序|Set BOM usage priority|部品表用途優先順位定義
+定義應用程式|Define applications|アプリケーション定義
+定義標準值碼|Define standard value keys|標準値キー定義
+定義工作中心的公式|Define work center formulas|作業区計算式定義
+定義控制碼|Define control keys|管理キー定義
+工廠參數整體維護|Maintain plant parameters|プラントパラメータ一括更新
+執行MRP群組整體維護|Maintain MRP groups|MRP グループ一括更新
+定義人工處理號碼範圍|Define manual number ranges|手動処理番号範囲定義
+定義MRP控制員|Define MRP controllers|MRP 管理者定義
+定義特殊採購類型|Define special procurement types|特殊調達タイプ定義
+定義工廠/儲存地點的MRP範圍|Define plant and storage MRP areas|プラント・保管場所別 MRP エリア定義
+定義總計劃之計劃範圍|Define total planning scope|総合計画の計画範囲定義
+定義可用的在途庫存/已凍結庫存/限制庫存|Availability of in-transit, blocked and restricted stock|移動中・保留・制限在庫の利用可否
+定義浮動時間（排程邊際碼）|Define scheduling floats|余裕時間・日程計画余裕キー定義
+決定基本日期的參數|Basic date parameters|基本日程決定パラメータ
+定義計劃訂單的排程參數|Planned order scheduling|計画手配日程計画設定
+定義可供應之收貨天數的收貨元素|Receipt elements for days of supply|供給可能日数の入庫要素定義
+定義訂單報表設定檔|Define order report profiles|指図レポートプロファイル定義
+定義MRP中的平行處理|Define parallel processing in MRP|MRP 並列処理定義
+主檔資料 -訂單 -定義工單類型|Define production order types|製造指図タイプ定義
+主檔資料 -訂單 -定義訂單類型相關參數|Order type parameters|指図タイプ別パラメータ
+定義使用者狀態設定檔的權限碼|User status profile authorizations|ユーザーステータスプロファイル権限キー
+主檔資料 - 訂單 - 定義訂單號碼範圍|Define order number ranges|指図番号範囲定義
+主檔資料 - 定義生產排程設定檔|Production scheduling profiles|生産計画プロファイル定義
+作業 -可用度檢查 -定義檢查群組|Define availability checking groups|利用可能在庫確認グループ定義
+作業 -可用度檢查 -定義檢查控制|Define availability check controls|利用可能在庫確認制御定義
+作業 - 排程 -指定生產工單排程參數|Production order scheduling|製造指図日程計画設定
+作業 - 確認 – 定義確認參數|Define confirmation parameters|確認パラメータ定義
+定義信用控制範圍|Define credit control areas|与信管理領域定義
+定義、複製、刪除、檢查部門|Define, copy, delete or check divisions|製品部門の定義・コピー・削除・確認
+定義、複製、刪除、檢查銷售單位|Manage sales organizations|販売組織の定義・コピー・削除・確認
+定義、複製、刪除、檢查配銷通路|Manage distribution channels|流通チャネルの定義・コピー・削除・確認
+維護銷售據點|Maintain sales offices|営業所更新
+維護銷售群組|Maintain sales groups|営業グループ更新
+定義、複製、刪除、檢查出貨點|Manage shipping points|出荷ポイントの定義・コピー・削除・確認
+指派銷售組織到公司代碼|Assign sales organizations to company codes|会社コードに販売組織を割当
+指派配銷通路給銷售組織|Assign distribution channels|販売組織に流通チャネルを割当
+指派部門到銷售組織|Assign divisions to sales organizations|販売組織に製品部門を割当
+建立銷售範圍|Create sales areas|販売エリア作成
+指派銷售辦公室到銷售範圍|Assign offices to sales areas|販売エリアに営業所を割当
+指派銷售群組到銷售辦公室|Assign sales groups to offices|営業所に営業グループを割当
+指派銷售組織 - 配銷通路 - 工廠|Assign sales organizations, channels and plants|販売組織・流通チャネル・プラント割当
+指派出貨點至工廠|Assign shipping points to plants|プラントに出荷ポイントを割当
+定義功能|Define functions|機能定義
+定義功能設定檔|Define function profiles|機能プロファイル定義
+定義號碼範圍|Define number ranges|番号範囲定義
+設定各業務夥伴職能的欄位屬性|Field attributes by BP role|BP ロール別項目属性設定
+維護權限類型|Maintain authorization types|権限タイプ更新
+定義方向業務夥伴至客戶的號碼指派|Assign customer numbers from business partners|BP から得意先への番号割当
+啟用聯絡人的指派|Activate contact assignment|担当者割当有効化
+輸入 EDI 收入發票的程式參數|Set inbound EDI invoice parameters|EDI 受信請求書パラメータ入力
+指派 EDI 購貨發票的公司代碼|Assign company codes for EDI invoices|EDI 仕入請求書の会社コード割当
+指派 EDI 程序總帳科目|Assign G/L accounts for EDI|EDI の G/L 勘定割当
+指派 EDI 程序的稅碼|Assign tax codes for EDI|EDI 税コード割当
+建立信用區段|Create credit segments|与信セグメント作成
+建立計分和信用額度計算的規則|Define scoring and credit limit rules|スコア・与信限度額計算規則作成
+建立風險類別|Create risk classes|リスククラス作成
+定義檢查規則|Define checking rules|チェック規則定義
+指派信用控制範圍和信用區段|Assign credit areas to segments|与信管理領域とセグメント割当
+定義自動信用控制|Define automatic credit control|自動与信管理定義
+將銷售範圍指派給信用控制範圍|Assign sales areas to credit areas|与信管理領域に販売エリアを割当
+指派銷售文件及交貨文件|Assign sales and delivery documents|販売・出荷伝票の割当
+按項目類別確定有效應收款|Determine receivables by item category|明細カテゴリ別有効債権決定
+定義產品階層|Define product hierarchy|製品階層定義
+維護外部物料群組|Maintain external material groups|外部品目グループ更新
+為客戶定義科目群組和欄位選擇|Customer account groups and field selection|得意先勘定グループと項目選択
+定義和指派客戶號碼範圍|Define and assign customer number ranges|得意先番号範囲定義・割当
+定義銷售與配銷條件表格|Define SD condition tables|販売管理条件テーブル定義
+定義存貨管理條件表格|Define inventory condition tables|在庫管理条件テーブル定義
+定義銷售與配銷存取順序|Define SD access sequences|販売管理検索順序定義
+定義存貨管理存取順序|Define inventory access sequences|在庫管理検索順序定義
+定義銷售與配銷策略類型|Define SD strategy types|販売管理方針タイプ定義
+定義存貨管理策略類型|Define inventory strategy types|在庫管理方針タイプ定義
+定義銷售與配銷搜尋程序|Define SD search procedures|販売管理検索手順定義
+定義存貨管理搜尋程序|Define inventory search procedures|在庫管理検索手順定義
+分配 SD 搜尋程序 / 啟動檢查|Assign SD search procedures and activate checks|販売管理検索手順割当・確認有効化
+啟動銷售與配銷中的自動批次確認|Activate automatic batch determination in SD|販売管理の自動ロット決定有効化
+定義包裝物料類型|Define packaging material types|梱包材タイプ定義
+定義包裝物料的物料群組|Define packaging groups|梱包材料グループ定義
+定義允許的包裝物料|Define allowed packaging materials|使用可能な梱包材定義
+定義定價程序|Define pricing procedures|価格決定表定義
+指定定價程序決定|Configure pricing procedure determination|価格決定表の決定設定
+定義條件契約類型|Define condition contract types|条件契約タイプ定義
+定義和組態業務量決定設定檔|Business volume determination profiles|取引量決定プロファイル設定
+指定條件契約類型的結算設定|Settlement settings by contract type|条件契約タイプ別決済設定
+定義共同配銷通路|Define common distribution channels|共通流通チャネル定義
+定義共同部門|Define common divisions|共通製品部門定義
+定義銷售地區|Define sales districts|販売地域定義
+定義國貿條件|Define Incoterms|インコタームズ定義
+定義國貿條件版本|Define Incoterms versions|インコタームズバージョン定義
+將國貿條件對映至版本|Map Incoterms to versions|インコタームズをバージョンに割当
+定義聯絡人功能|Define contact functions|担当者機能定義
+顯示條件表|Display condition tables|条件テーブル表示
+定義條件類型|Define condition types|条件タイプ定義
+設定存取順序|Configure access sequences|検索順序設定
+定義並指派定價程序|Define and assign pricing procedures|価格決定表定義・割当
+條件群組的條件排除|Condition exclusion by group|グループ別条件除外
+決定已預先定義的價格元素|Determine predefined pricing elements|定義済価格要素決定
+於定價中識別預先定義的價格元素|Identify predefined pricing elements|価格設定で定義済価格要素を識別
+定義文件類型的預先定義價格要素|Pricing elements by document type|伝票タイプ別定義済価格要素
+定義顯示選項|Define display options|表示オプション定義
+維護客戶的稅相關性|Maintain customer tax relevance|得意先税関連設定更新
+維護物料的稅相關性|Maintain material tax relevance|品目税関連設定更新
+維護加值稅登記號碼的決定|VAT registration number determination|VAT 登録番号決定更新
+檢查科目指派的相關主檔資料|Check master data for account assignment|勘定設定関連マスタ確認
+顯示收入科目決定的條件表|Revenue account condition tables|収益勘定設定条件テーブル表示
+定義存取順序及科目確定類型|Access sequences and account determination types|検索順序と勘定設定タイプ定義
+定義並指派科目確定程序|Define and assign account procedures|勘定決定表定義・割当
+定義收入科目決定的科目鍵值|Define revenue account keys|収益勘定キー定義
+指派收入科目決定的科目鍵值|Assign revenue account keys|収益勘定キー割当
+維護條件表|Maintain condition tables|条件テーブル更新
+維護存取順序|Maintain access sequences|検索順序更新
+維護條件類型|Maintain condition types|条件タイプ更新
+維護科目確認程序|Maintain account determination procedures|勘定決定表更新
+指派科目決定程序|Assign account determination procedures|勘定決定表割当
+組態需求類型|Configure requirements types|所要量タイプ設定
+按項目種類和 MRP 類型決定需求類型|Requirements by item and MRP type|明細カテゴリ・MRP タイプ別所要量決定
+組態交貨凍結的可用度檢查反應|Availability response to delivery blocks|出荷ブロック時の在庫確認動作
+定義可用度檢查群組|Define checking groups|在庫確認グループ定義
+組態可用度檢查群組的預設值|Set checking group defaults|在庫確認グループ初期値設定
+組態可用度檢查範圍|Set scope of availability check|利用可能在庫確認範囲設定
+依銷售文件類型來定義排程|Schedule by sales document type|販売伝票タイプ別日程計画
+維護輸出類型|Maintain output types|出力タイプ更新
+維護輸出決定程序|Maintain output procedures|出力決定表更新
+指派輸出決定程序|Assign output procedures|出力決定表割当
+定義需求|Define requirements|要件定義
+設定夥伴決定|Configure partner determination|取引先決定設定
+設定內文決定|Configure text determination|テキスト決定設定
+定義不完整程序|Define incompletion procedures|不完全決定表定義
+指派不完整程序|Assign incompletion procedures|不完全決定表割当
+定義核准請求原因|Define approval request reasons|承認依頼理由定義
+指派核准請求原因|Assign approval request reasons|承認依頼理由割当
+定義銷售文件類型|Define sales document types|販売伝票タイプ定義
+將自訂常式指派給銷售文件類型|Assign custom routines to sales types|販売伝票タイプに独自ルーチンを割当
+定義 SD 文件的號碼範圍前置字元|Define SD number range prefixes|SD 番号範囲接頭辞定義
+定義銷售文件的號碼範圍|Define sales document number ranges|販売伝票番号範囲定義
+定義其它原因|Define other reasons|その他理由定義
+將銷售文件類型和銷售組織指派給訂購原因|Assign sales types and organizations to order reasons|受注理由に販売伝票タイプ・販売組織を割当
+定義項目類別|Define item categories|明細カテゴリ定義
+定義項目類別群組|Define item category groups|明細カテゴリグループ定義
+定義物料類型的預設值|Define material type defaults|品目タイプ初期値定義
+指派項目類別|Assign item categories|明細カテゴリ割当
+定義拒絕的原因|Define rejection reasons|拒否理由定義
+將拒絕原因指派給銷售文件類型和銷售組織|Assign rejection reasons by document type and sales organization|販売伝票タイプ・販売組織別拒否理由割当
+定義排程明細類別|Define schedule line categories|納入日程カテゴリ定義
+指派排程明細類別|Assign schedule line categories|納入日程カテゴリ割当
+定義和指派凍結原因|Define and assign block reasons|ブロック理由定義・割当
+定義變數訊息|Define variable messages|可変メッセージ定義
+設定銷售文件的核准請求原因|Set sales approval reasons|販売伝票承認依頼理由設定
+設定拒絕核准請求的銷售文件拒絕原因|Set rejection reasons for denied requests|承認却下時の販売伝票拒否理由設定
+設定複製控制|Configure copy control|コピー管理設定
+定義彈性銷售文件編號的參數目錄|Flexible sales numbering parameter catalog|販売伝票の柔軟な採番パラメータ一覧
+定義彈性銷售文件編號的公式|Flexible sales numbering formulas|販売伝票の柔軟な採番計算式
+定義請款類型|Define billing types|請求タイプ定義
+定義計費文件的號碼範圍|Define billing document number ranges|請求伝票番号範囲定義
+維護請款文件的複製控制|Maintain billing copy control|請求伝票コピー管理更新
+將自訂常式指派給請款類型|Assign custom routines to billing types|請求タイプに独自ルーチンを割当
+自動過帳至供應商帳戶 (SAP-EDI)|Automatic vendor posting (SAP EDI)|仕入先勘定自動転記（SAP EDI）
+定義彈性請款文件編號的公式|Flexible billing numbering formulas|請求伝票の柔軟な採番計算式
+定義複製需求|Define copying requirements|コピー要件定義
+定義彈性請款文件編號的自訂常式|Flexible billing numbering routines|請求伝票の柔軟な採番ルーチン
+定義彈性銷售文件編號的自訂常式|Flexible sales numbering routines|販売伝票の柔軟な採番ルーチン
+定義工廠的送貨資料|Define plant shipping data|プラント出荷データ定義
+按工廠組態交貨類型和可用度檢查程序|Set delivery types and availability checks by plant|プラント別出荷タイプ・在庫確認設定
+商店退貨/工廠的回收工廠|Return plants for stores and plants|店舗・プラント返品先設定
+定義出貨條件|Define shipping conditions|出荷条件定義
+按銷售文件類型定義出貨條件|Shipping conditions by sales type|販売伝票タイプ別出荷条件定義
+指派出貨點|Assign shipping points|出荷ポイント割当
+指派廠商交貨的收貨點|Assign receiving points for vendors|仕入先納入の入荷ポイント割当
+定義路徑與階段|Define routes and stages|輸送経路と区間の定義
+維護路徑決定|Maintain route determination|輸送経路決定更新
+依建議路徑定義所允許的實際路徑|Permitted actual routes by proposed route|提案経路別許可実経路定義
+維護交貨的輸出條件表格|Delivery output condition tables|出荷出力条件テーブル更新
+定義彈性交貨文件編號的公式|Flexible delivery numbering formulas|出荷伝票の柔軟な採番計算式
+定義交貨類型|Define delivery types|出荷タイプ定義
+定義交貨項目種類|Define delivery item categories|出荷明細カテゴリ定義
+定義交貨中的項目類別決定|Delivery item category determination|出荷明細カテゴリ決定定義
+定義出貨凍結原因|Define shipping block reasons|出荷ブロック理由定義
+將凍結原因指派給交貨類型|Assign blocks to delivery types|出荷タイプにブロック理由を割当
+指定交貨的複製控制|Specify delivery copy control|出荷コピー管理指定
+指派撿貨位置|Assign picking locations|ピッキング場所割当
+組態清單設定檔|Configure list profiles|一覧プロファイル設定
+維護建立交貨的參數|Maintain delivery creation settings|出荷作成パラメータ更新
+依據交貨項目類別設定 POD 相關性|POD relevance by delivery item category|出荷明細カテゴリ別 POD 関連設定
+定義計量單位系統|Define unit systems|数量単位体系定義
+定義商品代碼的編號綱要|Define commodity numbering schemes|品目コード番号体系定義
+定義商品代碼的編號綱要內容|Define commodity numbering content|品目コード番号体系内容定義
+啟用商品代碼的編號綱要內容|Activate commodity numbering content|品目コード番号体系内容の有効化
+將商品代碼的編號綱要指派給國家/地區|Assign numbering schemes to countries and regions|国・地域に品目コード番号体系を割当
+維護企業系統群組|Maintain business system groups|ビジネスシステムグループ更新
+指派邏輯系統及佇列類型|Assign logical systems and queue types|論理システムとキュータイプ割当
+訂單 PDF 輸出|Order PDF output|受注 PDF 出力
+公司間出貨與進項交貨|Intercompany shipments and inbound deliveries|会社間出荷・入荷
+公司間請款與發票驗證|Intercompany billing and invoice verification|会社間請求・請求書照合
+批次決定主檔|Batch determination master data|ロット決定マスタ
+新公司建置前置作業與期初資料核對|New company preparation and opening data review|新会社準備と期首データ照合
+總帳、往來科目及預付款設定|G/L, current accounts and advances|G/L・取引勘定・前払金設定
+稅務、扣繳與資產會計|Tax, withholding and asset accounting|税・源泉徴収・固定資産管理
+成本控制、利潤中心、訂單與自動科目指派|Controlling, profit centers, orders and default assignments|管理会計・利益センタ・指図・自動勘定設定
+傳輸請求與傳輸管理|Transport requests and management|移送依頼・移送管理
+用戶端間複製傳輸請求|Copy requests across clients|クライアント間の移送依頼コピー
+傳輸佇列與匯入檢核|Transport queue and import checks|移送キューとインポート確認
+透過 IMG 確認參數設定|Check settings in IMG|IMG で設定確認
+CMOD 專案及指派|CMOD projects and assignments|CMOD プロジェクトと割当
+成本控制的客戶出口|Controlling customer exits|管理会計カスタマ Exit
+間接費用計算出口 1|Overhead costing exit 1|間接費計算 Exit 1
+間接費用計算出口 2|Overhead costing exit 2|間接費計算 Exit 2
+間接費用計算出口 3|Overhead costing exit 3|間接費計算 Exit 3
+獲利能力分析的客戶出口|Profitability analysis customer exits|収益性分析カスタマ Exit
+CO-PA 特性衍生出口|CO-PA derivation exits|CO-PA 特性誘導 Exit
+利潤中心會計選擇條件|PCA selection criteria|利益センタ会計選択条件
+利潤中心報表出口|Profit center report exits|利益センタレポート Exit
+BAdI 定義與實作|BAdI definitions and implementations|BAdI 定義と実装
+物料成本評價實作|Material cost valuation implementation|品目原価評価実装
+交貨成本來源群組|Delivery cost origin groups|納入費用起源グループ
+成本計算之物料選擇|Material selection for costing|原価計算の品目選択
+預設成本元件結構實作|Default cost component implementation|標準原価構成実装
+來源群組與成本要素方法|Origin group and cost element method|起源グループと原価要素メソッド
+活動控制方法|Activity control method|活動制御メソッド
+預設元件結構方法|Default component structure method|標準構成構造メソッド
+產品成本訊息控制實作|Product cost message implementation|製品原価メッセージ制御実装
+產品成本訊息控制|Product cost message control|製品原価メッセージ制御
+耗用差異接收方選擇|Select consumption variance receivers|消費差異受信側選択
+接收方參數方法|Receiver parameter method|受信側パラメータメソッド
+附加費用啟用方法|Surcharge activation method|割増費用有効化メソッド
+差異相關參數方法|Variance parameter method|差異関連パラメータメソッド
+物料文件明細檢查實作|Material document item check implementation|入出庫伝票明細チェック実装
+明細檢查方法|Item check method|明細チェックメソッド
+標準程式增強|Standard program enhancements|標準プログラム拡張
+物料報表增強|Material report enhancements|品目レポート拡張
+驗證與替代出口程式|Validation and substitution exit programs|チェック・代入 Exit プログラム
+訂單, 出貨, 請款|Orders, shipping and billing|受注・出荷・請求
+出貨單|Shipping document|出荷伝票
+零件出貨|Parts shipment|部品出荷
+客戶主檔|Customer master|得意先マスタ
+物料主檔|Material master|品目マスタ
+營業稅系統|Sales tax system|売上税システム
+銷售訂單|Sales order|受注
+定價程序|Pricing procedure|価格決定表
+交貨單|Delivery document|納品伝票
+產品階層結構|Product hierarchy structure|製品階層構造
+Fiori搜尋相關Notes|SAP Notes on Fiori search|Fiori 検索関連 SAP Notes
+我的首頁應用|My Home app|マイホームアプリ
+增強搜尋|Enhanced search|拡張検索
+請購單|Purchase requisition|購買依頼
+請款文件拋轉會計文件|Billing transfer to accounting|請求伝票の会計転記
+公司間拋Idoc|Intercompany IDoc transfer|会社間 IDoc 転送
+進項交貨|Inbound delivery|入荷伝票
+退貨 STO 匯率|Returns STO exchange rates|返品 STO 換算レート
+應用程式支援顯示資料不足問題|Insufficient data in application support|アプリケーションサポート表示データ不足
+供應商標誌資料|Vendor indicator data|仕入先フラグデータ

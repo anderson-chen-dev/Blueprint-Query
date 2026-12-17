@@ -1,0 +1,77 @@
+ABAP 原始碼|ABAP source code|ABAP ソースコード
+上一個符合行|Previous match|前の一致行
+下一個符合行|Next match|次の一致行
+依資料狀態篩選|Filter by data status|データ状態で絞り込み
+每頁顯示筆數|Rows per page|ページ当たり件数
+跳至程式段落|Jump to code section|コードのセクションへ移動
+清除精準條件|Clear exact match|完全一致条件を解除
+搜尋套件內的物件、說明或類別|Search objects, descriptions or types in this package|パッケージ内のオブジェクト・説明・種類を検索
+搜尋物件、說明或類別|Search objects, descriptions or types|オブジェクト・説明・種類を検索
+搜尋程式碼|Search code|コードを検索
+套件物件目錄|Package objects|パッケージのオブジェクト
+套件結構|Package tree|パッケージ構成
+關閉程式碼|Close code viewer|コードを閉じる
+類別程式庫|Class library|クラスライブラリ
+增強|Enhancements|拡張
+字典物件|Dictionary objects|ディクショナリオブジェクト
+資料庫表格|Database tables|データベーステーブル
+資料表或結構（待分類）|Tables or structures (pending)|テーブル・構造（未分類）
+表格類型|Table types|テーブルタイプ
+網域|Domains|ドメイン
+搜尋輔助說明|Search helps|検索ヘルプ
+鎖定物件|Lock objects|ロックオブジェクト
+資料定義（Data Definitions）|Data definitions|データ定義
+中繼資料延伸|Metadata extensions|メタデータ拡張
+存取控制|Access controls|アクセス制御
+類型群組|Type groups|タイプグループ
+應用程式日誌物件|Application log objects|アプリケーションログオブジェクト
+權限預設值|Authorization defaults|権限初期値
+權限物件|Authorization objects|権限オブジェクト
+權限物件類別|Authorization object classes|権限オブジェクトクラス
+條件表資訊結構|Condition table info structures|条件テーブル情報構造
+複合增強實作|Composite enhancement implementations|複合拡張実装
+結構|Structures|構造
+其他物件|Other objects|その他のオブジェクト
+查看 {0} 程式碼|View code for {0}|{0} のコードを表示
+依{0}排序|Sort by {0}|{0}でソート
+瀏覽{0}本機資料|Browse local {0}|ローカルの{0}を表示
+依 SAP 模組篩選|Filter by SAP module|SAP モジュールで絞り込み
+依擷取狀態篩選|Filter by capture status|取得状況で絞り込み
+排序方式|Sort by|並べ替え
+完整擷取進度|Capture progress|取得進捗
+SAP 版本與擷取範圍|SAP release and scope|SAP バージョンと取得範囲
+本機目錄未找到可讀取的實作類別、程式或 Include。可核對客製與增強的擷取狀態。|No readable class, program or include in the local directory. Check the custom code capture status.|ローカル一覧に閲覧可能なクラス、プログラム、インクルードがありません。開発・拡張の取得状況をご確認ください。
+公司、工廠、營運考量、倉儲與組織關聯|Companies, plants, operating concerns, warehouses and assignments|会社、プラント、経営分析対象、倉庫、組織割当
+FI、CO、MM、SD、PP、AA 的日常設定|Settings for FI, CO, MM, SD, PP and AA|FI・CO・MM・SD・PP・AA の各種設定
+交易碼、程式、Include、CMOD、BAdI 與增強|Transactions, programs, includes, CMOD, BAdIs and enhancements|トランザクション、プログラム、インクルード、CMOD、BAdI、拡張
+直接對應|Direct match|直接対応
+部分核對|Partial match|部分対応
+操作說明|Instructions|操作説明
+FI 設定手冊|FI configuration guide|FI 設定ガイド
+CO 設定手冊|CO configuration guide|CO 設定ガイド
+CO 新公司差異|CO differences for new companies|CO 新会社差異
+MM 設定手冊|MM configuration guide|MM 設定ガイド
+PP 設定手冊|PP configuration guide|PP 設定ガイド
+SD 設定手冊|SD configuration guide|SD 設定ガイド
+FI / CO 新公司教學|FI / CO setup for a new company|FI / CO 新会社設定
+CO 增強|CO enhancements|CO 拡張
+SD 增強清單|SD enhancement list|SD 拡張一覧
+檢查/執行啟用|Check / activate|確認・有効化
+銷售文件至銷售文件|Sales document to sales document|販売伝票から販売伝票
+請款文件至銷售文件|Billing document to sales document|請求伝票から販売伝票
+自訂欄位|Custom fields|カスタム項目
+其他欄位也有「|Other fields containing “|別項目の同じ値「
+依上次耗時|Based on last run|前回所要時間
+估算|estimate|の見積り
+依上次版本，清單中有|Previously excluded|前回バージョンでは
+張表不適用。實際範圍會在連線後重新核對。|tables. The scope will be checked again after reconnecting.|テーブルが対象外でした。接続後に再確認します。
+上層|Parent|上位
+語言|Language|言語
+公司代碼與名稱|Company code and name|会社コードと名称
+未指定|Unspecified|未指定
+未判定|Undetermined|未判定
+裝置|Device|デバイス
+查詢|Search|検索
+重新整理|Reload|再読み込み
+請啟用 JavaScript 以使用本機入口。|Enable JavaScript to use the portal.|JavaScript を有効にしてください。
+繁體中文優先|Traditional Chinese first|繁体字中国語を優先

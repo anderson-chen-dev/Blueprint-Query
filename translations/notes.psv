@@ -1,0 +1,108 @@
+公司代碼是財務記帳單位。可由科目表、年度變式及本位幣比對各公司的記帳設定。|A company code is a financial accounting unit. Compare charts of accounts, fiscal year variants and local currencies.|会社コードは財務会計の記帳単位です。勘定コード表、会計年度バリアント、国内通貨から各社の設定を比較できます。
+公司與控制範圍的實際分配請查 TKA02，幣別可與公司本位幣交叉核對。|See TKA02 for company assignments. Compare the controlling area currency with the company code currency.|会社と管理領域の割当は TKA02 で確認し、通貨は会社コード通貨と照合できます。
+CO-PA 的營運考量。點選 ERKRS 可查看 TKA01 指派的控制範圍，再由 TKA02 核對公司代碼。|Select ERKRS to find the controlling area in TKA01. Use TKA02 to check its company codes.|CO-PA の経営分析対象です。ERKRS から TKA01 の管理領域を確認し、TKA02 で会社コードを照合できます。
+工廠透過 BWKEY 連結 T001K 取得公司代碼。EKORG 是標準採購組織，完整分配請查 T024W。|BWKEY links plants to company codes via T001K. EKORG is the standard purchasing organization. See T024W for all assignments.|BWKEY から T001K を経由して会社コードを取得します。EKORG は標準購買組織です。全割当は T024W をご覧ください。
+依 BUKRS 確認公司歸屬，配合 TVTA 查銷售範圍。|Check company ownership in BUKRS and sales areas in TVTA.|BUKRS で所属会社を、TVTA で販売エリアを確認できます。
+庫存地點代碼要連同工廠辨識。相同代碼可出現在不同工廠。|Identify storage locations together with their plant. Different plants can reuse a location code.|保管場所はプラントと合わせて識別します。別のプラントで同じコードを使用できます。
+可搭配 T024W 查看採購組織服務的工廠。公司代碼空白時需另核對跨公司分配。|Use T024W to find the plants served. If the company code is blank, check cross-company assignments.|T024W で担当プラントを確認します。会社コードが空欄の場合は会社間の割当を別途ご確認ください。
+銷售組織、配銷通路和產品組共同定義銷售範圍。|Sales organization, distribution channel and division together define a sales area.|販売組織・流通チャネル・製品部門の組合せで販売エリアを定義します。
+依公司代碼與業務範圍檢視指派，參照 TKA01。|Review assignments by company code and business area against TKA01.|会社コードと事業領域ごとの割当を TKA01 と照合します。
+透過 BWKEY 連結工廠與公司。評價範圍與工廠代碼不一定相同。|BWKEY links plants and companies. Valuation area and plant codes can differ.|BWKEY がプラントと会社を結びます。評価エリアとプラントのコードは異なる場合があります。
+成本中心用來歸集部門或工作單位的成本。依基準日查看有效的主檔，並核對公司代碼與所屬利潤中心。|Cost centers collect costs by department or work unit. Check records valid on the key date, company codes and assigned profit centers.|原価センタは部門や作業単位の原価を集計します。基準日に有効なマスタと会社コード、割当利益センタを確認できます。
+利潤中心用來分析各責任單位的收入、成本與損益。只列基準日有效的主檔，控制範圍分配不能直接證明公司實際使用。|Profit centers track revenue, costs and profit by unit. Only records valid on the key date appear. Check actual use separately.|利益センタは責任単位の収益・原価・損益を分析します。基準日に有効なマスタのみを表示します。管理領域の割当だけでは実際の利用は判断できません。
+作業類型表示成本中心提供的服務，作業單位用來計量服務數量，類別決定輸入與分攤方式。優先顯示繁體中文，簡中及內建繁中另加註記。|An activity type describes a service, its unit measures volume and its category determines entry and allocation. Traditional Chinese takes priority. Simplified and built-in text are marked.|活動タイプは原価センタの提供サービス、単位は数量、カテゴリは入力・配賦方法を表します。繁体字を優先し、簡体字と組込繁体字には注記します。
+只讀本次登入的 Client。角色碼由 SAP 定義。|Only the current client is read. SAP defines the role codes.|ログオン中のクライアントのみを参照します。ロールコードは SAP 定義です。
+以 T001 的 RCOMP 核對合併公司代碼。|Check the consolidation company code against RCOMP in T001.|T001 の RCOMP で連結会社コードを照合します。
+查閱科目表目錄，搭配 T001 查公司實際指派。|Use T001 to check company assignments against the chart of accounts list.|勘定コード表の一覧を T001 の実際の会社割当と照合します。
+依 T001 的 PERIV 查會計年度結構及特殊期間數。|Use PERIV in T001 to check fiscal periods and special periods.|T001 の PERIV で会計年度の構成と特別期間数を確認します。
+比對公司、控制範圍及銷售組織幣別。|Compare currencies for companies, controlling areas and sales organizations.|会社、管理領域、販売組織の通貨を比較します。
+供核對傳統信用控制設定，實際使用狀態需另外確認。|Review classic credit control settings and confirm actual use separately.|従来の与信管理設定を確認します。実際の利用状況は別途ご確認ください。
+查核會計憑證分類、號碼範圍及沖銷設定。|Check accounting document categories, number ranges and reversal settings.|会計伝票の区分、番号範囲、取消設定を確認します。
+查看過帳碼的借貸方向與適用科目。|Check debit or credit and valid account types for each posting key.|転記キーごとに貸借区分と対象勘定タイプを確認します。
+同一付款條件可依日上限分成多筆。|A payment term may have several entries with different day limits.|同一の支払条件でも日数上限ごとに複数のレコードがあります。
+稅碼需搭配計算程序辨識，此處不計算稅額。|Identify tax codes together with their calculation procedures. Tax amounts are not calculated here.|税コードは計算表と組み合わせて確認します。税額計算は行いません。
+可核對功能別費用分類定義。|Check how expenses are classified by function.|機能別の費用分類を確認します。
+供對照 TKA02 的業務範圍欄位。|Compare business areas with TKA02.|TKA02 の事業領域と照合します。
+依 CEPC 的 SEGMENT 核對區段設定。|Check segments using SEGMENT in CEPC.|CEPC の SEGMENT でセグメント設定を照合します。
+列出採購組織與工廠的分配組合。|Lists purchasing organization and plant assignments.|購買組織とプラントの割当を表示します。
+只保留群組代碼及名稱，不讀取電話或電子郵件欄位。|Only group codes and names are read. Phone and email fields are excluded.|グループコードと名称のみを取得し、電話番号やメールアドレスは参照しません。
+檢視物料類型的預設價格控制與號碼範圍。|Review price control defaults and number ranges by material type.|品目タイプ別の価格管理初期値と番号範囲を確認します。
+同一文件類型需連同文件類別識別。|Identify each document type together with its document category.|伝票タイプは伝票カテゴリと合わせて識別します。
+查核庫存異動的基本控制指示。|Check the basic controls for inventory movements.|在庫移動の基本制御区分を確認します。
+搭配 T001K 之評價分組碼與公司科目表查詢科目決定。|Use the valuation grouping code in T001K and the company chart of accounts to check account determination.|T001K の評価グループコードと会社の勘定コード表で勘定設定を確認します。
+對照銷售範圍中的通路代碼。|Check distribution channel codes in sales areas.|販売エリアの流通チャネルコードを照合します。
+查核銷售範圍所引用的產品組。|Check the divisions referenced by sales areas.|販売エリアが参照する製品部門を確認します。
+銷售辦公室的銷售範圍分配請查 TVKBZ。|See TVKBZ for sales office assignments to sales areas.|営業所の販売エリア割当は TVKBZ で確認します。
+配合 TVBVK 查群組所屬的銷售辦公室。|Use TVBVK to find the sales office for a group.|TVBVK でグループの所属営業所を確認します。
+對照銷售範圍與銷售辦公室。|Compare sales area and office assignments.|販売エリアと営業所を照合します。
+查閱辦公室與銷售群組之組合。|Review sales offices and their groups.|営業所と営業グループの組合せを確認します。
+依銷售組織和配銷通路核對可供貨工廠。|Check supplying plants by sales organization and distribution channel.|販売組織・流通チャネルごとに供給可能プラントを確認します。
+依 TVSWZ 核對工廠和出貨點的關係。|Use TVSWZ to check plant and shipping point assignments.|TVSWZ でプラントと出荷ポイントの関係を確認します。
+查看每個工廠的出貨點。|View shipping points for each plant.|プラントごとの出荷ポイントを確認します。
+對照後續交貨與請款文件的預設類型。|Check default types for subsequent deliveries and billing documents.|後続の出荷・請求伝票タイプの初期値を照合します。
+檢視交貨類型及內部編號設定。|Review delivery types and internal numbering.|出荷タイプと内部採番設定を確認します。
+可用 BLART 連回會計憑證類型。|BLART links to the accounting document type.|BLART から会計伝票タイプを参照できます。
+依工廠查看物料需求規劃參數。|View MRP parameters by plant.|プラント別 MRP パラメータを確認します。
+查看物料需求規劃程序與固定類型。|Review MRP procedures and firming types.|MRP 手順と確定タイプを確認します。
+僅查控制員代碼與組織分配，未讀取姓名或電話。|Only controller codes and assignments are read. Names and phone numbers are excluded.|管理者コードと組織割当のみを取得し、氏名や電話番号は参照しません。
+查閱排程員代碼與設定檔指派。|Review scheduler codes and profile assignments.|計画担当者コードとプロファイル割当を確認します。
+含跨模組訂單類型，請搭配訂單類別辨識。|Order types span modules. Use the order category to identify them.|複数モジュールの指図タイプを含みます。指図カテゴリと合わせてご確認ください。
+查閱資產會計使用的折舊表與公司年度變式。|Review the depreciation chart and fiscal year variant for asset accounting.|固定資産管理で使用する減価償却表と会計年度バリアントを確認します。
+依折舊表查核折舊範圍定義。|Check depreciation areas by chart of depreciation.|減価償却表別に償却範囲定義を確認します。
+查閱各公司折舊範圍的幣別及年度變式。|Review depreciation area currencies and fiscal year variants by company.|会社別の償却範囲の通貨と会計年度バリアントを確認します。
+以工廠與儲存地點的組合查詢 ERP 倉庫。|Find the ERP warehouse by plant and storage location.|プラントと保管場所の組合せで ERP 倉庫を検索します。
+依 T320 查看所屬工廠及儲存地點。|See T320 for the assigned plant and storage location.|T320 で所属プラントと保管場所を確認します。
+只讀取 T000 所指定的目前邏輯系統。以工廠及儲存地點兩個鍵核對 EWM 倉庫。|Only the current logical system in T000 is read. Check EWM warehouses by plant and storage location.|T000 の現在の論理システムのみを読み込み、プラントと保管場所の両方で EWM 倉庫を照合します。
+EWM 倉庫依 /SCWM/TMAPSTLOC 的分配查詢。|Look up EWM warehouses via /SCWM/TMAPSTLOC.|/SCWM/TMAPSTLOC の割当から EWM 倉庫を検索します。
+生效日 GDATU 以來源欄位格式保存。比率與匯率類型見 TCURV。|GDATU retains its original date format. See TCURV for ratios and rate types.|発効日 GDATU は元の形式で保存します。比率とレートタイプは TCURV を参照してください。
+BUKRS 在本表是欄位狀態變式，搭配 T001 的 FSTVA 比對。欄位屬性以原始控制字串顯示。|Here BUKRS is a field status variant. Compare FSTVA in T001. Attributes use the original control string.|ここでは BUKRS は項目ステータスバリアントです。T001 の FSTVA と比較し、項目属性は元の制御文字列で表示します。
+OB52 使用過帳期間變式。BUKRS 對應 T001 的 OPVAR，核對時應合併科目類型與區間。|OB52 uses a posting period variant. Match BUKRS to OPVAR in T001 together with account type and range.|OB52 は転記期間バリアントを使用します。BUKRS と T001 の OPVAR を勘定タイプ・範囲と合わせて確認します。
+只查未指定個人帳號的一般規則。|Only general rules without a personal account are included.|個人アカウントを指定しない一般規則のみを対象とします。
+僅列公司代碼、銀行識別及所屬國家與營業處。|Only company code, bank ID, country and business place are shown.|会社コード、銀行 ID、国、事業所のみを表示します。
+列示銀行及帳戶識別、幣別和總帳科目，不擷取銀行帳號。|Shows bank and account IDs, currencies and G/L accounts. Bank account numbers are excluded.|銀行 ID、口座 ID、通貨、G/L 勘定を表示します。銀行口座番号は取得しません。
+OKB9 依公司代碼、成本要素查詢。明細指派另見 TKA3C 及 TKA3P。|Look up OKB9 by company code and cost element. See TKA3C and TKA3P for details.|会社コードと原価要素で OKB9 を検索します。詳細割当は TKA3C と TKA3P を参照してください。
+按用途及應用區分採購、定價、輸出、收入科目及批次。查存取順序請對照 T682。|Use purpose and application to distinguish purchasing, pricing, output, revenue and batch conditions. See T682 for access sequences.|用途とアプリケーションで購買・価格・出力・収益勘定・ロットを区別します。検索順序は T682 を参照してください。
+依用途、應用及程序查閱步驟。採購計算綱要亦使用本表。|Review steps by use, application and procedure. Purchasing schemas also use this table.|用途、アプリケーション、手順別にステップを確認します。購買計算スキーマもこの表を使用します。
+僅顯示系統代碼與佇列選項，不讀取連線主機、登入資料或佇列訊息。|Only system codes and queue options are shown. Hosts, logon data and queue messages are excluded.|システムコードとキューオプションのみを表示し、ホストやログオン情報、キューメッセージは取得しません。
+MTART 欄位在本表識別 MRP 群組。|MTART identifies the MRP group in this table.|この表の MTART は MRP グループを識別します。
+RFC 目的地為邏輯代碼，不讀取連線主機與登入設定。|RFC destinations are logical codes. Host and logon settings are excluded.|RFC 宛先は論理コードです。接続ホストやログオン設定は取得しません。
+列出物件名或套件名以 Y、Z 開頭，且未標記刪除的 R3TR 物件。點套件代碼展開結構，點名稱看該類型的物件。字典類別與說明由相關主檔及文字表補充。|Lists non-deleted R3TR objects with Y or Z object or package names. Select a package for its tree or a name for objects of that type. Master and text tables provide descriptions.|物件名またはパッケージ名が Y・Z で始まる未削除の R3TR オブジェクトです。パッケージで構成を、名称で同種のオブジェクトを表示します。分類と説明はマスタ・テキスト表から取得します。
+名稱以 Y 或 Z 開頭。SUBC 為程式類型，可比對交易碼及 Include。|Names start with Y or Z. SUBC indicates program type. Check transactions and includes.|名称は Y・Z で始まります。SUBC はプログラムタイプです。トランザクションやインクルードと照合できます。
+以查詢語言顯示 Y、Z 程式的標題，沒有此語言的標題時仍可查 TRDIR。|Shows Y and Z program titles in the logon language. If missing, check TRDIR.|Y・Z プログラムの表題をログオン言語で表示します。翻訳がなくても TRDIR を参照できます。
+依 Y、Z 交易碼列出直接啟動的程式和畫面。參數交易仍須至 SE93 核對。|Shows the program and screen started by each Y or Z transaction. Check parameter transactions in SE93.|Y・Z トランザクションの起動プログラムと画面を表示します。パラメータトランザクションは SE93 で確認してください。
+僅列查詢語言的交易文字。|Only transaction texts in the logon language are shown.|ログオン言語のトランザクションテキストのみを表示します。
+點套件代碼可展開子套件與直屬物件，依類別查詢名稱、說明與程式碼。套件說明取自 TDEVCT。|Select a package to explore subpackages and direct objects by type, name, description and code. Descriptions come from TDEVCT.|パッケージを選択すると、下位パッケージと直下のオブジェクトを展開し、種類別に名称、説明、コードを確認できます。説明は TDEVCT を参照します。
+Y、Z 函式模組的群組與啟用旗標。|Groups and active flags for Y and Z function modules.|Y・Z 汎用モジュールのグループと有効フラグを表示します。
+Y、Z 函式模組所在的主程式與 Include 編號。|Main programs and include numbers for Y and Z function modules.|Y・Z 汎用モジュールのメインプログラムとインクルード番号です。
+列出引用 Y、Z（含 ZX）Include 的主程式。不含原始碼內容。|Main programs referencing Y or Z includes, including ZX. Source code is excluded.|Y・Z（ZX を含む）インクルードを参照するメインプログラムを表示します。ソースは含みません。
+查 Y、Z 有效附加結構與所附加的表或結構。|Find active Y and Z appends and their target tables or structures.|有効な Y・Z 追加構造と追加先テーブル・構造を確認します。
+先看專案狀態，再由 MODACT 找到已指派的 SAP 增強。|Check project status, then find the assigned SAP enhancements in MODACT.|プロジェクト状態を確認し、MODACT で割り当てられた SAP 拡張を検索します。
+專案名稱連到 MODATTR，增強成員連到 MODSAP。|Project names link to MODATTR and enhancement members to MODSAP.|プロジェクト名は MODATTR、拡張メンバーは MODSAP にリンクします。
+含標準 SAP 增強的出口、畫面及選單元件。定義存在不表示已啟用。|Includes SAP exits, screens and menu components. Check activation separately.|標準 SAP 拡張の Exit、画面、メニューを含みます。定義があっても有効とは限りません。
+有效版本的 Y、Z 增強實作，另查 ENHOBJ、ENHINCINX 與 BAdI。|Active Y and Z enhancements. Also see ENHOBJ, ENHINCINX and BAdIs.|有効な Y・Z 拡張実装です。ENHOBJ、ENHINCINX、BAdI もご確認ください。
+依增強名稱查看所關聯物件與主物件。|Find linked objects and main objects by enhancement name.|拡張名から関連オブジェクトと主オブジェクトを確認します。
+依增強實作找出程式、增強點及 Include。只查索引。|Find programs, spots and includes by implementation. Only the index is read.|拡張実装からプログラム、スポット、インクルードを検索します。索引のみを参照します。
+Y、Z 簡單增強點的有效版本。|Active Y and Z simple enhancement spots.|有効な Y・Z 単純拡張スポットです。
+Y、Z 增強點指派的物件與主物件。|Objects and main objects assigned to Y and Z spots.|Y・Z 拡張スポットに割り当てられたオブジェクトと主オブジェクトです。
+Y、Z 複合增強實作的有效版本。|Active Y and Z composite enhancement implementations.|有効な Y・Z 複合拡張実装です。
+查複合增強實作下的子實作。|Find child implementations of a composite enhancement.|複合拡張実装の下位実装を検索します。
+查複合增強實作的上下層。|View parent and child composite implementations.|複合拡張実装の上位・下位関係を確認します。
+Y、Z 複合增強點的有效版本。|Active Y and Z composite enhancement spots.|有効な Y・Z 複合拡張スポットです。
+追查所包含的簡單增強點。|Trace included simple enhancement spots.|含まれる単純拡張スポットを追跡します。
+追查巢狀複合增強點。|Trace nested composite enhancement spots.|入れ子の複合拡張スポットを追跡します。
+依 Y、Z 增強實作查 BAdI 定義、增強點與啟用旗標。篩選條件及執行結果需另行確認。|Find BAdI definitions, spots and active flags for Y and Z implementations. Check filters and runtime behavior separately.|Y・Z 拡張実装の BAdI 定義、スポット、有効フラグを確認します。フィルタ条件と実行結果は別途ご確認ください。
+執行期目錄內 Y、Z 增強實作對應的類別。|Runtime classes for Y and Z enhancement implementations.|実行時ディレクトリの Y・Z 拡張実装対応クラスです。
+包含標準定義，便於由客製實作查找介面與預設類別。|Includes standard definitions to find interfaces and default classes for custom implementations.|標準定義を含み、独自実装からインタフェースや標準クラスを検索できます。
+查 BAdI 與增強點的對照及移轉前出口。|Check BAdI mappings to enhancement spots and pre-migration exits.|BAdI と拡張スポットの対応および移行前の Exit を確認します。
+查篩選器名稱與類型，不取篩選運算式內容。|Filter names and types only. Expressions are excluded.|フィルタの名称とタイプのみを取得し、条件式は含みません。
+Y、Z 實作狀態及遷移後的增強實作。|Y and Z implementation status and migrated enhancements.|Y・Z 実装の状態と移行後の拡張実装です。
+依 Y、Z 實作名稱比對傳統 BAdI 定義及篩選值。|Compare classic BAdI definitions and filter values by Y and Z implementation name.|Y・Z 実装名で従来の BAdI 定義とフィルタ値を比較します。
+傳統 BAdI 實作對應的介面與類別。|Interfaces and classes of classic BAdI implementations.|従来の BAdI 実装のインタフェースとクラスです。
+包含標準定義，查傳統 BAdI 篩選器與多重使用旗標。|Includes standard definitions for checking classic BAdI filters and multiple use.|標準定義を含み、従来の BAdI フィルタと複数使用フラグを確認できます。
+追查 BAdI 定義及其技術介面。|Trace BAdI definitions and their technical interfaces.|BAdI 定義と技術インタフェースを追跡します。
+依群組及編號核對需求、公式與資料傳輸例程，包含標準及客製編號。|Check requirements, formulas and transfer routines by group and number, including standard and custom numbers.|グループと番号で要件、計算式、データ転送ルーチンを確認します。標準・独自番号を含みます。
+查 FIBF 產品代碼與啟用狀態，不讀取 RFC 目的地。|Check FIBF product codes and activation. RFC destinations are excluded.|FIBF 製品コードと有効化状態を確認します。RFC 宛先は取得しません。
+以事件及產品查詢客戶登錄的函式。|Find registered customer functions by event and product.|イベントと製品から登録済みの顧客汎用モジュールを検索します。
+查 Y、Z 表單屬性及開發套件，不讀取版面內容。|Review Y and Z form attributes and packages. Layouts are excluded.|Y・Z 帳票属性と開発パッケージを確認します。レイアウト内容は取得しません。
+ECC 的分類帳定義。依 GLFLEX、XLEADING 核對實際用途，主檔也可能包含特殊目的分類帳。|ECC ledger definitions may include special-purpose ledgers. Check GLFLEX and XLEADING for actual use.|ECC の元帳定義には特殊目的元帳も含まれます。GLFLEX と XLEADING で用途を確認してください。
+ECC 新總帳的公司與分類帳設定。搭配 T881、T001 查看，不以空表推定未啟用總帳。|ECC New G/L settings by company and ledger. Check T881 and T001. An empty table alone cannot establish activation status.|ECC 新総勘定元帳の会社・元帳設定です。T881 と T001 も確認し、空のテーブルだけで有効化状態を判断しないでください。

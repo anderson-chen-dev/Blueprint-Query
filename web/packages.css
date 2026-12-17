@@ -1,0 +1,68 @@
+/* 套件目錄沿用全站配色，名稱欄保留縮排，說明欄逐列對齊。 */
+.packageShortcuts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.packageShortcuts>a,.packageShortcuts b{flex-wrap:wrap;align-content:space-between}
+.pkgBrowser,.pkgLoading,.pkgShow{margin-bottom:20px}
+.pkgTop,.pkgToolbar,.pkgName,.pkgStats,.pkgLinks,.pkgAlerts,.pkgLinks button,.pkgItem>span,.pkgBrowser summary{display:flex;align-items:center}
+.pkgTop,.pkgToolbar,.pkgStats,.pkgLinks,.pkgName,.pkgKind{flex-wrap:wrap}
+.pkgTop,.pkgToolbar{justify-content:space-between;gap:14px;padding:15px 21px}
+.pkgTop{background:var(--tint);border-bottom:1px solid var(--line)}
+.pkgName{gap:10px;font-weight:600;overflow-wrap:anywhere;font-size:16px}
+.pkgName strong{font-size:18px;letter-spacing:.3px}
+.pkgName svg,.pkgName strong,.pkgLinks,.pkgStats b,.pkgMore{color:var(--accent)}
+.pkgStats{gap:4px 21px;font-size:13px;margin-top:6px}
+.pkgStats b{font-size:14px;margin-left:3px}
+.pkgLinks{gap:18px;font-size:13px;font-weight:600}
+.pkgLinks button{gap:4px}
+.pkgLinks :is(button,a):hover,.pkgMore:hover{text-decoration:underline;text-underline-offset:3px}
+.pkgAlerts{padding:10px 21px 0;font-size:13px;gap:8px;align-items:flex-start;color:var(--muted)}
+.pkgAlerts svg{margin-top:2px}
+.pkgToolbar{gap:9px;padding-block:12px}
+.pkgToolbar .light{font-size:13px;padding-inline:12px;height:34px}
+.pkgToolbar .search{width:min(350px,45%)}
+.pkgMatches{font-size:13px;color:var(--muted);margin-right:auto}
+.pkgScroll{max-height:min(66vh,700px);overflow:auto;scroll-padding-block-start:39px;scrollbar-color:var(--muted) var(--wash);scrollbar-width:thin}
+.pkgColumns,.pkgItem{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,39fr) 184px;align-items:center;gap:16px}
+.pkgColumns{position:sticky;z-index:1;top:0;background:var(--wash);font-weight:600;color:var(--muted);border-block:1px solid var(--line);padding:8px 20px;font-size:13px}
+.pkgBrowser summary{gap:9px;padding:9px 20px;cursor:pointer;list-style:none;user-select:none;font-weight:600}
+.pkgBrowser summary::-webkit-details-marker{display:none}
+.pkgBrowser summary:focus-visible,.pkgScroll:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.pkgBrowser summary svg:first-child{color:var(--muted);transition:transform .12s}
+.pkgBrowser summary svg+svg{color:#ac7420;fill:#f4be4e38}
+[data-theme=dark] .pkgBrowser summary svg+svg{color:#ffcd79}
+.pkgBrowser details[open]>summary svg:first-child{transform:rotate(90deg)}
+.pkgBrowser details[open]>summary{color:var(--accent);background:var(--wash)}
+.pkgBrowser summary b{font-size:12px;min-width:25px;text-align:center;color:var(--muted);background:var(--wash);border-radius:5px;padding:1px 6px;border:1px solid var(--line)}
+.pkgBrowser details details>summary{padding-left:46px;font-size:13px}
+.pkgBrowser details details[open]>summary{background:var(--paper)}
+#pkgRows>details+details{border-top:1px solid var(--line)}
+.pkgItem{padding:8px 20px;font-size:14px;border-top:1px solid var(--line);min-height:39px}
+.pkgItem>span{min-width:0;gap:8px;overflow-wrap:anywhere}
+.pkgItem>span:first-child{padding-left:49px}
+.pkgBrowser details details .pkgItem>span:first-child{padding-left:75px}
+.pkgItem>span:first-child svg{color:var(--muted)}
+.pkgObject{font-family:Consolas,'Microsoft JhengHei',monospace}
+.pkgKind{justify-content:space-between}
+.pkgKind code{font-size:12px}
+.pkgKind button{white-space:nowrap;font-size:12px;padding:4px 8px}
+.pkgBrowser summary:hover,.pkgBrowser details[open]>summary:hover,.pkgItem:hover{background:var(--tint)}
+.pkgMore{padding:11px 25px 11px 69px;font-size:13px}
+#sameValues{scroll-margin-top:84px}
+@media(max-width:1500px){.packageShortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){.pkgColumns,.pkgItem{grid-template-columns:minmax(0,48fr) minmax(0,34fr) 160px;gap:8px}}
+@media(max-width:760px){
+  .packageShortcuts{grid-template-columns:1fr}
+  .pkgColumns{display:none}
+  .pkgToolbar,.pkgTop,.pkgAlerts{padding-inline:13px}
+  .pkgToolbar .search{width:100%}
+  .pkgToolbar{border-bottom:1px solid var(--line)}
+  .pkgBrowser summary{padding:11px 10px;gap:6px}
+  .pkgBrowser details details>summary{padding-left:26px}
+  .pkgScroll{max-height:65vh}
+  .pkgItem{grid-template-columns:1fr;gap:5px;padding:10px 11px 10px 42px}
+  .pkgItem>span:first-child,.pkgBrowser details details .pkgItem>span:first-child{padding-left:0}
+  .pkgKind,.pkgText{padding-left:22px;font-size:13px}
+  .pkgStats{gap:4px 12px}
+  .pkgMore{padding-left:42px}
+  .pkgMatches:not(:empty){width:100%}
+  .pkgKind{justify-content:flex-start;gap:13px}
+}

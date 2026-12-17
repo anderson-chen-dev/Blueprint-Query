@@ -1,0 +1,1377 @@
+公司名稱|Company name|会社名
+國家或地區|Country or region|国・地域
+正式使用|Productive|本稼働
+啟用擴增扣繳稅|Extended withholding tax active|拡張源泉徴収税有効
+允許負數過帳|Negative postings allowed|マイナス転記可
+採購科目處理|Purchase account processing|購買勘定処理
+進項稅碼|Input tax code|仮払税コード
+銷項稅碼|Output tax code|仮受税コード
+貨幣折算稅|Tax currency translation|税額通貨換算
+名稱|Name|名称
+標準階層|Standard hierarchy|標準階層
+公司代碼分配|Company code assignment|会社コード割当
+虛擬利潤中心|Dummy profit center|ダミー利益センタ
+利潤中心標準階層|Profit center standard hierarchy|利益センタ標準階層
+利潤中心分類帳|Profit center ledger|利益センタ元帳
+不同的公司代碼幣別|Different company code currencies|会社コード別通貨
+利潤中心本國貨幣|Profit center local currency|利益センタ国内通貨
+利潤中心會計的貨幣類型|PCA currency type|利益センタ会計通貨タイプ
+貨幣及估價設定檔|Currency and valuation profile|通貨・評価プロファイル
+貨幣評價檔啟用|Valuation profile active|通貨評価プロファイル有効
+營運考量名稱|Operating concern name|経営分析対象名
+營運考量幣別|Operating concern currency|経営分析対象通貨
+代用期間年度變式|Alternative fiscal variant|代替会計年度バリアント
+工廠名稱|Plant name|プラント名
+標準採購組織|Standard purchasing organization|標準購買組織
+地區|Region|地域
+工廠日曆|Factory calendar|稼働日カレンダ
+公司間請款部門|Intercompany billing division|会社間請求部門
+營業處|Business place|事業所
+實際成本計算|Actual costing|実際原価計算
+實際作業已更新|Actual activity update|実績活動更新
+控制成本中心信用|Cost center credit control|原価センタ貸方管理
+加值稅號碼決定|VAT ID determination|VAT 登録番号決定
+地點名稱|Location name|保管場所名
+儲位權限檢查|Storage location authorization|保管場所権限チェック
+採購組織綱要群組|Purchasing schema group|購買組織スキーマグループ
+市價綱要|Market price schema|市場価格スキーマ
+評價分組碼|Valuation grouping code|評価グループコード
+物料分類帳啟用|Material ledger active|品目元帳有効
+ML啟動（強制）|ML required|品目元帳必須
+物料價格決定：控制|Price determination control|品目価格決定制御
+實際成本元件分割作業|Actual cost component split|実際原価構成分割
+重估設定檔|Revaluation profile|再評価プロファイル
+價格核發|Price release|価格リリース
+類別|Category|カテゴリ
+有效起日|Valid from|有効開始日
+有效迄日|Valid to|有効終了日
+作業類型名稱|Activity name|活動タイプ名
+作業類型說明|Activity description|活動タイプ説明
+作業單位|Activity unit|活動単位
+作業單位說明|Activity unit description|活動単位説明
+類別說明|Category description|カテゴリ説明
+用戶端角色|Client role|クライアントロール
+標準幣別|Standard currency|標準通貨
+科目長度|Account length|勘定桁数
+集團科目表|Group chart of accounts|グループ勘定コード表
+曆年|Calendar year|暦年
+年度相依|Year-dependent|年度依存
+一般期間數|Regular periods|通常期間数
+特殊期間數|Special periods|特別期間数
+ISO代碼|ISO code|ISO コード
+憑證類型|Document type|伝票タイプ
+號碼範圍|Number range|番号範囲
+沖銷憑證類型|Reversal document type|反対仕訳伝票タイプ
+借貸指示|Debit / credit|借方・貸方
+科目類型|Account type|勘定タイプ
+沖銷過帳碼|Reversal posting key|反対仕訳転記キー
+特殊總帳|Special G/L|特殊仕訳
+日上限|Day limit|日数上限
+天數一|Days 1|日数 1
+天數二|Days 2|日数 2
+淨到期天數|Net due days|正味支払日数
+計算程序|Calculation procedure|計算表
+稅別|Tax category|税区分
+檢查指示|Check indicator|チェックフラグ
+群組名稱|Group name|グループ名
+價格控制|Price control|価格管理
+內部號碼範圍|Internal number range|内部番号範囲
+外部號碼範圍|External number range|外部番号範囲
+欄位參考|Field reference|項目参照
+項目種類群組|Item category group|明細カテゴリグループ
+文件類別|Document category|伝票カテゴリ
+文件類型|Document type|伝票タイプ
+移動類型|Movement type|移動タイプ
+沖銷指示|Reversal indicator|取消区分
+交易碼|Transaction code|トランザクションコード
+科目修改碼|Account modifier|勘定修正コード
+借方科目|Debit account|借方勘定
+貸方科目|Credit account|貸方勘定
+出貨國家|Shipping country|出荷国
+交貨相關請款類型|Delivery-related billing type|出荷関連請求タイプ
+訂單相關請款類型|Order-related billing type|受注関連請求タイプ
+內部號碼區間|Internal number interval|内部番号範囲
+外部號碼區間|External number interval|外部番号範囲
+信用群組訂單|Order credit group|受注与信グループ
+文件定價程序|Document pricing procedure|伝票価格決定表
+交貨排程|Delivery scheduling|出荷日程計画
+運輸排程|Transportation scheduling|輸送日程計画
+輸出決定程序|Output procedure|出力決定表
+內文決定程序|Text determination procedure|テキスト決定表
+交貨信用群組|Delivery credit group|出荷与信グループ
+領料的信用群組|Goods issue credit group|出庫与信グループ
+取消請款類型|Cancellation billing type|請求取消タイプ
+科目決定〈總帳科目〉|G/L account determination|G/L 勘定設定
+表頭夥伴|Header partner|ヘッダ取引先
+規劃期間|Planning horizon|計画期間
+重新排程總時程|Rescheduling horizon|再日程計画期間
+物料表選擇ID|BOM selection ID|部品表選択 ID
+排程資訊記錄/協議|Scheduling info record / agreement|日程情報レコード・契約
+訊息指示|Message indicator|メッセージ区分
+庫存可移轉|Transferable stock|転送可能在庫
+QM檢驗批量|QM inspection lot size|QM 検査ロットサイズ
+凍結的可用庫存|Available blocked stock|保留在庫の利用可能分
+科目指派專案|Account assignment item|勘定設定明細
+沒有採購單核發策略|No PO release strategy|購買発注承認方針なし
+檢查規則|Checking rule|確認規則
+生產訂單/處理訂單|Production / process order|製造・プロセス指図
+採購單/出貨通知/時程明細/交貨排程|PO / shipping notice / schedule / delivery|発注・出荷通知・納入日程・出荷予定
+QM檢驗批|QM inspection lot|QM 検査ロット
+確定的請購單|Firmed requisition|確定購買依頼
+確定的計劃訂單|Firmed planned order|確定計画手配
+MRP類型|MRP type|MRP タイプ
+規劃程序|Planning procedure|計画手順
+固定類型|Firming type|確定タイプ
+MRP控制員|MRP controller|MRP 管理者
+排程員|Scheduler|計画担当者
+訂單類別|Order category|指図カテゴリ
+預算設定檔|Budget profile|予算プロファイル
+折舊憑證類型|Depreciation document type|償却伝票タイプ
+移轉日期|Transfer date|移行日
+進項稅代碼-無進項稅資產|Exempt asset input tax code|非課税資産の仮払税コード
+銷項稅代碼-資產免稅（未使用）|Exempt asset output tax code (unused)|非課税資産の仮受税コード（未使用）
+實際範圍|Real area|実償却範囲
+在總帳內過帳|Post to G/L|総勘定元帳転記
+低值資產上限|Low-value asset limit|少額資産上限
+折舊過帳週期|Depreciation posting cycle|償却転記周期
+倉庫號碼|Warehouse number|倉庫番号
+倉庫名稱|Warehouse name|倉庫名
+EWM倉庫|EWM warehouse|EWM 倉庫
+郵遞區號長度|Postal code length|郵便番号桁数
+核查郵遞區號的規則|Postal code check rule|郵便番号チェック規則
+需要郵遞區號|Postal code required|郵便番号必須
+有效城市檔|City file active|市区町村ファイル有効
+ISO代碼〈3個字元〉|ISO code (3 characters)|ISO コード（3 桁）
+語言代碼|Language code|言語コード
+歐盟會員|EU member|EU 加盟国
+迴轉|Inversion|反転
+參考貨幣|Reference currency|参照通貨
+買入匯率為|Buying rate for|買相場対象
+賣出匯率為|Selling rate for|売相場対象
+固定匯率|Fixed exchange rate|固定換算レート
+依照EMU轉換|EMU conversion|EMU 換算
+來源貨幣|Source currency|換算元通貨
+目標貨幣|Target currency|換算先通貨
+生效日期|Valid from|発効日
+比率（來源）|Source ratio|換算元比率
+比率（目標）|Target ratio|換算先比率
+替代匯率類型|Alternative rate type|代替レートタイプ
+替代匯率類型生效日期|Alternative rate effective date|代替レート発効日
+工作清單|Worklist|作業一覧
+維護間隔|Maintenance interval|更新間隔
+允差%|Tolerance %|許容率 %
+報價類型|Quotation type|相場表示タイプ
+地點|Location|場所
+欄位選擇|Field selection|項目選択
+分類帳|Ledger|元帳
+分類帳類型|Ledger type|元帳タイプ
+延伸分類帳類型|Extension ledger type|拡張元帳タイプ
+主要分類帳|Leading ledger|リーディング元帳
+基本分類帳|Underlying ledger|基礎元帳
+評價檢視|Valuation view|評価ビュー
+分類帳會計原則|Ledger accounting principle|元帳会計原則
+不允許手動過帳|No manual postings|マニュアル転記不可
+幣別1的幣別類型|Currency 1 type|通貨 1 のタイプ
+幣別2的幣別類型|Currency 2 type|通貨 2 のタイプ
+自由定義幣別1的幣別類型|Free currency 1 type|自由定義通貨 1 のタイプ
+自由定義幣別2的貨幣類型|Free currency 2 type|自由定義通貨 2 のタイプ
+自由定義幣別3的貨幣類型|Free currency 3 type|自由定義通貨 3 のタイプ
+物料帳相關(本國貨幣)|Material ledger (local)|品目元帳（国内通貨）
+物料分類帳(集團貨幣)|Material ledger (group)|品目元帳（グループ通貨）
+會計原則|Accounting principle|会計原則
+來源幣別類型|Source currency type|換算元通貨タイプ
+幣別換算基準日類型|Translation date type|換算基準日タイプ
+沒有即時轉換|No real-time conversion|リアルタイム換算なし
+評價檢視子類型|Valuation view subtype|評価ビューサブタイプ
+法定評價的對應貨幣類型|Legal valuation currency type|法定評価対応通貨タイプ
+外部貨幣類型|External currency type|外部通貨タイプ
+記錄類型|Record type|レコードタイプ
+至科目|To account|終了勘定
+自科目|From account|開始勘定
+自會計年度（間隔1）|From year 1|開始年度 1
+自期間（期間1）|From period 1|開始期間 1
+至會計年度（期間1）|To year 1|終了年度 1
+結束期間（間隔1）|To period 1|終了期間 1
+自會計年度（期間2）|From year 2|開始年度 2
+自期間（期間2）|From period 2|開始期間 2
+至會計年度（期間2）|To year 2|終了年度 2
+結束期間（間隔2）|To period 2|終了期間 2
+開始會計年度〈間隔3〉|From year 3|開始年度 3
+開始期間（間隔3）|From period 3|開始期間 3
+結束會計年度〈間隔3〉|To year 3|終了年度 3
+結束期間〈期間3〉|To period 3|終了期間 3
+貨幣類型/評估檢視|Currency type / valuation view|通貨タイプ・評価ビュー
+呼叫點|Callup point|呼出ポイント
+驗證名稱|Validation name|チェック名
+啟動層次|Activation level|有効化レベル
+替代名稱|Substitution name|代入名
+特別總帳交易類型|Special G/L transaction type|特殊仕訳取引タイプ
+欄位名稱|Field name|項目名
+欄位可變更|Field changeable|項目変更可
+行項目沒有結清|Line item open|未消込明細
+過帳期間未關閉|Period open|未締め期間
+客戶借項或供應商借項|Customer or supplier debit|得意先・仕入先借方
+沒有與發票相關的貸項通知單|No invoice-related credit memo|請求書関連クレジットメモなし
+定金中沒有貸款通知單|No down payment credit memo|前払金クレジットメモなし
+允差表的用戶群組|Tolerance user group|許容範囲ユーザーグループ
+收入|Revenue|収益
+費用|Expense|費用
+百分比|Percentage|比率
+現金折扣調整度|Cash discount adjustment|現金割引調整
+每份文件的金額|Amount per document|伝票当たり金額
+每個客戶/供應商項目的金額|Amount per customer / vendor item|得意先・仕入先明細当たり金額
+每個行項目的現金折扣|Cash discount per item|明細別現金割引
+允差群組|Tolerance group|許容範囲グループ
+借項過帳|Debit posting|借方転記
+貸項過帳|Credit posting|貸方転記
+檢查生效日|Check effective date|有効日チェック
+處理|Processing|処理
+總帳科目|G/L account|G/L 勘定
+預扣稅類型編號|Withholding tax type ID|源泉徴収税タイプ番号
+累計期間|Accumulation period|累積期間
+預扣稅基金額類型|Withholding base type|源泉徴収税基準額タイプ
+過帳預扣稅額|Post withheld tax|源泉徴収税額転記
+過帳時間|Posting time|転記時点
+捨入規則|Rounding rule|丸め規則
+自行扣繳|Self-withholding|自己源泉徴収
+扣繳稅碼|Withholding tax code|源泉徴収税コード
+法定扣繳稅碼|Statutory withholding code|法定源泉徴収税コード
+應付稅的百分比|Taxable percentage|課税率
+預扣稅稅率|Withholding tax rate|源泉徴収税率
+扣繳稅公式|Withholding formula|源泉徴収税計算式
+扣繳稅率分子|Rate numerator|税率分子
+預扣稅率分母|Rate denominator|税率分母
+扣繳稅國家|Withholding country|源泉徴収国
+扣繳稅計算的"結束"基準金額|Withholding base upper bound|源泉徴収税基準額上限
+降低的預扣稅率|Reduced withholding rate|軽減源泉徴収税率
+減少基準金額|Base reduction|基準額控除
+縮減要減少的基準金額|Reduced base deduction|控除基準額の減額
+最低扣繳稅金額|Minimum tax amount|最低源泉徴収税額
+最高扣繳稅金額|Maximum tax amount|最高源泉徴収税額
+最低扣繳稅基準金額|Minimum withholding base|最低源泉徴収税基準額
+扣繳稅基準免除額|Exempt base amount|非課税基準額
+根據預扣稅|Based on withholding tax|源泉徴収税基準
+指示：預扣稅代理人|Withholding agent indicator|源泉徴収義務者区分
+自行扣繳代理|Self-withholding agent|自己源泉徴収義務者
+強制預扣稅款起始日|Mandatory withholding from|源泉徴収義務開始日
+強制預扣稅款截止日|Mandatory withholding to|源泉徴収義務終了日
+應用程式範圍|Application area|アプリケーション領域
+訊息|Message|メッセージ
+使用者|User|ユーザー
+線上|Online|オンライン
+批次輸入|Batch input|バッチインプット
+科目群組|Account group|勘定グループ
+起始總帳科目|G/L account from|開始 G/L 勘定
+至總帳科目|G/L account to|終了 G/L 勘定
+欄位狀態|Field status|項目ステータス
+集團帳號|Group account|グループ勘定
+自動分配項目碼|Automatic assignment key|自動割当キー
+接受功能區|Accept functional area|機能領域受入
+列表等級|List level|一覧レベル
+行配置|Line layout|行レイアウト
+欄|Column|列
+表格|Table|テーブル
+沖銷|Reversal|取消
+顯示長度|Display length|表示長
+小數位|Decimal places|小数点以下桁数
+資料類型|Data type|データ型
+資產負債表調整一|Balance sheet adjustment 1|貸借対照表調整 1
+實際匯兌虧損|Realized exchange loss|実現為替差損
+實際匯兌收益|Realized exchange gain|実現為替差益
+換算虧損一|Translation loss 1|換算差損 1
+換算收益一|Translation gain 1|換算差益 1
+評估虧損一|Valuation loss 1|評価損 1
+評估收益1|Valuation gain 1|評価益 1
+資產負債表調整二|Balance sheet adjustment 2|貸借対照表調整 2
+匯率差異碼|Exchange difference key|為替差額キー
+匯兌損失科目|Exchange loss account|為替差損勘定
+匯兌收益科目|Exchange gain account|為替差益勘定
+滾動評估費用|Rolling valuation expense|継続評価費用
+滾動評估收入|Rolling valuation income|継続評価収益
+結算規則|Settlement rule|決済規則
+代用過帳日|Alternative posting date|代替転記日
+評價方法|Valuation method|評価方法
+會計年度開始日|Fiscal year start|会計年度開始日
+最小剩餘期限|Minimum remaining term|最小残存期間
+時間單位|Time unit|時間単位
+包含|Include|含む
+最小值原則|Lowest value principle|低価法
+嚴格的最低價值原則|Strict lowest value rule|厳格低価法
+一律評價|Always valuate|常に評価
+僅作重估|Revaluation only|再評価のみ
+借方餘額的匯率類型|Debit balance rate type|借方残高レートタイプ
+貸方餘額的匯率類型|Credit balance rate type|貸方残高レートタイプ
+外幣評價的差異邏輯|FX valuation difference logic|外貨評価差額ロジック
+目標分類帳|Target ledger|対象元帳
+目標分類帳群組|Target ledger group|対象元帳グループ
+一次性帳戶|One-time account|ワンタイム勘定
+一般資料|General data|一般データ
+公司代碼資料|Company code data|会社コードデータ
+銷售資料|Sales data|販売データ
+採購資料|Purchasing data|購買データ
+原因代碼|Reason code|理由コード
+沖銷差異|Write off difference|差額償却
+信函類型|Correspondence type|通信タイプ
+糾紛項目|Disputed item|係争明細
+啟動支票|Activate check|チェック有効化
+不複製內文|Do not copy text|テキストコピーなし
+付款凍結|Payment block|支払保留
+付款建議的可變更性|Changeable in proposal|支払提案で変更可
+人工付款凍結|Manual payment block|マニュアル支払保留
+不可更改|Cannot change|変更不可
+付款公司代碼|Paying company code|支払会社コード
+須付款的特別總帳交易|Special G/L items to pay|支払対象特殊仕訳
+例外列表的特別總帳交易|Special G/L items in exceptions|例外一覧の特殊仕訳
+匯率差過帳|Exchange difference posting|為替差額転記
+付款允差天數|Grace days|支払猶予日数
+其他付款方式|Other payment methods|その他支払方法
+最低收款金額|Minimum incoming payment|最低入金額
+最低付款金額|Minimum outgoing payment|最低支払額
+付款通知的表格|Payment advice form|支払通知書書式
+無匯率差額|No exchange differences|為替差額なし
+EDI附表格式|EDI supplement format|EDI 付表形式
+EDI附表的表單|EDI supplement form|EDI 付表書式
+付款方法|Payment method|支払方法
+名稱（以該國語言）|Local name|現地語名称
+銀行明細|Bank details|銀行情報
+街道．郵政信箱或郵遞區號|Street, PO box or postal code|住所・私書箱・郵便番号
+收款的付款方式|Incoming payment method|入金方法
+建立支票|Create checks|小切手作成
+列印程式的名稱|Print program|印刷プログラム名
+表格填滿時的付款通知|Advice when form full|用紙満杯時の支払通知
+每個表格上的行項目|Line items per form|用紙当たり明細数
+最低金額|Minimum amount|最低金額
+最高金額|Maximum amount|最高金額
+標記項目單次付款|Separate payment for marked items|指定明細個別支払
+是否允許付款給國外客戶/供應商？|Pay foreign customers or vendors|海外得意先・仕入先への支払可
+接受外幣|Foreign currencies allowed|外貨使用可
+評比順序|Ranking order|優先順位
+往來銀行|House bank|取引銀行
+用於匯票的往來銀行|Bill of exchange bank|手形取引銀行
+匯票帳戶|Bill of exchange account|手形勘定
+銀行帳戶ID|Bank account ID|銀行口座 ID
+銀行子帳戶|Bank subaccount|銀行補助勘定
+結清帳戶|Clearing account|消込勘定
+收費指示碼|Charge indicator|手数料区分
+特殊總帳指示碼|Special G/L indicator|特殊仕訳コード
+統制科目|Reconciliation account|統制勘定
+稅收結算的科目確認|Tax clearing account confirmation|税決済勘定確認
+規劃層次|Planning level|計画レベル
+註記項目|Noted item|備忘明細
+目標特別總帳指示碼|Target special G/L indicator|対象特殊仕訳コード
+與信用額度有關|Credit limit relevant|与信限度関連
+代用總帳科目|Alternative G/L account|代替 G/L 勘定
+銀行所在國家|Bank country|銀行所在国
+分組|Grouping|グルーピング
+明細類型|Item type|明細タイプ
+選擇|Selection|選択
+除外|Exclusion|除外
+銀行帳戶結清的彙總科目|Bank clearing summary account|銀行口座消込集約勘定
+集中公司代碼|Central company code|集中会社コード
+未使用|Unused|未使用
++/-符號控制|Sign control|符号制御
+來源符號|Source sign|元符号
+規劃群組|Planning group|計画グループ
+日期控制|Date control|日付制御
+內部標準分組|Standard internal group|標準内部グループ
+外部標準分組|Standard external group|標準外部グループ
+隱藏分組|Hide group|グループ非表示
+按行項目顯示|Display by line item|明細別表示
+按未清項目帳戶顯示|Display by open item account|未消込勘定別表示
+評價2|Valuation 2|評価 2
+根據帳戶餘額決定匯率類型|Rate type by account balance|勘定残高別レートタイプ
+由發票參考的匯率類型|Invoice reference rate type|請求書参照レートタイプ
+套期交易|Hedging transaction|ヘッジ取引
+事件|Event|イベント
+選擇畫面上用來搜尋或選擇的位置|Selection screen position|選択画面の検索・選択位置
+表格名稱|Table name|テーブル名
+會計年度|Fiscal year|会計年度
+訂單管理|Order management|指図管理
+專案|Project|プロジェクト
+獲利能力分析|Profitability analysis|収益性分析
+成本計算|Costing|原価計算
+含承約管理|Commitment management|債務管理を含む
+利潤中心會計|Profit center accounting|利益センタ会計
+科目指派：作業類型|Activity type assignment|活動タイプ勘定設定
+利潤中心評估|Profit center valuation|利益センタ評価
+成本中心種類|Cost center type|原価センタ区分
+實際主要成本|Actual primary costs|実績一次原価
+實際次要成本|Actual secondary costs|実績二次原価
+實際收入|Actual revenue|実績収益
+承約更新|Commitment update|債務更新
+計劃主要成本|Planned primary costs|計画一次原価
+計劃次要成本|Planned secondary costs|計画二次原価
+計劃收入|Planned revenue|計画収益
+版本|Version|バージョン
+記錄實際資料|Record actuals|実績記録
+記錄規劃資料|Record plan|計画記録
+參考版本|Reference version|参照バージョン
+評估檢視|Valuation view|評価ビュー
+結轉在製品|Carry forward WIP|仕掛品繰越
+結轉差異|Carry forward variances|差異繰越
+版本鎖住|Version locked|バージョンロック
+明細項目|Line items|明細
+允許複製|Copy allowed|コピー可
+允許參考|Reference allowed|参照可
+計劃種類|Planning category|計画カテゴリ
+BPC外匯來源種類|BPC exchange source category|BPC 為替ソースカテゴリ
+BPC期初種類|BPC opening category|BPC 期首カテゴリ
+BPC期初餘額年度|BPC opening balance year|BPC 期首残高年度
+BPC期初期間|BPC opening period|BPC 期首期間
+BPC費率種類|BPC rate category|BPC レートカテゴリ
+BPC匯率年度|BPC exchange rate year|BPC 為替レート年度
+BPC費率期間|BPC rate period|BPC レート期間
+布林類別|Boolean class|論理クラス
+訊息類別|Message class|メッセージクラス
+初始化出處|Initialization source|初期化元
+多重分類|Multiple classification|複数分類
+替代exit|Substitution exit|代入 Exit
+跳出表格儲存區|Exit form pool|Exit フォームプール
+序號|Sequence|連番
+貿易夥伴號碼|Trading partner number|取引先会社番号
+損益科目：借項|P&L debit account|損益勘定（借方）
+損益科目：貸項|P&L credit account|損益勘定（貸方）
+借方|Debit|借方
+貸項|Credit|貸方
+評價分組代碼|Valuation grouping code|評価グループコード
+無接收者記錄|No receiver record|受信側レコードなし
+內部收入|Internal revenue|内部収益
+庫存變動|Inventory change|在庫増減
+從其它利潤中心交貨|Delivery from other profit center|他利益センタからの出荷
+生產差異|Production variance|製造差異
+成本要素|Cost element|原価要素
+訂單|Order|指図
+科目指派明細|Account assignment details|勘定設定明細
+業務範圍優先權|Business area priority|事業領域優先順位
+獲利能力分析區段|Profitability segment|収益性セグメント
+結構類型|Structure type|構造タイプ
+結構名稱|Structure name|構造名
+指派|Assignment|割当
+欄位|Field|項目
+開始數值|From value|開始値
+至數值|To value|終了値
+分割方法|Splitting method|分割方法
+加權指示碼|Weighting indicator|加重区分
+固定/變動指示碼|Fixed / variable indicator|固定・変動区分
+週期|Cycle|サイクル
+開始日期|Start date|開始日
+結束日期|End date|終了日
+頻率|Frequency|頻度
+區段號碼|Segment number|セグメント番号
+段的項目|Segment item|セグメント明細
+傳送者規則|Sender rule|送信側規則
+接收者規則|Receiver rule|受信側規則
+維護語言|Maintenance language|更新言語
+最高號碼|Highest number|最大番号
+初始狀態|Initial status|初期ステータス
+狀態號碼|Status number|ステータス番号
+最高狀態號碼|Highest status number|最大ステータス番号
+最低狀態號碼|Lowest status number|最小ステータス番号
+權限碼|Authorization key|権限キー
+選擇設定檔|Selection profile|選択プロファイル
+設定檔|Profile|プロファイル
+應用程式|Application|アプリケーション
+值類型|Value type|値タイプ
+總值|Overall values|総額
+年度值|Annual values|年度額
+期間值|Period values|期間額
+可支配資金控制﹕整體|Overall availability control|利用可能額管理（全体）
+未來|Future|将来
+過去|Past|過去
+開始|Start|開始
+作業群組|Activity group|活動グループ
+作業|Activity|活動
+使用率，單位%|Usage %|使用率 %
+絕對差額|Absolute difference|絶対差額
+結算結構概述|Settlement structure overview|決済構造概要
+來源驗證|Source check|元データチェック
+100%-驗證|100% check|100% チェック
+最大分配規則數目|Maximum distribution rules|最大配分規則数
+金額結算|Settlement by amount|金額決済
+按數量結算|Settlement by quantity|数量決済
+%-結算|Settlement by percentage|比率決済
+分配結構|Allocation structure|配賦構造
+來源結構|Source structure|元構造
+來源類型|Source type|起源タイプ
+成本元件結構〈主要成本元件分割〉|Primary cost component structure|一次原価構成分割構造
+與批量無關|Lot-size independent|ロットサイズ非依存
+廢品成本元件分割|Scrap cost component split|仕損原価構成分割
+貸方成本元件分割|Credit cost component split|貸方原価構成分割
+成本元件結構啟用中|Active cost component structure|原価構成分割構造有効
+排序|Sort|ソート
+成本元件結構類型|Cost component structure type|原価構成分割構造タイプ
+主要成本元件分割|Primary cost component split|一次原価構成分割
+全部成本|Full cost|全部原価
+固定成本|Fixed cost|固定費
+成本元件群組|Cost component group|原価構成要素グループ
+初始成本分割|Initial cost split|初期原価分割
+銷售和管理成本|Selling and administrative costs|販売費・一般管理費
+製造成本|Manufacturing cost|製造原価
+庫存評價|Inventory valuation|在庫評価
+種類|Category|区分
+成本分割設定檔|Cost splitting profile|原価分割プロファイル
+以科目為基礎的分割|Account-based splitting|勘定別分割
+原始文件類型|Original document type|元伝票タイプ
+對映的文件類型|Mapped document type|対応伝票タイプ
+來源科目|Source account|元勘定
+分割的沖銷科目|Splitting offset account|分割相手勘定
+科目分割策略|Account splitting strategy|勘定分割方針
+目標科目|Target account|対象勘定
+預設科目|Default account|標準勘定
+錯誤管理|Error management|エラー管理
+特殊化|Specialization|特化
+訊息類型|Message type|メッセージタイプ
+預設訊息|Default message|標準メッセージ
+成本計算類型|Costing type|原価計算タイプ
+評價變式|Valuation variant|評価バリアント
+已保留|Reserved|予約済み
+預留|Reservation|引当
+物料評價|Material valuation|品目評価
+內部作業/流程的估價|Internal activity / process valuation|内部活動・プロセス評価
+移轉控制|Transfer control|転送制御
+成本計算移轉策略|Costing transfer strategy|原価計算転送方針
+帳齡（期間）|Age in periods|経過期間
+按照成本計算變式移傳|Transfer by costing variant|原価計算バリアント別転送
+連結|Link|リンク
+計算跨公司代碼成本|Cross-company costing|会社コード間原価計算
+移轉價格變式|Transfer price variant|移転価格バリアント
+數量結構類型|Quantity structure type|数量構成タイプ
+結果分析指示碼|Results analysis indicator|結果分析区分
+在建工程|Asset under construction|建設仮勘定
+實際成本的WIP|WIP at actual cost|実際原価仕掛品
+計劃成本的WIP|WIP at planned cost|計画原価仕掛品
+計劃結果分析的截止期間|Planned results cutoff period|計画結果分析締切期間
+實際結果分析/在製品的截止期間|Actual results / WIP cutoff period|実績結果分析・仕掛品締切期間
+位數捨入數字|Rounding digits|丸め桁数
+成本元件分割|Cost component split|原価構成分割
+分攤建立/用途|Allocation creation / use|配賦の作成・使用
+計算收入的成本要素|Calculated revenue cost element|計算収益の原価要素
+計算成本的成本要素|Calculated cost element|計算原価の原価要素
+行ID|Line ID|行 ID
+資本化成本要素(Cr)|Capitalization cost element (Cr)|資産化原価要素（Cr）
+資本化成本要素(Us)|Capitalization cost element (Us)|資産化原価要素（Us）
+準備金成本要素(建立)|Reserve creation cost element|引当金繰入原価要素
+準備金成本要素(用途)|Reserve usage cost element|引当金取崩原価要素
+銷售成本的成本要素|COGS cost element|売上原価の原価要素
+結果分析種類|Results analysis category|結果分析区分
+餘額/建立/用途|Balance / creation / use|残高・作成・使用
+記錄號碼|Record number|レコード番号
+損益表總帳|P&L G/L account|損益計算書 G/L 勘定
+總帳餘額|G/L balance|G/L 残高
+物件類型|Object type|オブジェクトタイプ
+累計|Cumulative|累計
+差異細節層|Variance detail level|差異明細レベル
+目標成本|Target cost|目標原価
+分割|Split|分割
+已計算廢品|Calculated scrap|計算済仕損
+差異|Variance|差異
+在製品|Work in process|仕掛品
+剩餘差異順序|Remaining variance sequence|残余差異順序
+廢品差異順序|Scrap variance sequence|仕損差異順序
+輸入價格差異順序|Input price variance sequence|投入価格差異順序
+輸入數量差異順序|Input quantity variance sequence|投入数量差異順序
+資源利用率差異順序|Resource usage variance sequence|資源消費差異順序
+固定成本差異順序|Fixed cost variance sequence|固定費差異順序
+參考值類型|Reference value type|参照値タイプ
+訂單差異變式|Order variance variant|指図差異バリアント
+參考成本變式類型|Reference costing variant type|参照原価計算バリアントタイプ
+參考成本變式|Reference costing variant|参照原価計算バリアント
+物料分類帳類型|Material ledger type|品目元帳タイプ
+FI的貨幣類型|FI currency type|FI 通貨タイプ
+CO貨幣類型|CO currency type|CO 通貨タイプ
+科目指派原因|Account assignment reason|勘定設定理由
+帳戶修改|Account modification|勘定修正
+輸入項為預設輸入項|Default entry|初期入力値
+特別庫存|Special stock|特殊在庫
+預設分配指示碼|Default assignment indicator|標準割当区分
+約束分配指示碼|Mandatory assignment indicator|必須割当区分
+WIP重估啟用中|WIP revaluation active|仕掛品再評価有効
+WIP開始啟用年度|WIP activation year|仕掛品有効化年度
+WIP啟用開始期間|WIP activation period|仕掛品有効化期間
+SAP版本|SAP release|SAP バージョン
+程式版本|Program version|プログラムバージョン
+期間凍結|Period lock|期間ロック
+環境|Environment|環境
+獲利能力分析類型|CO-PA type|収益性分析タイプ
+產業版本|Industry version|業種別バージョン
+原始營運事項|Original operating concern|元経営分析対象
+期間類型指示碼|Period type indicator|期間タイプ区分
+代用會計年度變式|Alternative fiscal year variant|代替会計年度バリアント
+實際第二期間類型|Second actual period type|実績第 2 期間タイプ
+計劃第二期間類型|Second planning period type|計画第 2 期間タイプ
+旗標：使用類型|Usage type indicator|使用タイプ区分
+資料元素|Data element|データエレメント
+檢查表|Check table|チェックテーブル
+核查表欄位|Check table field|チェックテーブル項目
+固定值旗標|Fixed value indicator|固定値区分
+讀取（內文）表|Read (text) table|読込テキストテーブル
+讀取（內文）欄位|Read (text) field|読込テキスト項目
+ABAP字典物件的欄位名稱|ABAP Dictionary field name|ABAP ディクショナリ項目名
+商業交易|Business transaction|ビジネストランザクション
+程式名稱|Program name|プログラム名
+來源|Source|ソース
+設定類別|Setting category|設定カテゴリ
+成本要素群組|Cost element group|原価要素グループ
+來源指派|Source assignment|元割当
+集ID|Set ID|セット ID
+PA移轉結構|PA transfer structure|PA 転送構造
+計劃員設定檔|Planner profile|計画担当者プロファイル
+子群組|Subgroup|サブグループ
+配銷碼貨幣|Currency distribution key|通貨配分キー
+數量的配銷碼|Quantity distribution key|数量配分キー
+存取碼|Access key|アクセスキー
+設定檔中的項目|Profile item|プロファイル明細
+配置|Layout|レイアウト
+初始顯示|Initial display|初期表示
+預設參數|Default parameters|標準パラメータ
+可以覆寫|Can override|上書き可
+格式基礎的|Layout-based|書式基準
+流程種類|Process category|プロセスカテゴリ
+異動類型群組|Movement type group|移動タイプグループ
+遮蔽的成本要素|Cost element mask|原価要素マスク
+遮蔽的物料來源|Material origin mask|品目起源マスク
+遮蔽的成本中心|Cost center mask|原価センタマスク
+遮蔽的作業類型|Activity type mask|活動タイプマスク
+企業流程遮罩|Business process mask|ビジネスプロセスマスク
+貸/借指示碼|Credit / debit indicator|貸借区分
+變動/固定指示碼|Variable / fixed indicator|変動・固定区分
+分攤原因|Allocation reason|配賦理由
+預留以供SAP開發|Reserved for SAP development|SAP 開発用予約
+計算指示碼|Calculation indicator|計算区分
+開始生效期間|Valid from period|有効開始期間
+規定資本化的行ID|Mandatory capitalization line ID|資産化必須行 ID
+選擇資本化的行ID|Optional capitalization line ID|資産化選択行 ID
+禁止資本化的行ID|Prohibited capitalization line ID|資産化禁止行 ID
+資本化選項%|Optional capitalization %|任意資産化率 %
+禁止資本化%|Prohibited capitalization %|資産化禁止率 %
+應用程式類別|Application category|アプリケーション区分
+策略ID|Strategy ID|方針 ID
+交易代碼|Transaction code|トランザクションコード
+指示|Indicator|区分
+環境策略|Environment strategy|環境方針
+順序號碼|Sequence number|順序番号
+方法|Method|方法
+步驟識別符|Step ID|ステップ ID
+顯示錯誤-是/否|Show errors|エラー表示
+如果找到記錄，則結束搜尋|Stop on match|該当時に検索終了
+步驟係由使用者定義|User-defined step|ユーザー定義ステップ
+內部計量單位|Internal unit of measure|内部数量単位
+象限|Quadrant|象限
+捨入小數位數|Rounding decimals|丸め小数桁数
+分子|Numerator|分子
+票面值|Nominal value|額面値
+指數|Exponent|指数
+添加常量|Additive constant|加算定数
+業務夥伴角色種類|BP role category|BP ロールカテゴリ
+標準指派業務夥伴角色->業務夥伴角色種類|Standard BP role to category assignment|標準 BP ロールとカテゴリの割当
+業務夥伴檢視|BP view|BP ビュー
+隱藏業務夥伴職能|Hide BP function|BP 機能非表示
+區分類型|Differentiation type|区別タイプ
+員工|Employee|従業員
+群組|Group|グループ
+應用程式物件|Application object|アプリケーションオブジェクト
+授權類型|Authorization type|権限タイプ
+畫面欄位1|Screen field 1|画面項目 1
+授權類型的畫面欄位2|Authorization screen field 2|権限タイプ画面項目 2
+啟用中|Active|有効
+欄位狀態列|Field status line|項目ステータス行
+相同號碼|Same number|同一番号
+彈性分組|Flexible grouping|柔軟グルーピング
+欄位選擇群組|Field selection group|項目選択グループ
+更改代碼|Change code|変更コード
+維護狀態|Maintenance status|更新ステータス
+建議欄位內容|Proposed field value|項目値提案
+特殊欄位選擇群組|Special field selection group|特殊項目選択グループ
+欄位選擇字串|Field selection string|項目選択文字列
+物料群組|Material group|品目グループ
+部門|Division|部門
+預設重量單位|Default weight unit|標準重量単位
+採購值碼|Purchasing value key|購買管理キー
+資產類別|Asset class|資産クラス
+採購訊息|Purchasing message|購買メッセージ
+BOM表頭訊息|BOM header message|BOM ヘッダメッセージ
+BOM項目訊息|BOM item message|BOM 明細メッセージ
+途程/主配方訊息|Routing / recipe message|作業手順・マスタレシピメッセージ
+獨立需求訊息|Independent requirements message|独立所要量メッセージ
+MRP訊息|MRP message|MRP メッセージ
+生產訂單/網項目訊息|Production / network message|製造指図・ネットワークメッセージ
+生產訂單訊息|Production order message|製造指図メッセージ
+存貨管理通知|Inventory message|在庫管理通知
+請購單文件類型|Requisition type|購買依頼伝票タイプ
+請購項目類別|Requisition item category|購買依頼明細カテゴリ
+採購文件種類|Purchasing document category|購買伝票カテゴリ
+文件類型採購單|Purchase order type|購買発注伝票タイプ
+項目種類|Item category|明細カテゴリ
+沒有科目指派|No account assignment|勘定設定なし
+核發訂單/交貨時程|Release order / delivery schedule|リリース発注・納入日程
+對話指示碼|Dialog indicator|ダイアログ区分
+供應工廠|Supplying plant|供給プラント
+退貨的交貨類型|Returns delivery type|返品出荷タイプ
+分包商交貨類型|Subcontractor delivery type|外注先出荷タイプ
+店家退貨的交貨類型|Store return delivery type|店舗返品出荷タイプ
+一段式程序|One-step procedure|一段階手順
+交貨不足允差|Underdelivery tolerance|不足納入許容範囲
+核發群組|Release group|承認グループ
+核發物件|Release object|承認オブジェクト
+請購單的全部核發|Overall requisition release|購買依頼一括承認
+核發代碼|Release code|承認コード
+工作流程角色|Workflow role|ワークフローロール
+核發策略|Release strategy|承認方針
+外部核發|External release|外部承認
+核發代碼1|Release code 1|承認コード 1
+核發代碼2|Release code 2|承認コード 2
+核發代碼3|Release code 3|承認コード 3
+核發代碼4|Release code 4|承認コード 4
+核發代碼5|Release code 5|承認コード 5
+核發代碼6|Release code 6|承認コード 6
+核發代碼7|Release code 7|承認コード 7
+核發代碼8|Release code 8|承認コード 8
+核發指示碼|Release indicator|承認区分
+已核發|Released|承認済み
+可更改|Changeable|変更可
+總值變易之容許誤差|Total value tolerance|合計金額変更許容範囲
+欄位選擇鍵值|Field selection key|項目選択キー
+科目指派種類|Account assignment category|勘定設定カテゴリ
+耗用過帳|Consumption posting|消費転記
+科目指派更改|Account assignment change|勘定設定変更
+收貨|Goods receipt|入庫
+未評價的收貨|Nonvaluated goods receipt|非評価入庫
+發票接收|Invoice receipt|請求書受領
+需要物料|Material required|品目必須
+附加科目指派|Additional assignment|追加勘定設定
+存貨管理|Inventory management|在庫管理
+列印作業|Print operation|印刷処理
+內文ID|Text ID|テキスト ID
+列印順序|Print sequence|印刷順序
+內文名稱|Text name|テキスト名
+列印標題|Print title|印刷表題
+列印優先順序|Print priority|印刷優先順位
+採購單|Purchase order|購買発注
+詢價|RFQ|見積依頼
+契約|Contract|契約
+排程協議|Scheduling agreement|分納契約
+內文號碼|Text number|テキスト番号
+控制版本|Control version|制御バージョン
+訊息種類|Message category|メッセージカテゴリ
+異動類型|Movement type|移動タイプ
+值更新|Value update|金額更新
+數量更新|Quantity update|数量更新
+異動指示碼|Movement indicator|移動区分
+耗用|Consumption|消費
+值字串|Value string|金額ストリング
+貨物稅科目決定|Excise tax account determination|物品税勘定設定
+連續計數器|Sequential counter|連番カウンタ
+檢查科目指派|Check account assignment|勘定設定チェック
+收貨指示碼|Receipt indicator|入庫区分
+與LIFO/FIFO相關|LIFO / FIFO relevant|LIFO・FIFO 関連
+動態可用量核查|Dynamic availability check|動的利用可能在庫確認
+過帳字串參考|Posting string reference|転記ストリング参照
+數量字串|Quantity string|数量ストリング
+需要儲存位置|Storage location required|保管場所必須
+沒有價值字串|No value string|金額ストリングなし
+庫存類型|Stock type|在庫タイプ
+批次背景|Batch background|ロットバックグラウンド
+替代單位|Alternative unit|代替単位
+BOM使用|BOM usage|BOM 用途
+允許的異動|Allowed movement|許可移動
+自動建立儲存位置|Create storage location automatically|保管場所自動作成
+交貨完成預設值|Delivery complete default|納入完了初期値
+選擇欄位|Selection field|選択項目
+輸出欄位|Output field|出力項目
+順序|Sequence|順序
+科目種類參考|Account category reference|勘定カテゴリ参照
+交易|Transaction|トランザクション
+評估修改|Valuation modifier|評価修正
+借方/貸方|Debit / credit|借方・貸方
+國家代碼|Country code|国コード
+已允許KOMOK|KOMOK allowed|KOMOK 使用可
+已允許BWMOD|BWMOD allowed|BWMOD 使用可
+已允許BKLAS|BKLAS allowed|BKLAS 使用可
+允差代碼|Tolerance key|許容範囲キー
+值|Value|値
+檢查限制|Check limit|限度チェック
+允差限制%|Tolerance limit %|許容限度 %
+採購訂單內文的通知|PO text notification|発注テキスト通知
+隨機凍結|Random block|無作為保留
+核查項目金額|Check item amount|明細金額チェック
+門檻值|Threshold|しきい値
+隨機凍結%|Random block %|無作為保留率 %
+綱要群組，供應商|Supplier schema group|仕入先スキーマグループ
+程序|Procedure|手順
+結算綱要|Settlement schema|決済スキーマ
+服務概要|Service schema|サービススキーマ
+贈品程序|Free goods procedure|無償品決定表
+版本管理啟用中|Version management active|バージョン管理有効
+採購員核准|Buyer approval|購買担当者承認
+原因|Reason|理由
+短文|Short text|短テキスト
+請求者|Requester|依頼者
+外部號碼|External number|外部番号
+版本APO|APO version|APO バージョン
+更改原因|Reason for change|変更理由
+沒有輸出|No output|出力なし
+非在版本|Not version-relevant|バージョン対象外
+聯絡人指派啟用中|Contact assignment active|担当者割当有効
+參考配銷通路-條件|Reference channel for conditions|条件参照流通チャネル
+參考配銷通路-文件|Reference channel for documents|伝票参照流通チャネル
+參考配銷通路-客戶/物料|Reference channel for customers / materials|得意先・品目参照流通チャネル
+參考商店|Reference store|参照店舗
+參考部門-客戶|Reference division for customers|得意先参照製品部門
+參考部門-條件|Reference division for conditions|条件参照製品部門
+參考部門-文件類型|Reference division for document types|伝票タイプ参照製品部門
+夥伴類型|Partner type|取引先タイプ
+夥伴號碼|Partner number|取引先番号
+計算稅款|Calculate tax|税計算
+分別顯示表頭附加費/折扣|Separate header charges / discounts|ヘッダ割増・割引個別表示
+分別顯示項目附加費/折扣|Separate item charges / discounts|明細割増・割引個別表示
+納稅區代碼已轉換|Tax jurisdiction converted|税管轄コード変換済み
+暫存文件|Park document|伝票仮保存
+發票中的公司代碼名稱|Company code name in invoice|請求書の会社コード名
+EDI:貨物/服務號碼|EDI goods / service number|EDI 商品・サービス番号
+稅類型的外部名稱|External tax type name|税タイプ外部名
+外部決定稅率|Externally determined rate|外部決定税率
+主要信用區段|Main credit segment|主要与信セグメント
+彈性檢查|Flexible check|柔軟チェック
+風險類別|Risk class|リスククラス
+起始評分|Score from|開始スコア
+結束評分|Score to|終了スコア
+紀錄設定|Recording settings|記録設定
+檢查例外|Check exception|チェック例外
+預設規則|Default rule|標準規則
+檢查步驟|Check step|チェックステップ
+催款層級|Dunning level|督促レベル
+最早未清項目|Oldest open item|最古の未消込明細
+信用期間|Credit horizon|与信期間
+指標|Indicator|指標
+風險種類|Risk category|リスクカテゴリ
+文件信用群組|Document credit group|伝票与信グループ
+供應商餘額|Vendor balance|仕入先残高
+%的偏差|Deviation %|偏差 %
+接受新客戶的銷售訂單|Accept orders from new customers|新規得意先の受注許可
+信用管理|Credit management|与信管理
+%的季節因素|Seasonal factor %|季節要因 %
+天數|Days|日数
+靜態|Static|静的
+客戶信用群組|Customer credit group|得意先与信グループ
+信用群組|Credit group|与信グループ
+層次號碼|Level number|階層番号
+延伸商品群組|Extended product group|拡張商品グループ
+應用|Application|用途
+條件類型|Condition type|条件タイプ
+包裝物料類別|Packaging material category|梱包材カテゴリ
+號碼指派|Number assignment|番号割当
+內部間隔|Internal interval|内部番号範囲
+物料群組：包裝物料|Packaging material group|梱包材の品目グループ
+契約夥伴類型|Contract partner type|契約取引先タイプ
+合格夥伴類型|Eligible partner type|適格取引先タイプ
+檢查群組|Check group|チェックグループ
+銷售條件類型群組|Sales condition type group|販売条件タイプグループ
+採購條件類型群組|Purchasing condition type group|購買条件タイプグループ
+業務量表格|Business volume table|取引量テーブル
+供應商欄位名稱|Vendor field name|仕入先項目名
+客戶欄位名稱|Customer field name|得意先項目名
+日期欄位名稱|Date field name|日付項目名
+貨幣欄位名稱|Currency field name|通貨項目名
+結算日期類型|Settlement date type|決済日タイプ
+結算類型|Settlement type|決済タイプ
+迴轉部份結算|Reverse partial settlement|部分決済取消
+國貿條件|Incoterms|インコタームズ
+地點為必要|Location required|場所必須
+國貿條件版本|Incoterms version|インコタームズバージョン
+必要地點2|Location 2 required|場所 2 必須
+地點1的國貿條件地點類型|Incoterms location type 1|インコタームズ場所タイプ 1
+地點2的國貿條件地點類型|Incoterms location type 2|インコタームズ場所タイプ 2
+功能|Function|機能
+科目指派群組|Account assignment group|勘定設定グループ
+客戶的科目指派群組|Customer account group|得意先勘定設定グループ
+用途|Usage|用途
+條件表編號|Condition table number|条件テーブル番号
+條件表|Condition table|条件テーブル
+輸入項類型|Entry type|入力タイプ
+含有效期間|Validity period included|有効期間あり
+產生器狀態|Generator status|生成ステータス
+存取順序|Access sequence|検索順序
+存取種類|Access type|検索タイプ
+啟用中指示碼|Active indicator|有効区分
+條件模組儲存區|Condition module pool|条件モジュールプール
+報表字尾|Report suffix|レポート接尾辞
+存取|Access|アクセス
+專有存取|Exclusive access|排他アクセス
+需求|Requirement|要件
+表頭條件|Header condition|ヘッダ条件
+計數器|Counter|カウンタ
+條件欄位|Condition field|条件項目
+文件結構|Document structure|伝票構造
+文件欄位|Document field|伝票項目
+允許的初始值|Initial value allowed|初期値可
+建議有效期限|Proposed valid to|有効終了日初期値
+建議的生效日期|Proposed valid from|有効開始日初期値
+作廢|Obsolete|無効
+計算類型|Calculation type|計算タイプ
+等級基礎|Scale basis|スケール基準
+條件種類|Condition category|条件カテゴリ
+必要的|Required|必須
+手動輸入項|Manual entry|マニュアル入力
+群組條件|Group condition|グループ条件
+發票清單條件|Invoice list condition|請求書一覧条件
+獨立於合作夥伴的輸出|Partner-independent output|取引先非依存出力
+列印參數準則|Print parameter criteria|印刷パラメータ基準
+發派時間|Dispatch time|送信時点
+傳輸媒體|Transmission medium|伝送媒体
+內文程式|Text program|テキストプログラム
+FORM常式|FORM routine|FORM ルーチン
+參數程式|Parameter program|パラメータプログラム
+允許的變更|Allowed changes|許可変更
+最大批次數目|Maximum batches|最大ロット数
+批次分割數目|Batch split count|ロット分割数
+對話批次確定|Interactive batch determination|対話式ロット決定
+數量建議|Quantity proposal|数量提案
+人工批次確定|Manual batch determination|手動ロット決定
+顯示UoM|Display UoM|表示数量単位
+排除程序|Exclusion procedure|除外手順
+特定程序|Specific procedure|特定手順
+定價類型|Pricing type|価格タイプ
+正式運作的定價程序|Productive pricing procedure|本稼働価格決定表
+步驟號碼|Step number|ステップ番号
+從步驟|From step|開始ステップ
+至步驟|To step|終了ステップ
+僅用人工|Manual only|手動のみ
+小計|Subtotal|小計
+統計的|Statistical|統計
+替代計算條件金額|Alternative condition calculation|代替条件金額計算
+替代條件基值|Alternative condition base|代替条件基準値
+科目代碼|Account key|勘定キー
+科目代碼-應計項目|Accrual account key|見越勘定キー
+除外條件群組|Exclusion group|条件除外グループ
+清單報表|List report|一覧レポート
+項目指示碼|Item indicator|明細区分
+內文|Text|テキスト
+價格元素|Pricing element|価格要素
+顯示選項|Display options|表示オプション
+識別選項|Identification option|識別オプション
+定價小計|Pricing subtotal|価格小計
+稅分類|Tax classification|税分類
+課稅國家|Tax country|課税国
+稅順序|Tax sequence|税順序
+T007%比率|T007 rate %|T007 税率 %
+應計科目|Accrual account|見越勘定
+項目類別|Item category|明細カテゴリ
+請款相關|Billing relevance|請求関連
+定價|Pricing|価格設定
+與交貨相關的項目|Delivery-relevant item|出荷関連明細
+項目輸出程序|Item output procedure|明細出力決定表
+批次自動確定|Automatic batch determination|自動ロット決定
+信用功能啟用中|Credit active|与信機能有効
+建立請購單|Create purchase requisition|購買依頼作成
+可用度檢查|Availability check|利用可能在庫確認
+人工輸入時程明細類|Manual schedule line category|手動納入日程カテゴリ
+與撿貨有關|Picking relevant|ピッキング関連
+需要儲存地點|Storage location required|保管場所必須
+決定儲存地點|Determine storage location|保管場所決定
+無批次檢查|No batch check|ロット確認なし
+與POD相關|POD relevant|POD 関連
+POD自動化|Automatic POD|自動 POD
+項目用途|Item usage|明細用途
+上層項目的項目種類|Parent item category|上位明細のカテゴリ
+手動項目種類|Manual item type|手動明細タイプ
+項目類別-高層項目|Higher-level item category|上位明細カテゴリ
+人工項目類別|Manual item category|手動明細カテゴリ
+輸出設定|Output settings|出力設定
+未結資源項目|Open resource item|未処理リソース明細
+與請款無關|Not billing relevant|請求対象外
+統計值|Statistical value|統計値
+訂貨原因|Order reason|受注理由
+請款追溯|Retroactive billing|遡及請求
+訂單凍結|Order block|受注ブロック
+裝載群組|Loading group|積載グループ
+手動出貨點|Manual shipping point|手動出荷ポイント
+出貨點/收貨點|Shipping / receiving point|出荷・入荷ポイント
+路徑|Route|輸送経路
+運送時間天數|Transit days|輸送日数
+運送時間|Transit time|輸送時間
+運輸前置期|Transportation lead time|輸送リードタイム
+運輸前置時間|Transport lead hours|輸送準備時間
+國家|Country|国
+啟程區|Departure zone|出発ゾーン
+運輸群組|Transportation group|輸送グループ
+目的地國家|Destination country|仕向国
+運輸地區|Transportation zone|輸送ゾーン
+建議的途徑|Proposed route|提案経路
+重量群組|Weight group|重量グループ
+實際路線|Actual route|実経路
+交貨凍結|Delivery block|出荷ブロック
+撿貨凍結|Picking block|ピッキングブロック
+發貨凍結|Goods issue block|出庫ブロック
+凍結生產|Production block|生産ブロック
+確認凍結|Confirmation block|確認ブロック
+儲存條件|Storage condition|保管条件
+設定檔名稱|Profile name|プロファイル名
+選擇準則|Selection criteria|選択基準
+清單類型|List type|一覧タイプ
+使用控制|Usage control|使用制御
+表頭項目指派|Header / item assignment|ヘッダ・明細割当
+表頭選擇指示|Header selection|ヘッダ選択区分
+交貨建立設定檔|Delivery creation profile|出荷作成プロファイル
+重複凍結|Repeat block|重複ブロック
+最大行數|Maximum lines|最大行数
+套件類型|Package type|パッケージタイプ
+最大工作細項數量|Maximum task count|最大タスク数
+選擇的項目|Selected items|選択明細
+交貨〈天數〉|Delivery days|納入日数
+主檔的專屬性|Unique in master data|マスタで一意
+上層合作夥伴功能|Parent partner function|上位取引先機能
+客戶階層類型|Customer hierarchy type|得意先階層タイプ
+合作夥伴是必需的|Partner required|取引先必須
+無法變更|Unchangeable|変更不可
+唯一|Unique|一意
+原始功能|Original function|元機能
+內文內容為強制的|Text required|テキスト必須
+刪除保護|Deletion protection|削除保護
+內文格式|Text format|テキスト形式
+備份模式|Backup mode|バックアップモード
+應用程式編輯器|Application editor|アプリケーションエディタ
+行寬度|Line width|行幅
+樣式|Style|スタイル
+表單|Form|帳票
+錯誤群組|Error group|エラーグループ
+狀態群組|Status group|ステータスグループ
+畫面|Screen|画面
+發送警告|Issue warning|警告出力
+處理順序|Processing order|処理順序
+一般|General|一般
+交貨|Delivery|出荷
+請款文件|Billing document|請求伝票
+貨物移動過帳|Post goods movement|入出庫転記
+撿貨/入庫|Picking / putaway|ピッキング・棚入れ
+包裝|Packing|梱包
+請款凍結|Billing block|請求ブロック
+畫面順序群組|Screen sequence group|画面順序グループ
+程式|Program|プログラム
+核准請求原因ID|Approval request reason ID|承認依頼理由 ID
+外部工作流程|External workflow|外部ワークフロー
+銷售與配銷文件種類|SD document category|販売管理伝票カテゴリ
+程序增強選項|Process enhancement option|手順拡張オプション
+常式號碼|Routine number|ルーチン番号
+程序增強選項工作細項|Process enhancement task|手順拡張タスク
+建置類型|Implementation type|実装タイプ
+增強的處理順序|Enhancement sequence|拡張処理順序
+增強識別碼|Enhancement ID|拡張 ID
+計量單位系統|Unit system|数量単位体系
+海關計量單位|Customs unit|税関数量単位
+額度規則|Limit rule|限度額規則
+計算規則|Calculation rule|計算規則
+有效天數|Validity in days|有効日数
+追蹤設定|Tracking settings|追跡設定
+最大額度調整|Maximum limit adjustment|限度額最大調整
+編號綱要|Numbering scheme|番号体系
+編號綱要類型|Numbering scheme type|番号体系タイプ
+編號綱要內容來源|Scheme content source|番号体系内容のソース
+內容參考|Content reference|内容参照
+分類號碼長度|Classification number length|分類番号桁数
+有效期限|Validity|有効期限
+邏輯系統|Logical system|論理システム
+主程式|Main program|メインプログラム
+佇列類型|Queue type|キュータイプ
+錯誤處理類型|Error handling type|エラー処理タイプ
+系統角色|System role|システムロール
+公定假日ID|Holiday ID|祝日 ID
+假日規則|Holiday rule|祝日規則
+假日計算月|Holiday month|祝日計算月
+假日計算日數|Holiday days|祝日計算日数
+自復活節的距離|Offset from Easter|復活祭からの日数
+宗教|Religion|宗教
+假日類別|Holiday class|祝日クラス
+國定假日行事曆ID|Holiday calendar ID|祝日カレンダ ID
+開始年度|Start year|開始年
+結束年度|End year|終了年
+終止旗標|End flag|終了フラグ
+目前開始年度|Current start year|現在の開始年
+目前直到年度|Current end year|現在の終了年
+工廠行事曆ID|Factory calendar ID|稼働日カレンダ ID
+工作日少量|Workday indicator|稼働日区分
+應用區域29|Application area 29|アプリケーション領域 29
+尺寸單位|Dimension unit|寸法単位
+可變尺寸項目單位|Variable-size item unit|可変サイズ明細単位
+基礎數量|Base quantity|基準数量
+BOM狀態|BOM status|BOM ステータス
+EC管理有效|EC management active|設計変更管理有効
+BOM有效性維護|BOM validity maintenance|BOM 有効性更新
+CAD有效|CAD active|CAD 有効
+選擇ID|Selection ID|選択 ID
+選擇的優先順序|Selection priority|選択優先順位
+多重BOM代用確定|Multiple BOM alternative|複数 BOM 代替決定
+MRP展開|MRP explosion|MRP 展開
+核發計劃訂單|Released for planned orders|計画手配用リリース
+核發成本計算|Released for costing|原価計算用リリース
+核發工作排程|Released for scheduling|作業計画用リリース
+核發生產訂單|Released for production orders|製造指図用リリース
+生產|Production|生産
+工程/設計|Engineering / design|技術・設計
+銷售|Sales|販売
+高層級設定|High-level settings|上位レベル設定
+標準值碼|Standard value key|標準値キー
+參數|Parameter|パラメータ
+公式碼|Formula key|計算式キー
+公式|Formula|計算式
+允許成本計算|Costing allowed|原価計算可
+工作中心需求|Work center requirements|作業区所要量
+允許排程|Scheduling allowed|日程計画可
+控制碼|Control key|管理キー
+排程|Scheduling|日程計画
+外部處理|External processing|外注処理
+一般成本作業|General cost activity|一般原価活動
+自動收貨|Automatic goods receipt|自動入庫
+確認|Confirmation|確認
+成本|Cost|原価
+決定產能需求|Determine capacity requirements|能力所要量決定
+MRP群組|MRP group|MRP グループ
+建立MRP清單|Create MRP list|MRP 一覧作成
+規劃時柵|Planning time fence|計画タイムフェンス
+計劃時間範圍|Planning horizon|計画期間
+可用安全庫存|Available safety stock|利用可能安全在庫
+排程明細|Schedule line|納入日程明細
+特殊採購|Special procurement|特殊調達
+採購類型|Procurement type|調達タイプ
+直接生產|Direct production|直接生産
+虛擬項目|Phantom item|ファントム明細
+直接採購|Direct procurement|直接調達
+庫存移轉指示碼|Stock transfer indicator|在庫転送区分
+MRP範圍|MRP area|MRP エリア
+MRP範圍類型|MRP area type|MRP エリアタイプ
+MRP範圍內文|MRP area text|MRP エリアテキスト
+計劃範圍|Planning scope|計画範囲
+排程臨界碼|Scheduling margin key|日程計画余裕キー
+未結期間|Opening period|開始余裕期間
+生產後緩衝時間|Float after production|生産後余裕
+生產前浮動時間|Float before production|生産前余裕
+核發期間|Release period|リリース期間
+階層層次數量|Hierarchy levels|階層レベル数
+指派至生產訂單的要素|Elements assigned to production orders|製造指図割当要素
+產品結構以外的要素|Elements outside product structure|製品構造外の要素
+MRP異常|MRP exception|MRP 例外
+接收日期|Receipt date|受入日
+ATP邏輯|ATP logic|ATP ロジック
+於開放時間核發|Release at opening|開始時リリース
+核發時列印|Print on release|リリース時印刷
+核發時排程|Schedule on release|リリース時日程計画
+WM請求|WM request|WM 依頼
+訂單種類|Order type|指図タイプ
+業務功能|Business function|ビジネス機能
+無可用性核查|No availability check|利用可能在庫確認なし
+物料核發|Material release|品目リリース
+無PRT可用度核查|No PRT availability check|PRT 利用可能確認なし
+PRT核發|PRT release|PRT リリース
+物料狀態檢查|Material status check|品目ステータス確認
+庫存檢查作業|Stock check activity|在庫確認処理
+不要庫存核查|No stock check|在庫確認なし
+庫存決定規則|Stock determination rule|在庫決定規則
+批次決定|Batch determination|ロット決定
+工作細項清單類型|Task list type|タスクリストタイプ
+計劃成本的成本計算變式|Planned costing variant|計画原価計算バリアント
+實際成本的成本計算變式|Actual costing variant|実際原価計算バリアント
+訂單群組|Order group|指図グループ
+生產主管|Production supervisor|生産責任者
+排程水平（詳細計劃）|Detailed scheduling level|詳細日程計画レベル
+選擇識別﹕詳細計劃|Detailed planning selection ID|詳細計画選択 ID
+產能需求|Capacity requirements|能力所要量
+排程類型|Scheduling type|日程計画タイプ
+自動計算日期|Automatic date calculation|日付自動計算
+自動的日誌|Automatic log|自動ログ
+在過去開始|Start in the past|過去開始
+調整基本日期|Adjust basic dates|基本日程調整
+轉換訂單|Convert order|指図変換
+最大縮減層次|Maximum reduction level|最大短縮レベル
+計劃訂單類型|Planned order type|計画手配タイプ
+優先順序1|Priority 1|優先順位 1
+優先順序2|Priority 2|優先順位 2
+優先順序3|Priority 3|優先順位 3
+檢查不足量交貨|Underdelivery check|不足納入確認
+檢查超量交貨|Overdelivery check|過剰納入確認
+結清未結預留|Clear open reservations|未処理引当消込
+最後確認|Final confirmation|最終確認
+預設：標準時間|Default standard time|標準時間初期値
+預設：小時|Default hours|時間初期値
+預設：分鐘|Default minutes|分初期値
+銷售訂單總需求|Total sales order requirements|受注所要量合計
+交貨總需求|Total delivery requirements|出荷所要量合計
+補貨前置期|Replenishment lead time|補充リードタイム
+凍結數量傳輸|Block quantity transfer|数量転送ブロック
+沒有進階可承諾量的產品可用度檢查|Product availability check without aATP|拡張 ATP なしの製品在庫確認
+回應|Response|応答
+使用進階ATP功能|Use advanced ATP|拡張 ATP 使用
+包含安全庫存|Include safety stock|安全在庫を含む
+包含傳輸中的庫存|Include stock in transfer|転送中在庫を含む
+包含品質檢驗庫存|Include inspection stock|検査中在庫を含む
+包含採購單|Include purchase orders|発注を含む
+包含生產訂單|Include production orders|製造指図を含む
+包含請購單|Include requisitions|購買依頼を含む
+含計劃訂單|Include planned orders|計画手配を含む
+含預留|Include reservations|引当を含む
+包含銷售需求|Include sales requirements|販売所要量を含む
+含交貨單|Include deliveries|出荷伝票を含む
+需求等級|Requirements class|所要量クラス
+預設值|Default value|初期値
+傳輸需求|Transfer requirements|所要量転送
+無MRP|No MRP|MRP なし
+分配指示碼|Assignment indicator|割当区分
+規劃指示碼|Planning indicator|計画区分
+規劃策略群組|Planning strategy group|計画方針グループ
+主計劃決策|Main planning strategy|主計画方針
+計劃決策|Planning strategy|計画方針
+獨立需求的需求類型|Independent requirements type|独立所要量タイプ
+客戶需求的需求類型|Customer requirements type|得意先所要量タイプ
+RFC目的地|RFC destination|RFC 宛先
+平行工作窗數目|Parallel sessions|並列セッション数
+折舊作用表|Depreciation chart|減価償却表
+折舊的原始科目表|Original chart of accounts for depreciation|償却元勘定コード表
+FI-AA的平行評價方案|FI-AA parallel valuation scheme|FI-AA 並行評価方式
+科目決定|Account determination|勘定設定
+欄位群組表格|Field group table|項目グループ表
+畫面格式規則|Screen layout rule|画面レイアウト規則
+歷史記錄格式集名稱|History layout set|履歴書式セット名
+資產等級凍結|Asset class block|資産クラスブロック
+明細項目結算|Line item settlement|明細決済
+從折舊範圍採用值|Transfer values from area|償却範囲からの値引継
+折舊條款轉移|Depreciation term transfer|償却条件引継
+相同的|Identical|同一
+折舊計算順序|Depreciation sequence|償却計算順序
+折舊區標準化|Area standardization|償却範囲標準化
+資本版本|Capital version|資本バージョン
+資產負債表科目：取得與生產成本|Balance sheet account for APC|取得・製造原価の貸借対照表勘定
+採購：預付款|Acquisition down payments|取得前払金
+資產銷售收入的暫記待結科目|Clearing account for asset sale revenue|資産売却収益仮勘定
+資產銷售收益|Asset sale gain|資産売却益
+經由APC獲益|Gain via APC|取得原価による利益
+資產銷售虧損|Asset sale loss|資産売却損
+資產報廢無收入時產生的損失|Retirement loss without revenue|無収益除却損
+資產採購捨入|Acquisition rounding|資産取得丸め
+正常折舊的累計折舊科目|Accumulated ordinary depreciation|通常償却累計額勘定
+正常折舊的費用類科目|Ordinary depreciation expense|通常償却費勘定
+正常折舊低於零的費用科目|Ordinary depreciation expense below zero|簿価ゼロ未満の通常償却費勘定
+特殊折舊的累計折舊科目|Accumulated special depreciation|特別償却累計額勘定
+特殊折舊的費用類科目|Special depreciation expense|特別償却費勘定
+特殊折舊的費用類科目低於零|Special depreciation expense below zero|簿価ゼロ未満の特別償却費勘定
+計劃外累計折舊科目|Accumulated unplanned depreciation|計画外償却累計額勘定
+計劃外折舊的費用類科目|Unplanned depreciation expense|計画外償却費勘定
+象徵性金額|Memo value|備忘価額
+技術結清帳戶|Technical clearing account|技術消込勘定
+科目指派物件|Account assignment object|勘定設定オブジェクト
+科目指派物件啟用中|Assignment object active|勘定設定オブジェクト有効
+與資產負債表相關的科目指派物件|Balance sheet assignment object|貸借対照表関連勘定設定オブジェクト
+一致指示碼|Consistency indicator|整合性区分
+使用主檔資料覆寫文件|Overwrite document with master data|マスタで伝票を上書き
+多層方法|Multilevel method|複数段階方法
+層次變式|Level variant|レベルバリアント
+指示碼：會計年度折舊|Fiscal year depreciation|会計年度償却区分
+期間控制法|Period control method|期間管理方法
+取得|Acquisition|取得
+後續年度的取得|Subsequent-year acquisition|次年度以降取得
+處分|Retirement|除却
+移轉|Transfer|振替
+計算資產入帳日期的折舊|Depreciation from capitalization date|資産計上日からの償却
+重估|Revaluation|再評価
+最高額法|Maximum amount method|最高額方式
+殘值|Scrap value|残存価額
+當特別折舊存在時沒有一般折舊|No ordinary depreciation with special depreciation|特別償却時に通常償却なし
+無計畫折舊則無利息|No interest without planned depreciation|計画償却なしの場合は利息なし
+折舊日|Depreciation day|償却日
+基準方法|Base method|基本方法
+折舊類型|Depreciation type|償却タイプ
+折舊計算法|Depreciation calculation method|償却計算方法
+減少會計年度結束的使用期|Reduce useful life at year-end|年度末耐用年数短縮
+計畫使用期終止後的折舊|Depreciation after useful life|耐用年数終了後の償却
+殘餘價值從基值中扣除|Deduct scrap value from base|基準額から残存価額控除
+號碼|Number|番号
+評估群組1-4|Evaluation groups 1–4|評価グループ 1～4
+平滑法|Smoothing|平準化方式
+計劃使用期結束時小於零的科目|Account below zero at end of useful life|耐用年数終了時の負の簿価勘定
+期間間隔|Period interval|期間間隔
+特別預備金設定（淨值）|Special reserve (net)|特別準備金（純額）
+過帳利息|Post interest|利息転記
+指派成本中心|Assign cost center|原価センタ割当
+過帳至內部訂單|Post to internal order|内部指図転記
+交易類型|Transaction type|取引タイプ
+科目指派類型|Account assignment type|勘定設定タイプ
+科目指派至物件：是/否|Assign to object|オブジェクトへの勘定設定
+舊資料系統的序號|Legacy system sequence|旧システム連番
+過帳日期截至|Posting through date|転記終了日
+最後過帳會計年度|Last posted fiscal year|最終転記会計年度
+重新計算重置價值|Recalculate replacement value|再取得価額再計算
+重新計算累計折舊|Recalculate accumulated depreciation|償却累計額再計算
+未使用到X欄位|Unused X field|未使用 X 項目
+轉移歷史行項目|Transfer historical line items|履歴明細移行
+套件|Package|パッケージ
+產生旗標|Generated flag|生成フラグ
+字典類別|Dictionary category|ディクショナリカテゴリ
+物件說明|Object description|オブジェクト説明
+程式類型|Program type|プログラムタイプ
+分析程式標題|Report title|レポート表題
+啟動程式|Start program|起動プログラム
+畫面號碼|Screen number|画面番号
+交易內文|Transaction text|トランザクションテキスト
+套件說明|Package description|パッケージ説明
+應用程式元件|Application component|アプリケーションコンポーネント
+功能群組|Function group|汎用グループ
+已產生|Generated|生成済み
+INCLUDE號碼在功能模組中|Function module include number|汎用モジュールのインクルード番号
+模式|Mode|モード
+已使用INCLUDE|Included program|使用インクルード
+啟動狀態|Activation status|有効化状態
+儲存區/叢集名稱|Pool / cluster name|プール・クラスタ名
+專案名稱|Project name|プロジェクト名
+旗標|Flag|フラグ
+已移轉|Migrated|移行済み
+成員|Member|メンバー
+BAdI實作|BAdI implementation|BAdI 実装
+增強名稱|Enhancement name|拡張名
+增強實作|Enhancement implementation|拡張実装
+程式狀態|Program status|プログラムステータス
+增強工具類型|Enhancement tool type|拡張ツールタイプ
+增強識別|Enhancement ID|拡張 ID
+增強模式|Enhancement mode|拡張モード
+增強點|Enhancement spot|拡張スポット
+工具類型|Tool type|ツールタイプ
+複合增強|Composite enhancement|複合拡張
+複合增強類型|Composite enhancement type|複合拡張タイプ
+子增強實作|Child enhancement implementation|下位拡張実装
+子複合物件|Child composite object|下位複合オブジェクト
+複合增強點|Composite enhancement spot|複合拡張スポット
+複合增強點類型|Composite spot type|複合スポットタイプ
+子增強點|Child enhancement spot|下位拡張スポット
+BAdI定義|BAdI definition|BAdI 定義
+IMG啟用|IMG active|IMG 有効
+類別名稱|Class name|クラス名
+單一字元旗標|Single-character flag|単一文字フラグ
+參考|Reference|参照
+移轉出口|Migration exit|移行 Exit
+篩選器|Filter|フィルタ
+常數|Constant|定数
+實作名稱|Implementation name|実装名
+版本號碼|Version number|バージョン番号
+移轉增強實作|Migrated implementation|移行済拡張実装
+出口定義|Exit definition|Exit 定義
+篩選值|Filter value|フィルタ値
+介面|Interface|インタフェース
+實作類別|Implementation class|実装クラス
+允許多重使用|Multiple use allowed|複数使用可
+群組指示碼|Group indicator|グループ区分
+例程號碼|Routine number|ルーチン番号
+附加的客戶產品|Additional customer product|追加顧客製品
+產品啟用中|Product active|製品有効
+業務交易事件|Business transaction event|ビジネストランザクションイベント
+國家的ISO代碼|Country ISO code|国 ISO コード
+應用程式指示|Application indicator|アプリケーション区分
+功能模組|Function module|汎用モジュール
+表單名稱|Form name|帳票名
+SmartForm類型|Smart Form type|Smart Form タイプ
+處理介面|Process interface|処理インタフェース
+分類帳幣別|Ledger currency|元帳通貨
+分類帳類別|Ledger category|元帳カテゴリ
+彙總表|Totals table|合計テーブル
+主導分類帳|Leading ledger|リーディング元帳
+第一幣別類型|Currency type 1|第 1 通貨タイプ
+第二幣別類型|Currency type 2|第 2 通貨タイプ
+第三幣別類型|Currency type 3|第 3 通貨タイプ
+第一幣別|Currency 1|第 1 通貨
+第二幣別|Currency 2|第 2 通貨
+第三幣別|Currency 3|第 3 通貨

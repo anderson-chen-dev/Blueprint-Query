@@ -1,0 +1,105 @@
+/* 資料專區。清單和頁籤只讀取快照，更新動作另有按鈕。 */
+nav h3:nth-of-type(3){margin:16px 6px 9px;border-top:1px solid var(--line);padding:15px 0 0 7px}
+.navitem.active small{color:var(--accent)}
+.stageChoice{display:grid;position:relative;min-width:0}
+.stageChoice .stageBtn{width:100%;min-width:0}
+.stageChoice .stageLast{padding-right:52px;flex-wrap:wrap}
+.stageChoice>a{position:absolute;right:10px;bottom:8px;display:inline-flex;gap:2px;align-items:center;color:var(--accent);background:var(--tint);font-size:12px;padding:3px 6px;border-radius:6px;font-weight:600}
+.stageChoice>a:hover{box-shadow:0 0 0 1px currentColor}
+.groupOverview,.groupUpdate,.groupTabs,.groupTabs button,.groupClear,.groupList .number div{display:flex;align-items:center}
+.groupOverview{margin-bottom:20px;padding:20px 0;align-items:stretch}
+.groupOverview>div{padding:0 clamp(18px,2vw,38px);flex:1;border-left:1px solid var(--line);line-height:1.5;font-size:13px;color:var(--muted)}
+.groupOverview>div:first-child{border:0}
+.groupOverview .groupRows{flex:1.3;white-space:nowrap}
+.groupOverview strong{font-size:26px;color:var(--ink);margin-right:3px;letter-spacing:-.4px}
+.groupOverview strong.warn{color:#ac660e}
+[data-theme=dark] .groupOverview strong.warn{color:#ffce8d}
+.groupOverview span{font-weight:600}
+.groupOverview small,.groupReview button{font-size:12px}
+.groupRead progress{display:block;margin:9px 0 0;width:145px;max-width:100%;height:7px}
+.groupOverview .groupUpdate{flex:1.45;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:8px}
+.groupUpdate b{display:block;color:var(--ink);margin-top:3px;white-space:nowrap}
+.groupUpdate .primary{height:35px;font-size:13px}
+.groupUpdate .primary:disabled{opacity:.65}
+.groupTabs{gap:4px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line)}
+.groupTabs button{gap:7px;border-radius:7px;padding:8px 12px;color:var(--ink);font-size:13px;white-space:nowrap}
+.groupTabs button:hover{background:var(--wash)}
+.groupTabs button[aria-pressed=true]{background:var(--tint);color:var(--accent)}
+.groupTabs small{font-size:12px;font-weight:500;color:var(--muted)}
+.groupTabs [aria-pressed=true] small{color:var(--accent)}
+.groupTables .tools{padding:15px 22px;flex-wrap:wrap}
+.groupTables .search{flex:1;min-width:200px;max-width:490px;margin-right:auto}
+.groupClear{gap:6px;font-size:13px;color:var(--muted);padding:6px}
+.groupClear:hover,.groupList tr:hover a{color:var(--accent)}
+.groupList tbody tr{cursor:pointer}
+.groupList td{height:51px;font-size:13.5px}
+.groupList :is(td,th):first-child{width:29%;white-space:normal;overflow-wrap:anywhere}
+.groupList td:first-child a{font-weight:600}
+.groupList code{color:var(--accent);background:var(--tint);border:none}
+.groupList :is(th,td):last-child{padding:0 22px 0 0;width:30px;color:var(--muted)}
+.groupList .groupDate{font-size:12.5px;color:var(--muted)}
+.groupList .number div{justify-content:flex-end;gap:8px;font-weight:600}
+@media(max-height:950px){
+  #nav h3{margin-top:10px;margin-bottom:6px}
+  #nav h3:not(:first-child){padding-top:10px}
+  .navitem{min-height:38px;margin-bottom:1px}
+  .bottom{padding-top:8px}#settings{margin-bottom:6px}
+}
+@media(max-height:830px){
+  .navitem{min-height:34px}
+  #nav h3{margin-top:6px;margin-bottom:4px}
+  #nav h3:not(:first-child){padding-top:7px}
+}
+@media(max-width:1360px){
+  .groupList :is(td,th){padding-inline:12px}
+  .groupList :is(td,th):first-child{padding-left:20px}
+  .groupTabs button{padding-inline:9px}
+}
+@media(max-width:1260px){
+  .groupTabs button:not([data-module=""])>span:not(.mod){display:none}
+  .groupOverview>div{padding:0 16px}
+}
+@media(max-width:1100px){
+  .groupList :is(th,td):nth-child(6){display:none}
+  .groupOverview{display:grid;grid-template-columns:1fr 1.4fr 1fr;row-gap:17px;padding:16px 0 12px}
+  .groupOverview .groupUpdate{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap;border:0;border-top:1px solid var(--line);padding-top:12px}
+  .groupUpdate b{display:inline-block;margin:0 0 0 10px}
+}
+@media(max-width:760px){
+  .groupList :is(td,th):last-child{display:none}
+  .groupPage .title{align-items:stretch;flex-direction:column-reverse;gap:17px;margin-bottom:15px}
+  .groupOverview{margin-bottom:14px}
+  .groupOverview>div{padding:0 11px;font-size:12px}
+  .groupOverview strong{font-size:21px}
+  .groupOverview .groupRows{white-space:normal}
+  .groupRows small{display:block;max-width:148px}
+  .groupTables .tools{padding:12px;gap:8px}
+  .groupTables .search{order:0;flex:1 0 100%;max-width:none}
+  .groupTabs{gap:3px;padding:9px 11px}
+  .groupTabs button{gap:4px;padding:6px 7px}
+  .groupList :is(td,th){padding-inline:8px;font-size:12px}
+  .groupList :is(td,th):first-child{padding-left:12px;min-width:90px}
+  .groupList code{font-size:11.5px;padding:3px}
+  .groupList .number{width:auto}
+}
+@media(max-width:560px){
+  .groupTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .groupModules .groupTabs button:first-child{grid-column:span 2}
+  .groupTabs button{justify-content:center;padding-inline:2px}
+  .stageChoice>a{right:6px;bottom:6px;padding:2px 5px;font-size:11px}
+  .stageChoice>a svg{display:none}
+  .stageChoice .stageLast{padding-right:32px;word-break:break-word}
+  .groupList :is(td,th):nth-child(3){display:none}
+  .groupList :is(td,th){padding-inline:6px}
+  .groupUpdate b{display:block;margin:3px 0 0}
+  .groupOverview strong{font-size:19px}
+  .groupOverview small{font-size:11px}
+  .groupOverview{grid-template-columns:1fr 1.24fr 1fr}
+  .groupOverview>div{padding-inline:9px}
+  .groupUpdate .primary{font-size:12px;padding-inline:10px;gap:5px}
+  .groupTables .select select{padding:0 20px 0 8px}
+  .groupTables .select svg:first-child{display:none}
+  .groupTables .select svg:last-child{right:5px}
+  .groupClear{padding-inline:1px}
+}
+

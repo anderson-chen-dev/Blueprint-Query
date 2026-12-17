@@ -1,0 +1,93 @@
+關聯總覽|Overview|関連一覧
+組織藍圖|Organization|組織図
+工廠對照|Compare plants|プラント比較
+倉儲與 EWM|Warehousing & EWM|倉庫・EWM
+銷售與供貨|Sales & supply|販売・供給
+財務與成本|Finance & costs|財務・原価
+工廠與採購|Plants & purchasing|プラント・購買
+未查到分配|No assignments found|割当なし
+公司代碼|Company code|会社コード
+本位幣|Local currency|国内通貨
+科目表|Chart of accounts|勘定コード表
+控制範圍|Controlling area|管理領域
+營運考量|Operating concern|経営分析対象
+年度變式|Fiscal year variant|会計年度バリアント
+銷售組織|Sales organization|販売組織
+公司待核對|Check company|会社要確認
+供貨工廠所屬公司|Company of supplying plant|供給プラントの会社
+評價範圍|Valuation area|評価エリア
+工廠|Plant|プラント
+通路|Channel|流通チャネル
+未查到倉庫分配|No warehouse assigned|倉庫割当なし
+未查到儲存地點|No storage locations|保管場所なし
+另有 {0} 個分配未在 T001L 找到對應地點。|{0} more assignments have no matching location in T001L.|他に {0} 件の割当で、T001L に対応する保管場所がありません。
+儲存地點（{0}）|Storage locations ({0})|保管場所（{0}）
+ERP ／ EWM 倉庫|ERP / EWM warehouse|ERP／EWM 倉庫
+標準|Standard|標準
+採購組織|Purchasing organization|購買組織
+儲存地點|Storage location|保管場所
+倉庫|Warehouse|倉庫
+查看地點指派|View location assignments|保管場所の割当を確認
+目前範圍只有一座工廠。請切換供貨範圍，或回到|Only one plant in this scope. Switch the supply scope or return to|現在の対象は 1 プラントです。供給範囲を変更するか、次に戻ってください
+無共同指派|No shared assignments|共通の割当なし
+共用|Shared|共通
+其他|Other|その他
+兩廠共用|Shared by both|両プラント共通
+出貨點|Shipping point|出荷ポイント
+ERP 倉庫|ERP warehouse|ERP 倉庫
+EWM 倉庫|EWM warehouse|EWM 倉庫
+供貨銷售組織|Supplying sales organizations|供給元販売組織
+銷售範圍|Sales area|販売エリア
+配銷通路|Distribution channel|流通チャネル
+產品組|Division|製品部門
+業務組織|Sales units|営業組織
+銷售辦公室|Sales office|営業所
+銷售群組|Sales group|営業グループ
+供貨路徑 · TVKWZ|Supply paths · TVKWZ|供給経路 · TVKWZ
+直屬工廠與供貨組織|Assigned plants and supplying organizations|直属プラントと供給組織
+未查到有效主檔|No valid master data|有効なマスタなし
+未查到指派|No assignments found|割当なし
+公司|Company|会社
+信用控制範圍|Credit control area|与信管理領域
+過帳期間變式|Posting period variant|転記期間バリアント
+幣別|Currency|通貨
+成本中心|Cost center|原価センタ
+利潤中心|Profit center|利益センタ
+作業類型|Activity type|活動タイプ
+成本中心指派的利潤中心|Profit centers assigned to cost centers|原価センタに割り当てた利益センタ
+折舊表|Chart of depreciation|減価償却表
+折舊範圍定義|Depreciation area definitions|減価償却範囲の定義
+財務設定|Financial settings|財務設定
+成本管理|Cost management|原価管理
+未查到控制範圍分配|No controlling area assigned|管理領域の割当なし
+未查到公司折舊表|No chart of depreciation found|減価償却表なし
+公司折舊範圍參數|Company depreciation area settings|会社別減価償却範囲設定
+廠|plants|プラント
+無其他工廠|No other plant|他のプラントなし
+供貨範圍|Supply scope|供給範囲
+全部直屬工廠|All assigned plants|全直属プラント
+左廠|Left plant|左側
+右廠|Right plant|右側
+全部|All|すべて
+上一組工廠|Previous plants|前のプラント
+下一組工廠|Next plants|次のプラント
+工廠歸屬依評價範圍 T001K，供貨依 TVKWZ，採購依 T024W。倉庫為各廠儲存地點的彙總。|Plant ownership follows valuation areas in T001K. Supply and purchasing assignments use TVKWZ and T024W. Warehouses are grouped by plant.|プラントの所属は評価エリア T001K、供給は TVKWZ、購買は T024W に基づきます。倉庫は各プラントの保管場所を集計しています。
+中間是兩廠共用的指派，左右列各廠其餘代碼。共用倉庫旁列對應的儲存地點。供貨範圍用來選廠，銷售組織列出兩廠所有 TVKWZ 指派。|Shared assignments appear in the middle. Each side shows the remaining codes for that plant. Shared warehouses list storage locations. The scope filters the plant list. Sales organizations show all TVKWZ assignments for both plants.|中央は共通の割当、左右は各プラント固有のコードです。共通倉庫には対応する保管場所を表示します。供給範囲でプラントを選択し、販売組織には両プラントの全 TVKWZ 割当を表示します。
+按工廠與儲存地點逐組比對 T320 和 /SCWM/TMAPSTLOC。右側列出同組地點的兩種倉庫指派，未查到的分配保留空白。|Compare T320 and /SCWM/TMAPSTLOC by plant and storage location. The right side lists both warehouse assignments. Blanks mean no assignment was found.|プラント・保管場所ごとに T320 と /SCWM/TMAPSTLOC を比較します。右側に両方の倉庫割当を表示し、割当がない箇所は空欄です。
+銷售範圍依 TVTA，辦公室與群組依 TVKBZ 和 TVBVK。供貨工廠依 TVKWZ，出貨點依 TVSWZ。|Sales areas use TVTA, offices and groups use TVKBZ and TVBVK, supplying plants use TVKWZ and shipping points use TVSWZ.|販売エリアは TVTA、営業所とグループは TVKBZ・TVBVK、供給プラントは TVKWZ、出荷ポイントは TVSWZ に基づきます。
+控制範圍依 TKA02，營運考量依 TKA01 的 ERKRS 連到 TKEB。利潤中心僅列該公司有效成本中心指派的代碼。資產會計依 T093C、T093 與 T093B。|TKA02 supplies controlling areas. ERKRS in TKA01 links to TKEB for operating concerns. Profit centers come from the company’s valid cost centers. Asset settings use T093C, T093 and T093B.|管理領域は TKA02、経営分析対象は TKA01 の ERKRS と TKEB の関連から取得します。利益センタは有効な原価センタの割当のみ、固定資産は T093C・T093・T093B を参照します。
+點項目查看該公司的全部明細，點代碼直接開啟代碼定義。|Select an item for company details or a code for its definition.|項目から会社の全明細を、コードから定義を参照できます。
+此銷售組織未查到供貨工廠。|No supplying plants found for this sales organization.|この販売組織に供給プラントはありません。
+未查到直屬工廠。|No directly assigned plants.|直属プラントがありません。
+查看財務與成本|View finance and costs|財務・原価を表示
+個供貨工廠代碼未在 T001W 查到。|supplying plant codes are missing from T001W.|件の供給プラントコードが T001W に見つかりません。
+未完整擷取，關聯及筆數限於目前快照。|Capture incomplete. Links and counts reflect this snapshot only.|取得が不完全です。関連と件数は現在のスナップショットに限られます。
+部分中心缺少名稱或說明欄位。請更新「核心設定」，並確認文字表的讀取權限。|Some center names or descriptions are missing. Refresh Core settings and check text table access.|一部のセンタに名称や説明がありません。「基本設定」を更新し、テキストテーブルの参照権限をご確認ください。
+還原版面|Restore layout|表示を戻す
+放大圖表|Expand map|図を拡大
+輸入公司代碼或名稱。點選圖中的代碼，可查看定義及其他同值設定。|Enter a company code or name. Select a code in the map to see its definition and related settings.|会社コードまたは名称を入力し、図のコードを選ぶと定義と同じ値の設定を確認できます。
+搜尋公司代碼或名稱|Code or name|会社コード・名称
+完全相符|Exact|完全一致
+名稱相符|Name match|名称一致
+找不到公司代碼或名稱。|No company code or name found.|該当する会社コード・名称がありません。
+請調整搜尋條件。|Try another search.|検索条件を変更してください。
